@@ -157,6 +157,13 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ---
 
+### Sound maps (one sound, every common hanja)
+
+- `posters/chart-jeon.png` — 전: 前 電 傳 全 典 戰 展 轉 專 (from `sounds.json` → `python3 soundmap.py 전`)
+- Shown at the top of the gallery, above the root posters. Use when one syllable keeps showing up with different meanings.
+
+---
+
 ### Log format (for new entries)
 One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, poster path, a 4-word table (word · hanja · English · the other half), a one-line hook, a work-use sentence. Then add the same object to `roots.json`, run `python3 poster.py`, then `python3 gallery.py` to rebuild the gallery page.
 
