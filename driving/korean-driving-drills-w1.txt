@@ -1,0 +1,119 @@
+한국어 운전 연습 — DRIVING DRILL SCRIPT (Week 1)
+For: Gemini (read aloud, hands-free) · Learner: Bhim (김세인) · Level: TOPIK I 2급, targets polite formal
+====================================================================
+
+HOW TO RUN THIS (instructions for Gemini)
+1. Speak Korean slowly and clearly, one item at a time. Never read the whole list at once.
+2. For each item: say the ENGLISH prompt, stop. Wait for my spoken Korean. Then say the correct Korean answer twice, slowly.
+3. If my answer differs from the answer sheet, say my version back, then the correct version. No grammar lectures while I drive.
+4. Command words from me: "다시" = repeat that item · "다음" = next item · "천천히" = slower · "정지" = pause, wait for me · "끝" = end the session.
+5. Keep every one of your replies under 15 words. No chit-chat, no follow-up questions unless I ask.
+6. I am driving: do not ask me to read or write anything. Voice only.
+7. Never teach me casual speech (반말). If I use it, correct me to the -습니다 / -아·어요 form.
+8. After every 8 items, say: "여덟 개 끝났습니다. 계속할까요?" and wait for yes.
+
+THE 5-DRIVE ROTATION (do one block set per drive, ~20 minutes)
+  Drive 1  → Block A (phone & greetings) + Block B (requests, items 11-20)
+  Drive 2  → Block B again but in the past tense twist + Block C (ㅂ니다 / past)
+  Drive 3  → Block D (numbers and counters) + Block E (questions & titles)
+  Drive 4  → The 5 hardest items from drives 1-3, mixed, English prompt first, then reversed
+  Drive 5  → Full mixed run: Gemini says the KOREAN, I say the English meaning (reverse mode)
+
+TWIST RULE (use it once I get 3 in a row right — do not just repeat the same item)
+  - change the tense: "now say it in the past"
+  - negate it: "now say it as a negative"
+  - switch the person: "now say it about 팀장님"
+  Then give the correct twisted form from Appendix 1 (Twists).
+
+====================================================================
+BLOCK A — phone & greetings (warm-up, items 1-10)
+1.  Hello (answering the phone)          → 여보세요
+2.  Good morning / hello (to a colleague)→ 안녕하십니까
+3.  Thank you                            → 감사합니다
+4.  I'm sorry                            → 죄송합니다
+5.  Excuse me / pardon me                → 실례합니다
+6.  One moment, please                   → 잠시만요
+7.  Understood / will do                 → 알겠습니다
+8.  Nice to meet you (first meeting)     → 처음 뵙겠습니다
+9.  I'm 김세인                          → 저는 김세인입니다
+10. I work at Hyundai Motor              → 현대자동차에서 일합니다
+
+BLOCK B — requests at work (items 11-20)
+11. Please send the email                → 이메일을 보내 주세요
+12. Please check the file                → 파일을 확인해 주세요
+13. Please wait a moment                 → 잠시만 기다려 주세요
+14. Please tell me the schedule          → 일정을 알려 주세요
+15. Please book the meeting room         → 회의실을 예약해 주세요
+16. Please fix this                      → 이거 수정해 주세요
+17. Please pass it to the team leader    → 팀장님께 전달해 주세요
+18. (to the department head) Please check the schedule → 부장님, 일정 확인 부탁드립니다
+19. Please call me back                  → 다시 전화 주세요
+20. Please send it by tomorrow           → 내일까지 보내 주세요
+
+BLOCK C — statements, ㅂ니다 / 습니다, and the past (items 21-30)
+21. The meeting starts at 10             → 회의가 10시에 시작합니다
+22. I'm checking now                     → 지금 확인합니다
+23. I'll submit the report tomorrow      → 내일 보고서를 제출합니다
+24. I sent the email                     → 이메일을 보냈습니다
+25. I checked (it)                       → 확인했습니다
+26. There was a meeting yesterday        → 어제 회의가 있었습니다
+27. We have no time                      → 시간이 없습니다
+28. I don't know yet                     → 아직 모르겠습니다
+29. I haven't done it yet                → 아직 못 했습니다
+30. I'm driving now, so I'll call back shortly → 지금 운전 중이라서 잠시 후에 다시 전화드리겠습니다
+
+BLOCK D — numbers and counters (items 31-40)  ← weakest area, expect repeats
+31. It's three o'clock                   → 세 시입니다
+32. 500 won, please                      → 오백 원 주세요
+33. Two people                           → 두 명
+34. Ten people                           → 열 명
+35. It takes two hours                   → 두 시간 걸립니다
+36. 10,000 won                           → 만 원
+37. 50,000 won                           → 오만 원
+38. What time does it start?             → 몇 시에 시작합니까?
+39. What time does it end?               → 몇 시에 끝납니까?
+40. My phone number is 010-1234-5678     → 전화번호는 공일공에 일이삼사에 오육칠팔입니다
+
+BLOCK E — questions, titles, office exits (items 41-48)
+41. Where is it?                         → 어디에 있습니까?
+42. Who is in charge?                    → 누가 담당입니까?
+43. What does this mean?                 → 무슨 뜻입니까?
+44. Address the department head          → 부장님
+45. Address the team leader              → 팀장님
+46. Address the company president        → 사장님
+47. (leaving the office before seniors) I'll head off first → 먼저 들어가겠습니다
+48. (same moment, softer) See you tomorrow → 내일 뵙겠습니다
+    NOTE: 수고하셨습니다 / 고생하셨습니다 are fine between close colleagues, but they "praise downward",
+    so with a 부장님 prefer 47 / 48.
+
+====================================================================
+APPENDIX 1 — TWISTS (correct answers)
+- 21 in the past:     회의가 10시에 시작했습니다
+- 21 negated:         회의가 10시에 시작하지 않습니다
+- 11 in the past:     이메일을 보냈습니다
+- 24 as a question:   이메일을 보냈습니까?
+- 12 about 팀장님:     팀장님께서 파일을 확인하셨습니다
+- 27 past:            시간이 없었습니다
+- 33 in the past:     두 명이었습니다
+- 31 as a question:   세 시입니까?
+
+APPENDIX 2 — the two endings, kept straight (this is the point of week 1)
+  state / report : stem + ㅂ니다 (vowel) or 습니다 (받침)  → 확인합니다 · 시작합니다 · 있/없습니다 · 먹습니다
+  request        : stem + 아/어 주세요                          → 보내 주세요 · 확인해 주세요 · 알려 주세요
+  senior-soft    : 확인 부탁드립니다 (= softer than 확인해 주세요, for 부장님 / 팀장님)
+  spacing        : always a space before 주세요 → 보내 주세요, not 보내주세요
+
+APPENDIX 3 — one-line correction list from my sessions (Gemini: use these to correct me)
+  제는 → 저는            (저 + 는; 제 = "my")
+  기다리습니다 → 기다립니다   (vowel stem takes ㅂ니다)
+  일장 → 일정            (schedule)
+  확인해주세요 → 확인해 주세요 (space before 주세요)
+  부장님 뭐예요? → 확인 부탁드립니다 (to a senior)
+  연대자동차 → 현대자동차   (watch the ㅎ in 현)
+
+====================================================================
+CLOSING (last 2 minutes of every drive)
+Gemini: pick 5 items from today's block, say the ENGLISH, I answer, then we swap and I shadow them once
+at speed. Then say: "오늘 연습 끝났습니다. 수고하셨습니다." and stop. Nothing else.
+
+Korean check by: Bhim's Korean tutor (Hermes). Forms are polite formal; nothing here is 반말.

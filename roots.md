@@ -1,0 +1,101 @@
+# 어근 노트 — Bhim's root-word log
+
+Every root you meet gets logged here, then turned into a poster.
+Posters: `roots/posters/<no>-<syl>.png` · source data: `roots.json` · re-render: `python3 poster.py`
+Rule: a root is only logged after the hanja is checked in 표준국어대사전 (국립국어원).
+
+---
+
+## 01 · 入 — 입 (ip) · "enter, go in"  — 2026-12-22
+
+**Poster:** `roots/posters/01-ip.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 투입 | 投入 | input, putting in | 投 = throw |
+| 수입 | 收入 | income | 收 = take in (≠ 輸入 import — see 04) |
+| 입구 | 入口 | entrance | 口 = mouth, opening |
+| 출입 | 出入 | going in and out · access | 出 = out |
+
+**Hook:** 입 is IN. 입구 is the mouth (口) you go in through. 투입 is throwing (投) something in.
+**Work use:** 현장에 인력을 투입합니다 — "we're putting staff on site." (현장 = site, 인력 = manpower)
+**Sound:** 입구 [입꾸] · 출입 [추립] · 투입하다 [투이파다] (ㅂ+ㅎ → ㅍ)
+
+---
+
+## 02 · 產 — 산 (san) · "give birth, produce"  — 2026-12-22
+
+**Poster:** `roots/posters/02-san.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 생산 | 生産 | production | 生 = life, birth |
+| 산업 | 産業 | industry | 業 = work, trade |
+| 국산 | 國産 | made in Korea | 國 = country |
+| 재산 | 財産 | property, assets | 財 = wealth |
+
+**Hook:** 산 is what gets produced or born: 생산, 국산, 출산 (giving birth).
+**Watch out:** 산 山 (mountain) is a different character — 등산 登山 is 山, not 產. Same sound, two roots.
+
+---
+
+## 03 · 動 — 동 (dong) · "move"  — 2026-12-22 (recalled)
+
+**Poster:** `roots/posters/03-dong.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 부동산 | 不動産 | real estate | 不 not + 動 move + 產 property |
+| 운동 | 運動 | exercise, movement | 運 = carry round |
+| 활동 | 活動 | activity | 活 = live |
+| 자동 | 自動 | automatic | 自 = self |
+
+**Hook:** 부동산 = property (產) that does **not** (不) **move** (動). 동산 動産 is the stuff that does move — cash, cars.
+**Link:** 부동산 carries two of your roots at once — 動 (동) + 產 (산). That is why 不動産 and 生産 feel related: same 산.
+
+---
+
+## 04 · 輸 — 수 (su) · "send, haul"  — 2026-12-22
+
+**Poster:** `roots/posters/04-su.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 수입 | 輸入 | import | 入 = in |
+| 수출 | 輸出 | export | 出 = out |
+| 수송 | 輸送 | transport | 送 = send off |
+| 운수 | 運輸 | haulage, transport | 運 = carry |
+
+**Hook:** 수 輸 is just "haul" — direction comes from the second half: 輸入 in, 輸出 out.
+**Watch out:** same sound, two hanja — 수입 收入 *income* (收 take in) vs 수입 輸入 *import* (輸 haul).
+**Shape:** 車 (cart) + 俞 (sound) = 16 strokes; think of a cart loaded and sent.
+**Work use:** 수입 부품 = imported parts · 수출 물량 = export volume · 수송 계획 = shipping plan.
+
+---
+
+## 05 · 出 — 출 (chul) · "go out, exit"  — 2026-12-22
+
+**Poster:** `roots/posters/05-chul.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 출입 | 出入 | going in and out · access | 入 = in |
+| 출구 | 出口 | exit | 口 = mouth, opening |
+| 출장 | 出張 | business trip | 張 = stretch out |
+| 출발 | 出發 | departure | 發 = set off |
+
+**Hook:** 출 is OUT — the twin of 입. 출구 is the mouth you leave by; 출장 is going out to work elsewhere.
+**Pair:** 입구 入口 entrance ↔ 출구 出口 exit.
+**Sound:** 출입 [추립] (tensified ㅊ + ㄹ) · 출장 [출짱].
+
+---
+
+### Log format (for new entries)
+One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, poster path, a 4-word table (word · hanja · English · the other half), a one-line hook, a work-use sentence. Then add the same object to `roots.json`, run `python3 poster.py`, then `python3 gallery.py` to rebuild the gallery page.
+
+---
+
+### Roots seen but not yet logged (candidates)
+- 長 (장) head/chief — 부장 部長 · 사장 社長 · 회장 會長 · 팀장 組長 (still queued)
+- 收 (수) take in — 수입 收入 · 수익 收益 · 수집 收集 — the other 수입
+- 送 (송) send — 수송 輸送 · 운송 運送 · 발송 發送
