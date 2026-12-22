@@ -90,6 +90,24 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ---
 
+## 06 · 寫 — 사 (sa) · "copy out, write down"  — 2026-12-22
+
+**Poster:** `posters/06-sa.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 복사 | 複寫 | photocopy, copy | 複 = doubled |
+| 사진 | 寫眞 | photograph | 眞 = true — "the truth copied" |
+| 묘사 | 描寫 | description, portrayal | 描 = trace, draw |
+| 복사기 | 複寫機 | copier | 機 = machine |
+
+**Hook:** 寫 is the 사 in 복사기 and in 사진 — one and the same 사. 複寫 = copied again (複); 寫眞 = "the truth, copied".
+**Watch out:** same sound, other hanja — 社 company (회사) · 事 matter (사무) · 四 four · 史 history.
+**Work use:** 복사기 고장 났어요? = is the copier broken? · 사진 첨부합니다 = I'm attaching a photo.
+**Came from hearing 복사기** — his own catch; 機 (기, machine) is the next obvious root: 기계 機械 · 비행기 飛行機 · 복사기 複寫機.
+
+---
+
 ### Log format (for new entries)
 One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, poster path, a 4-word table (word · hanja · English · the other half), a one-line hook, a work-use sentence. Then add the same object to `roots.json`, run `python3 poster.py`, then `python3 gallery.py` to rebuild the gallery page.
 
@@ -98,4 +116,5 @@ One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, p
 ### Roots seen but not yet logged (candidates)
 - 長 (장) head/chief — 부장 部長 · 사장 社長 · 회장 會長 · 팀장 組長 (still queued)
 - 收 (수) take in — 수입 收入 · 수익 收益 · 수집 收集 — the other 수입
+- 機 (기) machine — 복사기 複寫機 · 기계 機械 · 비행기 飛行機 · 기회 機會
 - 送 (송) send — 수송 輸送 · 운송 運送 · 발송 發送

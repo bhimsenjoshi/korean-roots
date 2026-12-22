@@ -1,252 +1,302 @@
 [
-  {
-    "no": 1,
-    "char": "入",
-    "name": "들 입",
-    "syl": "입",
-    "rom": "ip",
-    "mean": "enter · go in",
-    "accent": "#5ec8a8",
-    "date": "2026-12-22",
-    "words": [
-      {
-        "ko": "투입",
-        "before": "투",
-        "root": "입",
-        "after": "",
-        "hanja": "投入",
-        "en": "input · putting in",
-        "note": "投 = throw"
-      },
-      {
-        "ko": "수입",
-        "before": "수",
-        "root": "입",
-        "after": "",
-        "hanja": "收入",
-        "en": "income",
-        "note": "收 = take in · ≠ 輸 (root 4)"
-      },
-      {
-        "ko": "입구",
-        "before": "",
-        "root": "입",
-        "after": "구",
-        "hanja": "入口",
-        "en": "entrance",
-        "note": "口 = mouth, opening"
-      },
-      {
-        "ko": "출입",
-        "before": "출",
-        "root": "입",
-        "after": "",
-        "hanja": "出入",
-        "en": "going in and out · access",
-        "note": "出 = out"
-      }
-    ],
-    "hook": "입 is IN. 입구 is the mouth (구) you go in through. 투입 is throwing (투) something in.",
-    "caveat": ""
-  },
-  {
-    "no": 2,
-    "char": "產",
-    "name": "낳을 산",
-    "syl": "산",
-    "rom": "san",
-    "mean": "give birth · produce",
-    "accent": "#f0a35e",
-    "date": "2026-12-22",
-    "words": [
-      {
-        "ko": "생산",
-        "before": "생",
-        "root": "산",
-        "after": "",
-        "hanja": "生産",
-        "en": "production",
-        "note": "生 = life, birth"
-      },
-      {
-        "ko": "산업",
-        "before": "",
-        "root": "산",
-        "after": "업",
-        "hanja": "産業",
-        "en": "industry",
-        "note": "業 = work, trade"
-      },
-      {
-        "ko": "국산",
-        "before": "국",
-        "root": "산",
-        "after": "",
-        "hanja": "國産",
-        "en": "made in Korea",
-        "note": "國 = country"
-      },
-      {
-        "ko": "재산",
-        "before": "재",
-        "root": "산",
-        "after": "",
-        "hanja": "財産",
-        "en": "property, assets",
-        "note": "財 = wealth"
-      }
-    ],
-    "hook": "산 is what gets produced or born: 생산, 국산, 출산 (giving birth).",
-    "caveat": "Watch out: 산 山 (mountain) is a different character. 등산 登山 = 山, not 產."
-  },
-  {
-    "no": 3,
-    "char": "動",
-    "name": "움직일 동",
-    "syl": "동",
-    "rom": "dong",
-    "mean": "move · movement",
-    "accent": "#7aa8f0",
-    "date": "2026-12-22",
-    "words": [
-      {
-        "ko": "부동산",
-        "before": "부",
-        "root": "동",
-        "after": "산",
-        "hanja": "不動産",
-        "en": "real estate",
-        "note": "不 not + 動 move + 産 property"
-      },
-      {
-        "ko": "운동",
-        "before": "운",
-        "root": "동",
-        "after": "",
-        "hanja": "運動",
-        "en": "exercise, movement",
-        "note": "運 = carry round"
-      },
-      {
-        "ko": "활동",
-        "before": "활",
-        "root": "동",
-        "after": "",
-        "hanja": "活動",
-        "en": "activity",
-        "note": "活 = live"
-      },
-      {
-        "ko": "자동",
-        "before": "자",
-        "root": "동",
-        "after": "",
-        "hanja": "自動",
-        "en": "automatic",
-        "note": "自 = self"
-      }
-    ],
-    "hook": "부동산 = property (產) that does not (不) move (動). 동산 動産 is the stuff that does — cash, cars.",
-    "caveat": "부동산 holds two of your roots: 動 (move) + 產 (산, property)."
-  },
-  {
-    "no": 4,
-    "char": "輸",
-    "name": "보낼 수",
-    "syl": "수",
-    "rom": "su",
-    "mean": "send · haul",
-    "accent": "#b18cf0",
-    "date": "2026-12-22",
-    "words": [
-      {
-        "ko": "수입",
-        "before": "",
-        "root": "수",
-        "after": "입",
-        "hanja": "輸入",
-        "en": "import",
-        "note": "入 = in"
-      },
-      {
-        "ko": "수출",
-        "before": "",
-        "root": "수",
-        "after": "출",
-        "hanja": "輸出",
-        "en": "export",
-        "note": "出 = out"
-      },
-      {
-        "ko": "수송",
-        "before": "",
-        "root": "수",
-        "after": "송",
-        "hanja": "輸送",
-        "en": "transport",
-        "note": "送 = send off"
-      },
-      {
-        "ko": "운수",
-        "before": "운",
-        "root": "수",
-        "after": "",
-        "hanja": "運輸",
-        "en": "haulage, transport",
-        "note": "運 = carry"
-      }
-    ],
-    "hook": "수 輸 is just 'haul'. Direction comes from the second half: 輸入 in, 輸出 out.",
-    "caveat": "Same sound, two hanja: 수입 收入 = income (收 take in) · 수입 輸入 = import (輸 haul)."
-  },
-  {
-    "no": 5,
-    "char": "出",
-    "name": "날 출",
-    "syl": "출",
-    "rom": "chul",
-    "mean": "go out · exit",
-    "accent": "#f2d06b",
-    "date": "2026-12-22",
-    "words": [
-      {
-        "ko": "출입",
-        "before": "",
-        "root": "출",
-        "after": "입",
-        "hanja": "出入",
-        "en": "going in and out · access",
-        "note": "入 = in"
-      },
-      {
-        "ko": "출구",
-        "before": "",
-        "root": "출",
-        "after": "구",
-        "hanja": "出口",
-        "en": "exit",
-        "note": "口 = mouth, opening"
-      },
-      {
-        "ko": "출장",
-        "before": "",
-        "root": "출",
-        "after": "장",
-        "hanja": "出張",
-        "en": "business trip",
-        "note": "張 = stretch out"
-      },
-      {
-        "ko": "출발",
-        "before": "",
-        "root": "출",
-        "after": "발",
-        "hanja": "出發",
-        "en": "departure",
-        "note": "發 = set off"
-      }
-    ],
-    "hook": "출 is OUT — the twin of 입. 출구 is the mouth you leave by; 출장 is going out to work elsewhere.",
-    "caveat": "Pair them: 입구 入口 entrance ↔ 출구 出口 exit."
-  }
+ {
+  "no": 1,
+  "char": "入",
+  "name": "들 입",
+  "syl": "입",
+  "rom": "ip",
+  "mean": "enter · go in",
+  "accent": "#5ec8a8",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "투입",
+    "before": "투",
+    "root": "입",
+    "after": "",
+    "hanja": "投入",
+    "en": "input · putting in",
+    "note": "投 = throw"
+   },
+   {
+    "ko": "수입",
+    "before": "수",
+    "root": "입",
+    "after": "",
+    "hanja": "收入",
+    "en": "income",
+    "note": "收 = take in · ≠ 輸 (root 4)"
+   },
+   {
+    "ko": "입구",
+    "before": "",
+    "root": "입",
+    "after": "구",
+    "hanja": "入口",
+    "en": "entrance",
+    "note": "口 = mouth, opening"
+   },
+   {
+    "ko": "출입",
+    "before": "출",
+    "root": "입",
+    "after": "",
+    "hanja": "出入",
+    "en": "going in and out · access",
+    "note": "出 = out"
+   }
+  ],
+  "hook": "입 is IN. 입구 is the mouth (구) you go in through. 투입 is throwing (투) something in.",
+  "caveat": ""
+ },
+ {
+  "no": 2,
+  "char": "產",
+  "name": "낳을 산",
+  "syl": "산",
+  "rom": "san",
+  "mean": "give birth · produce",
+  "accent": "#f0a35e",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "생산",
+    "before": "생",
+    "root": "산",
+    "after": "",
+    "hanja": "生産",
+    "en": "production",
+    "note": "生 = life, birth"
+   },
+   {
+    "ko": "산업",
+    "before": "",
+    "root": "산",
+    "after": "업",
+    "hanja": "産業",
+    "en": "industry",
+    "note": "業 = work, trade"
+   },
+   {
+    "ko": "국산",
+    "before": "국",
+    "root": "산",
+    "after": "",
+    "hanja": "國産",
+    "en": "made in Korea",
+    "note": "國 = country"
+   },
+   {
+    "ko": "재산",
+    "before": "재",
+    "root": "산",
+    "after": "",
+    "hanja": "財産",
+    "en": "property, assets",
+    "note": "財 = wealth"
+   }
+  ],
+  "hook": "산 is what gets produced or born: 생산, 국산, 출산 (giving birth).",
+  "caveat": "Watch out: 산 山 (mountain) is a different character. 등산 登山 = 山, not 產."
+ },
+ {
+  "no": 3,
+  "char": "動",
+  "name": "움직일 동",
+  "syl": "동",
+  "rom": "dong",
+  "mean": "move · movement",
+  "accent": "#7aa8f0",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "부동산",
+    "before": "부",
+    "root": "동",
+    "after": "산",
+    "hanja": "不動産",
+    "en": "real estate",
+    "note": "不 not + 動 move + 産 property"
+   },
+   {
+    "ko": "운동",
+    "before": "운",
+    "root": "동",
+    "after": "",
+    "hanja": "運動",
+    "en": "exercise, movement",
+    "note": "運 = carry round"
+   },
+   {
+    "ko": "활동",
+    "before": "활",
+    "root": "동",
+    "after": "",
+    "hanja": "活動",
+    "en": "activity",
+    "note": "活 = live"
+   },
+   {
+    "ko": "자동",
+    "before": "자",
+    "root": "동",
+    "after": "",
+    "hanja": "自動",
+    "en": "automatic",
+    "note": "自 = self"
+   }
+  ],
+  "hook": "부동산 = property (產) that does not (不) move (動). 동산 動産 is the stuff that does — cash, cars.",
+  "caveat": "부동산 holds two of your roots: 動 (move) + 產 (산, property)."
+ },
+ {
+  "no": 4,
+  "char": "輸",
+  "name": "보낼 수",
+  "syl": "수",
+  "rom": "su",
+  "mean": "send · haul",
+  "accent": "#b18cf0",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "수입",
+    "before": "",
+    "root": "수",
+    "after": "입",
+    "hanja": "輸入",
+    "en": "import",
+    "note": "入 = in"
+   },
+   {
+    "ko": "수출",
+    "before": "",
+    "root": "수",
+    "after": "출",
+    "hanja": "輸出",
+    "en": "export",
+    "note": "出 = out"
+   },
+   {
+    "ko": "수송",
+    "before": "",
+    "root": "수",
+    "after": "송",
+    "hanja": "輸送",
+    "en": "transport",
+    "note": "送 = send off"
+   },
+   {
+    "ko": "운수",
+    "before": "운",
+    "root": "수",
+    "after": "",
+    "hanja": "運輸",
+    "en": "haulage, transport",
+    "note": "運 = carry"
+   }
+  ],
+  "hook": "수 輸 is just 'haul'. Direction comes from the second half: 輸入 in, 輸出 out.",
+  "caveat": "Same sound, two hanja: 수입 收入 = income (收 take in) · 수입 輸入 = import (輸 haul)."
+ },
+ {
+  "no": 5,
+  "char": "出",
+  "name": "날 출",
+  "syl": "출",
+  "rom": "chul",
+  "mean": "go out · exit",
+  "accent": "#f2d06b",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "출입",
+    "before": "",
+    "root": "출",
+    "after": "입",
+    "hanja": "出入",
+    "en": "going in and out · access",
+    "note": "入 = in"
+   },
+   {
+    "ko": "출구",
+    "before": "",
+    "root": "출",
+    "after": "구",
+    "hanja": "出口",
+    "en": "exit",
+    "note": "口 = mouth, opening"
+   },
+   {
+    "ko": "출장",
+    "before": "",
+    "root": "출",
+    "after": "장",
+    "hanja": "出張",
+    "en": "business trip",
+    "note": "張 = stretch out"
+   },
+   {
+    "ko": "출발",
+    "before": "",
+    "root": "출",
+    "after": "발",
+    "hanja": "出發",
+    "en": "departure",
+    "note": "發 = set off"
+   }
+  ],
+  "hook": "출 is OUT — the twin of 입. 출구 is the mouth you leave by; 출장 is going out to work elsewhere.",
+  "caveat": "Pair them: 입구 入口 entrance ↔ 출구 出口 exit."
+ },
+ {
+  "no": 6,
+  "char": "寫",
+  "name": "베낄 사",
+  "syl": "사",
+  "rom": "sa",
+  "mean": "copy out · write down",
+  "accent": "#e86f8e",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "복사",
+    "before": "복",
+    "root": "사",
+    "after": "",
+    "hanja": "複寫",
+    "en": "photocopy, copy",
+    "note": "複 = doubled"
+   },
+   {
+    "ko": "사진",
+    "before": "",
+    "root": "사",
+    "after": "진",
+    "hanja": "寫眞",
+    "en": "photograph",
+    "note": "眞 = true — 'the truth copied'"
+   },
+   {
+    "ko": "묘사",
+    "before": "묘",
+    "root": "사",
+    "after": "",
+    "hanja": "描寫",
+    "en": "description, portrayal",
+    "note": "描 = trace, draw"
+   },
+   {
+    "ko": "복사기",
+    "before": "복",
+    "root": "사",
+    "after": "기",
+    "hanja": "複寫機",
+    "en": "copier",
+    "note": "機 = machine"
+   }
+  ],
+  "hook": "寫 is the 사 in 복사기 and in 사진 — one and the same 사. 寫眞 = 'the truth, copied'.",
+  "caveat": "sounds like 사 but different hanja: 社 company (회사) · 事 matter · 四 four · 史 history."
+ }
 ]
