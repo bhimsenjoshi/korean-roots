@@ -398,5 +398,55 @@
   ],
   "hook": "眞 = 참, the real thing. 寫眞 = the copied truth → a photograph. 진심 = the true heart.",
   "caveat": "same sound 진: 進 advance (진행 進行) · 珍 precious (진귀) · 盡 exhaust."
+ },
+ {
+  "no": 9,
+  "char": "典",
+  "name": "법 전",
+  "syl": "전",
+  "rom": "jeon",
+  "mean": "canon · the official book",
+  "accent": "#f07a6a",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "사전",
+    "before": "사",
+    "root": "전",
+    "after": "",
+    "hanja": "辭典",
+    "en": "dictionary",
+    "note": "辭 = words, speech"
+   },
+   {
+    "ko": "백과사전",
+    "before": "백과사",
+    "root": "전",
+    "after": "",
+    "hanja": "百科事典",
+    "en": "encyclopedia",
+    "note": "事 = things, 百科 all fields"
+   },
+   {
+    "ko": "고전",
+    "before": "고",
+    "root": "전",
+    "after": "",
+    "hanja": "古典",
+    "en": "the classics",
+    "note": "古 = old"
+   },
+   {
+    "ko": "전례",
+    "before": "",
+    "root": "전",
+    "after": "례",
+    "hanja": "典禮",
+    "en": "ceremony, rite",
+    "note": "禮 = rite"
+   }
+  ],
+  "hook": "典 = the authoritative book. 辭典 = the canon of words → dictionary; 古典 = the old canon → classics.",
+  "caveat": "사전 辭典 ≠ 사전 事前 (in advance). And 전: 前 before · 電 electric · 傳 pass on · 全 whole."
  }
 ]

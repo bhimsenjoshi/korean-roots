@@ -140,6 +140,23 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ---
 
+## 09 · 典 — 전 (jeon) · "canon, the official book"  — 2026-12-22
+
+**Poster:** `posters/09-jeon.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 사전 | 辭典 | dictionary | 辭 = words, speech |
+| 백과사전 | 百科事典 | encyclopedia | 事 = things · 百科 = all fields |
+| 고전 | 古典 | the classics | 古 = old |
+| 전례 | 典禮 | ceremony, rite | 禮 = rite |
+
+**Hook:** 典 = the authoritative book. 辭典 = the canon of words → dictionary; 古典 = the old canon → classics.
+**Watch out:** 사전 辭典 (dictionary) ≠ 사전 事前 (in advance). And 전: 前 before · 電 electric (전화) · 傳 pass on (전송) · 全 whole (전체).
+**Came from 사전** — his own catch, straight after 眞 (사진).
+
+---
+
 ### Log format (for new entries)
 One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, poster path, a 4-word table (word · hanja · English · the other half), a one-line hook, a work-use sentence. Then add the same object to `roots.json`, run `python3 poster.py`, then `python3 gallery.py` to rebuild the gallery page.
 
