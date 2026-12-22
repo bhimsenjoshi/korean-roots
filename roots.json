@@ -298,5 +298,55 @@
   ],
   "hook": "寫 is the 사 in 복사기 and in 사진 — one and the same 사. 寫眞 = 'the truth, copied'.",
   "caveat": "sounds like 사 but different hanja: 社 company (회사) · 事 matter · 四 four · 史 history."
+ },
+ {
+  "no": 7,
+  "char": "複",
+  "name": "겹칠 복",
+  "syl": "복",
+  "rom": "bok",
+  "mean": "doubled · repeated",
+  "accent": "#c8e06a",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "복사",
+    "before": "",
+    "root": "복",
+    "after": "사",
+    "hanja": "複寫",
+    "en": "photocopy, copy",
+    "note": "寫 = copy out"
+   },
+   {
+    "ko": "중복",
+    "before": "중",
+    "root": "복",
+    "after": "",
+    "hanja": "重複",
+    "en": "duplication, overlap",
+    "note": "重 = heavy, again"
+   },
+   {
+    "ko": "복잡",
+    "before": "",
+    "root": "복",
+    "after": "잡",
+    "hanja": "複雜",
+    "en": "complex, crowded",
+    "note": "雜 = mixed"
+   },
+   {
+    "ko": "복제",
+    "before": "",
+    "root": "복",
+    "after": "제",
+    "hanja": "複製",
+    "en": "reproduction, copy",
+    "note": "製 = make"
+   }
+  ],
+  "hook": "複 = the doubled one. 복사 複寫 = the page copied twice; 중복 重複 = stacked again ⇒ overlap.",
+  "caveat": "same sound 복: 復 return (복습, 회복) · 福 luck (행복)."
  }
 ]

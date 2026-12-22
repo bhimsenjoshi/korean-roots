@@ -108,6 +108,22 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ---
 
+## 07 · 複 — 복 (bok) · "doubled, repeated"  — 2026-12-22
+
+**Poster:** `posters/07-bok.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 복사 | 複寫 | photocopy, copy | 寫 = copy out |
+| 중복 | 重複 | duplication, overlap | 重 = heavy, again |
+| 복잡 | 複雜 | complex, crowded | 雜 = mixed |
+| 복제 | 複製 | reproduction, copy | 製 = make |
+
+**Hook:** 複 = the doubled one. 복사 複寫 = the page copied twice; 중복 重複 = stacked again ⇒ overlap.
+**Watch out:** same sound 복, other hanja — 復 return (복습 復習, 회복 回復) · 福 luck (행복 幸福).
+
+---
+
 ### Log format (for new entries)
 One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, poster path, a 4-word table (word · hanja · English · the other half), a one-line hook, a work-use sentence. Then add the same object to `roots.json`, run `python3 poster.py`, then `python3 gallery.py` to rebuild the gallery page.
 
