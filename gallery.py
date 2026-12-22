@@ -23,6 +23,18 @@ for r in roots:
     </div>
   </article>""")
 
+maps = ""
+try:
+    _s = json.load(open(os.path.join(HOME, "sounds.json"), encoding="utf-8"))
+    _s = [_s] if isinstance(_s, dict) else _s
+    maps = "".join(
+        f'''<figure class="map"><img src="posters/chart-{m['rom']}.png" alt="{m['syl']} sound map"><figcaption>
+        <b>{m['title']}</b> — {m['sub']} ({len(m['nodes'])} hanja)</figcaption></figure>'''
+        for m in _s
+    )
+except FileNotFoundError:
+    pass
+
 html = f"""<!doctype html>
 <html lang="ko">
 <head>
@@ -48,6 +60,10 @@ html = f"""<!doctype html>
   .meta ul {{ margin:0; padding:0; list-style:none; font-size:14px; }}
   .meta li {{ color:var(--txt); opacity:.9; }}
   .meta li span {{ color:var(--dim); }}
+  .map {{ margin:0 0 30px; }}
+  .map img {{ display:block; width:100%; border-radius:20px; }}
+  .map figcaption {{ margin-top:10px; color:var(--muted); font-size:14px; }}
+  .map figcaption b {{ color:var(--txt); }}
   footer {{ margin-top:44px; color:var(--dim); font-size:13px; }}
 </style>
 </head>
@@ -57,6 +73,7 @@ html = f"""<!doctype html>
     <h1>한자 어근 노트</h1>
     <p>One root a week, four words each. Every root is checked against 표준국어대사전 before it lands here.</p>
   </header>
+  {maps}
   <div class="grid">{''.join(cards)}
   </div>
   <footer>{len(roots)} roots · 김세인 · 2026</footer>
