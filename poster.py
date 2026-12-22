@@ -3,7 +3,7 @@
 
 Usage:  python3 poster.py            # render every root
         python3 poster.py 입 산       # render only these (match on syl or char)
-Output: roots/posters/<no>-<syl>.png
+Output: posters/<no>-<rom>.png (repo root, so GitHub Pages serves it)
 """
 import json, os, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -127,7 +127,7 @@ def render(r):
 
     d.text((72, H - 58), "김세인 · 한국어 어근 노트", font=sans(22), fill=DIM)
 
-    out = os.path.join(HOME, "roots", "posters", "%02d-%s.png" % (r["no"], r["rom"]))
+    out = os.path.join(HOME, "posters", "%02d-%s.png" % (r["no"], r["rom"]))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     img.save(out)
     return out

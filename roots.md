@@ -1,14 +1,14 @@
 # 어근 노트 — Bhim's root-word log
 
 Every root you meet gets logged here, then turned into a poster.
-Posters: `roots/posters/<no>-<syl>.png` · source data: `roots.json` · re-render: `python3 poster.py`
+Posters: `posters/<no>-<syl>.png` · source data: `roots.json` · re-render: `python3 poster.py`
 Rule: a root is only logged after the hanja is checked in 표준국어대사전 (국립국어원).
 
 ---
 
 ## 01 · 入 — 입 (ip) · "enter, go in"  — 2026-12-22
 
-**Poster:** `roots/posters/01-ip.png`
+**Poster:** `posters/01-ip.png`
 
 | word | hanja | meaning | the other half |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ## 02 · 產 — 산 (san) · "give birth, produce"  — 2026-12-22
 
-**Poster:** `roots/posters/02-san.png`
+**Poster:** `posters/02-san.png`
 
 | word | hanja | meaning | the other half |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ## 03 · 動 — 동 (dong) · "move"  — 2026-12-22 (recalled)
 
-**Poster:** `roots/posters/03-dong.png`
+**Poster:** `posters/03-dong.png`
 
 | word | hanja | meaning | the other half |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ## 04 · 輸 — 수 (su) · "send, haul"  — 2026-12-22
 
-**Poster:** `roots/posters/04-su.png`
+**Poster:** `posters/04-su.png`
 
 | word | hanja | meaning | the other half |
 |---|---|---|---|
@@ -75,7 +75,7 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ## 05 · 出 — 출 (chul) · "go out, exit"  — 2026-12-22
 
-**Poster:** `roots/posters/05-chul.png`
+**Poster:** `posters/05-chul.png`
 
 | word | hanja | meaning | the other half |
 |---|---|---|---|

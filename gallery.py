@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build roots/index.html — a single-file gallery of the root posters, ready to host.
+"""Build index.html (repo root) — a single-file gallery of the root posters, ready to host.
 
 Usage: python3 gallery.py     (run after poster.py when a root is added)
 """
@@ -64,6 +64,6 @@ html = f"""<!doctype html>
 </body>
 </html>
 """
-out = os.path.join(HOME, "roots", "index.html")
+out = os.path.join(HOME, "index.html")
 open(out, "w", encoding="utf-8").write(html)
 print("wrote", out)
