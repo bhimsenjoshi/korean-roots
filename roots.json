@@ -348,5 +348,55 @@
   ],
   "hook": "複 = the doubled one. 복사 複寫 = the page copied twice; 중복 重複 = stacked again ⇒ overlap.",
   "caveat": "same sound 복: 復 return (복습, 회복) · 福 luck (행복)."
+ },
+ {
+  "no": 8,
+  "char": "眞",
+  "name": "참 진",
+  "syl": "진",
+  "rom": "jin",
+  "mean": "true · real",
+  "accent": "#6fd3f0",
+  "date": "2026-12-22",
+  "words": [
+   {
+    "ko": "사진",
+    "before": "사",
+    "root": "진",
+    "after": "",
+    "hanja": "寫眞",
+    "en": "photograph",
+    "note": "寫 = copy out"
+   },
+   {
+    "ko": "진실",
+    "before": "",
+    "root": "진",
+    "after": "실",
+    "hanja": "眞實",
+    "en": "truth, reality",
+    "note": "實 = fruit, solid"
+   },
+   {
+    "ko": "진심",
+    "before": "",
+    "root": "진",
+    "after": "심",
+    "hanja": "眞心",
+    "en": "sincere feeling",
+    "note": "心 = heart"
+   },
+   {
+    "ko": "진리",
+    "before": "",
+    "root": "진",
+    "after": "리",
+    "hanja": "眞理",
+    "en": "truth, principle",
+    "note": "理 = reason"
+   }
+  ],
+  "hook": "眞 = 참, the real thing. 寫眞 = the copied truth → a photograph. 진심 = the true heart.",
+  "caveat": "same sound 진: 進 advance (진행 進行) · 珍 precious (진귀) · 盡 exhaust."
  }
 ]

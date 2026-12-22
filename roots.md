@@ -124,6 +124,22 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 
 ---
 
+## 08 · 眞 — 진 (jin) · "true, real"  — 2026-12-22
+
+**Poster:** `posters/08-jin.png`
+
+| word | hanja | meaning | the other half |
+|---|---|---|---|
+| 사진 | 寫眞 | photograph | 寫 = copy out |
+| 진실 | 眞實 | truth, reality | 實 = fruit, solid |
+| 진심 | 眞心 | sincere feeling | 心 = heart |
+| 진리 | 眞理 | truth, principle | 理 = reason |
+
+**Hook:** 眞 = 참, the real thing. 寫眞 = the copied truth → a photograph; 진심 = the true heart.
+**Watch out:** same sound 진 — 進 advance (진행 進行) · 珍 precious (진귀) · 盡 exhaust.
+
+---
+
 ### Log format (for new entries)
 One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, poster path, a 4-word table (word · hanja · English · the other half), a one-line hook, a work-use sentence. Then add the same object to `roots.json`, run `python3 poster.py`, then `python3 gallery.py` to rebuild the gallery page.
 
