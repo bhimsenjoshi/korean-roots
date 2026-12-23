@@ -53,12 +53,18 @@ h1 em{font-style:normal;color:var(--acc)}
 .stats span{color:var(--mut);font-size:13px}
 /* sections */
 section{padding-top:34px}
-.sh{display:flex;align-items:baseline;gap:12px;margin:0 0 14px}
-.sh h2{font-family:"Noto Serif KR",serif;font-weight:600;font-size:22px;margin:0}
-.sh p{color:var(--mut);font-size:14px;margin:0}
-/* sound map */
-.mapbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:10px;cursor:zoom-in;overflow:hidden}
-.mapbox img{display:block;width:100%;border-radius:12px}
+.sh{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:0 0 14px}
+.sh h2{font-family:"Noto Serif KR",serif;font-weight:600;font-size:22px;margin:0;white-space:nowrap;flex:0 0 auto}
+.sh h2 small{color:var(--mut);font-weight:400;font-size:14px}
+.sh p{color:var(--mut);font-size:14px;margin:0;flex:1 1 220px;min-width:0;overflow-wrap:anywhere}
+/* sound map — compact card, click to zoom */
+.maps{display:flex;flex-wrap:wrap;gap:14px}
+.mapcard{display:block;width:min(300px,100%);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:10px;
+ color:var(--txt);font:inherit;text-align:left;cursor:zoom-in;transition:.16s}
+.mapcard:hover{border-color:var(--acc);transform:translateY(-2px)}
+.mapcard img{display:block;width:100%;border-radius:12px}
+.mapcard .cap{display:flex;align-items:center;gap:8px;padding:10px 4px 2px;font-size:13px;color:var(--mut)}
+.mapcard .cap b{font-family:"Noto Serif KR",serif;font-size:19px;color:var(--acc);font-weight:600}
 /* roots */
 .roots{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px}
 .rc{position:relative;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 12px 12px;
@@ -70,8 +76,7 @@ section{padding-top:34px}
 .rc .mean{display:block;color:var(--mut);font-size:12px;line-height:1.35;margin-top:2px}
 .rc .n{position:absolute;top:10px;right:10px;font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:1px 7px}
 /* word chips */
-.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 12px}
 .chip{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
 .chip b{color:var(--txt);font-weight:600;margin-right:6px;font-family:"Noto Serif KR",serif}
 .chip.on{color:#0b1116;background:var(--c,var(--acc));border-color:transparent}
@@ -111,7 +116,9 @@ section{padding-top:34px}
 .mwords b{font-size:16px}
 .mwords span{color:var(--mut);font-size:12px;display:block}
 footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
-@media(max-width:560px){.mwords{grid-template-columns:1fr}.bar nav a:nth-child(1){display:none}}
+@media(max-width:560px){.mwords{grid-template-columns:1fr}.bar nav a.hidem{display:none}
+ .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+ .sh p{flex-basis:100%}}
 """
 
 def highlight(sentence, word):
@@ -149,12 +156,14 @@ for w in words:
 
 maps = ""
 if sounds:
-    s = sounds[0]
-    maps = f'''<section id="map"><div class="sh"><h2>소리 지도</h2><p>{html.escape(s["title"])} — {html.escape(s["sub"])}</p></div>
-<div class="mapbox" onclick="openMap()"><img src="posters/chart-{s["rom"]}.png" alt="{html.escape(s["syl"])} sound map"></div></section>'''
+    mcards = "".join(
+        f'''<button class="mapcard" onclick="openMap('{s["rom"]}')"><img src="posters/chart-{s["rom"]}.png" alt="{html.escape(s["syl"])} sound map">
+<div class="cap"><b>{html.escape(s["syl"])}</b><span>{html.escape(s["title"])} · 크게 보기</span></div></button>'''
+        for s in sounds)
+    maps = f'''<section id="map"><div class="sh"><h2>소리 지도</h2><p>같은 소리, 다른 글자 — {len(sounds)}개</p></div><div class="maps">{mcards}</div></section>'''
 
 js = """
-const ROOTS = __ROOTS__, WORDS = __WORDS__;
+const ROOTS = __ROOTS__, WORDS = __WORDS__, SOUNDS = __SOUNDS__;
 const cards=[...document.querySelectorAll('.w')], chips=[...document.querySelectorAll('.chip')];
 let flt='all', q='';
 function apply(){
@@ -191,9 +200,10 @@ function openRoot(no){
   document.getElementById('modal').dataset.focus=true;
 }
 function closeM(){ document.getElementById('modal').classList.remove('on'); document.body.style.overflow=''; history.replaceState(null,'','#'); }
-function openMap(){
-  document.getElementById('mbox').innerHTML = `<div class="mhead"><div><h3>소리 지도 · 전</h3><p>하나의 소리, 아홉 가지 뜻</p></div><button class="x" onclick="closeM()">✕</button></div>
-   <img src="posters/chart-jeon.png" alt="전 sound map">`;
+function openMap(rom){
+  const s = SOUNDS.find(x=>x.rom===rom) || SOUNDS[0]; if(!s) return;
+  document.getElementById('mbox').innerHTML = `<div class="mhead"><div><h3>소리 지도 · ${s.syl}</h3><p>${s.title} — ${s.sub}</p></div><button class="x" onclick="closeM()">✕</button></div>
+   <img src="posters/chart-${s.rom}.png" alt="${s.syl} sound map">`;
   document.getElementById('modal').classList.add('on'); document.body.style.overflow='hidden';
 }
 document.getElementById('modal').addEventListener('click', e=>{ if(e.target.id==='modal') closeM(); });
@@ -203,6 +213,7 @@ apply();
 """
 js = js.replace("__ROOTS__", json.dumps([{k: r[k] for k in ("no","char","name","syl","rom","mean","accent","hook","caveat")} for r in roots], ensure_ascii=False))
 js = js.replace("__WORDS__", json.dumps([{"ko": w["ko"], "hanja": w["hanja"], "en": w["en"], "usage": w["usage"]} for w in words], ensure_ascii=False))
+js = js.replace("__SOUNDS__", json.dumps([{k: s[k] for k in ("syl", "rom", "title", "sub")} for s in sounds], ensure_ascii=False))
 
 doc = f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -212,7 +223,7 @@ doc = f"""<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
 <style>{css}</style></head><body>
 <div class="bar"><div class="in"><div class="logo">한자 <span>어근</span> 노트</div>
-<nav><a href="#map">소리 지도</a><a href="#roots">뿌리</a><a href="#words">단어</a></nav></div></div>
+<nav><a href="#roots">뿌리</a><a href="#map" class="hidem">소리 지도</a><a href="#words">단어</a></nav></div></div>
 <div class="wrap">
 <div class="hero"><p class="kick">현대자동차 · 김세인 · 2026</p>
 <h1>글자 하나로<br><em>낯선 단어</em>를 읽습니다</h1>
@@ -220,8 +231,8 @@ doc = f"""<!doctype html>
 <div class="search">🔎<input id="q" placeholder="복사, 寫, entrance, 팀장님…" autocomplete="off"></div>
 <ul class="stats"><li><b>{len(roots)}</b><span>뿌리 글자</span></li><li><b>{len(words)}</b><span>단어</span></li><li><b>{len(sounds)}</b><span>소리 지도</span></li><li><b>{sum(1 for w in words if w.get('date')==TODAY)}</b><span>오늘 추가</span></li></ul>
 </div>
-{maps}
 <section id="roots"><div class="sh"><h2>뿌리</h2><p>누르면 포스터와 단어가 열립니다</p></div><div class="roots">{''.join(root_cards)}</div></section>
+{maps}
 <section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">{len(words)}</span>개</small></h2><p>뿌리로 거르고, 위에서 검색</p></div>
 <div class="chips">{''.join(chips)}</div>
 <div class="words">{''.join(cards)}</div><p class="empty" id="empty">찾는 단어가 아직 없습니다. 채팅으로 보내면 여기에 추가됩니다.</p></section>
