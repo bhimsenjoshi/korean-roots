@@ -42,6 +42,14 @@ section{padding-top:34px}
 .sh p{color:var(--mut);font-size:14px;margin:0;flex:1 1 220px;min-width:0;overflow-wrap:anywhere}
 /* sound map — compact card, click to zoom */
 .maps{display:flex;flex-wrap:wrap;gap:14px}
+.sub{margin:0 0 30px}
+.sub.hide{display:none}
+.subh{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;margin:0 0 12px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.subh .sbig{font-family:"Noto Serif KR",serif;font-size:26px;line-height:1;font-weight:700}
+.subh h3{margin:0;font-size:17px;font-weight:600;white-space:nowrap}
+.subh h3 small{color:#8ea2b5;font-weight:400;font-size:13px;margin-left:5px}
+.subh .smean{color:#8ea2b5;font-size:13px}
+.subh .subn{margin-left:auto;color:#8ea2b5;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;white-space:nowrap}
 .mapcard{display:block;width:min(300px,100%);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:10px;
  color:var(--txt);font:inherit;text-align:left;cursor:zoom-in;transition:.16s}
 .mapcard:hover{border-color:var(--acc);transform:translateY(-2px)}
@@ -104,7 +112,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
  .sh p{flex-basis:100%}}
 </style></head><body>
 <div class="bar"><div class="in"><div class="logo">한자 <span>어근</span> 노트</div>
-<nav><a href="#roots">뿌리</a><a href="#map" class="hidem">소리 지도</a><a href="#words">단어</a></nav></div></div>
+<nav><a href="#roots">뿌리</a><a href="#words">단어</a></nav></div></div>
 <div class="wrap">
 <div class="hero"><p class="kick">현대자동차 · 김세인 · 2026</p>
 <h1>글자 하나로<br><em>낯선 단어</em>를 읽습니다</h1>
@@ -140,181 +148,215 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
 <span class="big">典</span><span class="n">4</span>
 <span class="syl">전<small>jeon</small></span>
 <span class="mean">canon · the official book</span></button></div></section>
-<section id="map"><div class="sh"><h2>소리 지도</h2><p>같은 소리, 다른 글자 — 1개</p></div><div class="maps"><button class="mapcard" onclick="openMap('jeon')"><img src="posters/chart-jeon.png" alt="전 sound map">
-<div class="cap"><b>전</b><span>소리 하나, 뜻 아홉 · 크게 보기</span></div></button></div></section>
 <section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">34</span>개</small></h2><p>뿌리로 거르고, 위에서 검색</p></div>
 <div class="chips"><button class="chip on" data-f="all">전체 <b>all</b></button><button class="chip" style="--c:#5ec8a8" data-f="1"><b>入</b>입 enter</button><button class="chip" style="--c:#f0a35e" data-f="2"><b>產</b>산 give birth</button><button class="chip" style="--c:#7aa8f0" data-f="3"><b>動</b>동 move</button><button class="chip" style="--c:#b18cf0" data-f="4"><b>輸</b>수 send</button><button class="chip" style="--c:#f2d06b" data-f="5"><b>出</b>출 go out</button><button class="chip" style="--c:#e86f8e" data-f="6"><b>寫</b>사 copy out</button><button class="chip" style="--c:#c8e06a" data-f="7"><b>複</b>복 doubled</button><button class="chip" style="--c:#6fd3f0" data-f="8"><b>眞</b>진 true</button><button class="chip" style="--c:#f07a6a" data-f="9"><b>典</b>전 canon</button></div>
-<div class="words"><article class="w" data-roots="" data-text="전송 傳送 send, transmit 회의 자료를 팀장님께 전송했습니다. i sent the meeting materials to the team lead. 전할 전 보낼 송">
-<div class="wtop"><h3>전송<span class="hj">傳送</span></h3><span class="tag new">new</span><span class="tag">일 · work</span></div>
-<p class="en">send, transmit</p>
-<div class="parts"><span class="p" style="--c:#3a4c5e"><b>傳</b>전 · 전할 전</span><span class="p" style="--c:#3a4c5e"><b>送</b>송 · 보낼 송</span></div>
-<p class="us">회의 자료를 팀장님께 <mark>전송</mark>했습니다.</p>
-<p class="usen">I sent the meeting materials to the team lead.</p></article><article class="w" data-roots="1" data-text="투입 投入 put in, deploy 새 인력을 이 프로젝트에 투입했습니다. we assigned new staff to this project. 던질 투 들 입">
+<div class="subs"><div class="sub submap"><div class="subh"><span class="sbig" style="color:#5ec8a8">전</span><h3>소리 지도 <small>같은 소리, 다른 글자</small></h3><span class="smean">한 소리에 여러 한자 — 누르면 크게</span><span class="subn">1</span></div><div class="maps"><button class="mapcard" onclick="openMap('jeon')"><img src="posters/chart-jeon.png" alt="전 sound map">
+<div class="cap"><b>전</b><span>소리 하나, 뜻 아홉 · 크게 보기</span></div></button></div></div><div class="sub" data-root="1"><div class="subh"><span class="sbig" style="color:#5ec8a8">入</span><h3>들 입 <small>입 · ip</small></h3><span class="smean">enter · go in</span><span class="subn">5</span></div><div class="words"><article class="w" data-roots="1" data-idx="1" data-text="투입 投入 put in, deploy 새 인력을 이 프로젝트에 투입했습니다. we assigned new staff to this project. 던질 투 들 입">
 <div class="wtop"><h3>투입<span class="hj">投入</span></h3><span class="tag">일 · work</span></div>
 <p class="en">put in, deploy</p>
 <div class="parts"><span class="p" style="--c:#3a4c5e"><b>投</b>투 · 던질 투</span><span class="p" style="--c:#5ec8a8"><b>入</b>입 · 들 입</span></div>
 <p class="us">새 인력을 이 프로젝트에 <mark>투입</mark>했습니다.</p>
-<p class="usen">We assigned new staff to this project.</p></article><article class="w" data-roots="1" data-text="수입 收入 income 이번 달 수입이 조금 늘었습니다. this month&#x27;s income went up a little. 거둘 수 들 입">
+<p class="usen">We assigned new staff to this project.</p></article><article class="w" data-roots="1" data-idx="2" data-text="수입 收入 income 이번 달 수입이 조금 늘었습니다. this month&#x27;s income went up a little. 거둘 수 들 입">
 <div class="wtop"><h3>수입<span class="hj">收入</span></h3><span class="tag">살림 · life</span></div>
 <p class="en">income</p>
 <div class="parts"><span class="p" style="--c:#3a4c5e"><b>收</b>수 · 거둘 수</span><span class="p" style="--c:#5ec8a8"><b>入</b>입 · 들 입</span></div>
 <p class="us">이번 달 <mark>수입</mark>이 조금 늘었습니다.</p>
-<p class="usen">This month&#x27;s income went up a little.</p></article><article class="w" data-roots="1" data-text="입구 入口 entrance 건물 입구에서 기다리겠습니다. i&#x27;ll wait at the building entrance. 들 입 입 구">
+<p class="usen">This month&#x27;s income went up a little.</p></article><article class="w" data-roots="1" data-idx="3" data-text="입구 入口 entrance 건물 입구에서 기다리겠습니다. i&#x27;ll wait at the building entrance. 들 입 입 구">
 <div class="wtop"><h3>입구<span class="hj">入口</span></h3><span class="tag">일 · work</span></div>
 <p class="en">entrance</p>
 <div class="parts"><span class="p" style="--c:#5ec8a8"><b>入</b>입 · 들 입</span><span class="p" style="--c:#3a4c5e"><b>口</b>구 · 입 구</span></div>
 <p class="us">건물 <mark>입구</mark>에서 기다리겠습니다.</p>
-<p class="usen">I&#x27;ll wait at the building entrance.</p></article><article class="w" data-roots="5,1" data-text="출입 出入 going in and out, access 사원증이 있어야 출입할 수 있습니다. you need your staff card to get in and out. 날 출 들 입">
+<p class="usen">I&#x27;ll wait at the building entrance.</p></article><article class="w" data-roots="5,1" data-idx="4" data-text="출입 出入 going in and out, access 사원증이 있어야 출입할 수 있습니다. you need your staff card to get in and out. 날 출 들 입">
 <div class="wtop"><h3>출입<span class="hj">出入</span></h3><span class="tag">일 · work</span></div>
 <p class="en">going in and out, access</p>
 <div class="parts"><span class="p" style="--c:#f2d06b"><b>出</b>출 · 날 출</span><span class="p" style="--c:#5ec8a8"><b>入</b>입 · 들 입</span></div>
 <p class="us">사원증이 있어야 <mark>출입</mark>할 수 있습니다.</p>
-<p class="usen">You need your staff card to get in and out.</p></article><article class="w" data-roots="2" data-text="생산 生產 production 이 라인은 하루에 천 대를 생산합니다. this line produces a thousand units a day. 날 생 낳을 산">
-<div class="wtop"><h3>생산<span class="hj">生產</span></h3><span class="tag">일 · work</span></div>
-<p class="en">production</p>
-<div class="parts"><span class="p" style="--c:#3a4c5e"><b>生</b>생 · 날 생</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
-<p class="us">이 라인은 하루에 천 대를 <mark>생산</mark>합니다.</p>
-<p class="usen">This line produces a thousand units a day.</p></article><article class="w" data-roots="2" data-text="산업 產業 industry 자동차 산업은 빠르게 바뀝니다. the car industry changes fast. 낳을 산 일 업">
-<div class="wtop"><h3>산업<span class="hj">產業</span></h3><span class="tag">일 · work</span></div>
-<p class="en">industry</p>
-<div class="parts"><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span><span class="p" style="--c:#3a4c5e"><b>業</b>업 · 일 업</span></div>
-<p class="us">자동차 <mark>산업</mark>은 빠르게 바뀝니다.</p>
-<p class="usen">The car industry changes fast.</p></article><article class="w" data-roots="2" data-text="국산 國產 made in korea 이 부품은 국산입니다. this part is made in korea. 나라 국 낳을 산">
-<div class="wtop"><h3>국산<span class="hj">國產</span></h3><span class="tag">일 · work</span></div>
-<p class="en">made in Korea</p>
-<div class="parts"><span class="p" style="--c:#3a4c5e"><b>國</b>국 · 나라 국</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
-<p class="us">이 부품은 <mark>국산</mark>입니다.</p>
-<p class="usen">This part is made in Korea.</p></article><article class="w" data-roots="2" data-text="재산 財產 property, assets 건강이 제일 큰 재산입니다. health is the greatest asset. 재물 재 낳을 산">
-<div class="wtop"><h3>재산<span class="hj">財產</span></h3><span class="tag">살림 · life</span></div>
-<p class="en">property, assets</p>
-<div class="parts"><span class="p" style="--c:#3a4c5e"><b>財</b>재 · 재물 재</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
-<p class="us">건강이 제일 큰 <mark>재산</mark>입니다.</p>
-<p class="usen">Health is the greatest asset.</p></article><article class="w" data-roots="3,2" data-text="부동산 不動產 real estate 요즘 부동산 가격이 많이 올랐습니다. real estate prices have gone up a lot lately. 아닐 부 움직일 동 낳을 산">
-<div class="wtop"><h3>부동산<span class="hj">不動產</span></h3><span class="tag">살림 · life</span></div>
-<p class="en">real estate</p>
-<div class="parts"><span class="p" style="--c:#3a4c5e"><b>不</b>부 · 아닐 부</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
-<p class="us">요즘 <mark>부동산</mark> 가격이 많이 올랐습니다.</p>
-<p class="usen">Real estate prices have gone up a lot lately.</p></article><article class="w" data-roots="3" data-text="운동 運動 exercise 저는 아침마다 운동합니다. i exercise every morning. 옮길 운 움직일 동">
-<div class="wtop"><h3>운동<span class="hj">運動</span></h3><span class="tag">살림 · life</span></div>
-<p class="en">exercise</p>
-<div class="parts"><span class="p" style="--c:#3a4c5e"><b>運</b>운 · 옮길 운</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span></div>
-<p class="us">저는 아침마다 <mark>운동</mark>합니다.</p>
-<p class="usen">I exercise every morning.</p></article><article class="w" data-roots="3" data-text="활동 活動 activity 이번 주 팀 활동을 정리하겠습니다. i&#x27;ll put together this week&#x27;s team activities. 살 활 움직일 동">
-<div class="wtop"><h3>활동<span class="hj">活動</span></h3><span class="tag">일 · work</span></div>
-<p class="en">activity</p>
-<div class="parts"><span class="p" style="--c:#3a4c5e"><b>活</b>활 · 살 활</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span></div>
-<p class="us">이번 주 팀 <mark>활동</mark>을 정리하겠습니다.</p>
-<p class="usen">I&#x27;ll put together this week&#x27;s team activities.</p></article><article class="w" data-roots="3" data-text="자동 自動 automatic 이 문은 자동으로 열립니다. this door opens automatically. 스스로 자 움직일 동">
-<div class="wtop"><h3>자동<span class="hj">自動</span></h3><span class="tag">일 · work</span></div>
-<p class="en">automatic</p>
-<div class="parts"><span class="p" style="--c:#3a4c5e"><b>自</b>자 · 스스로 자</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span></div>
-<p class="us">이 문은 <mark>자동</mark>으로 열립니다.</p>
-<p class="usen">This door opens automatically.</p></article><article class="w" data-roots="4,1" data-text="수입 輸入 import 해외에서 부품을 수입합니다. we import parts from overseas. 보낼 수 들 입">
+<p class="usen">You need your staff card to get in and out.</p></article><article class="w" data-roots="4,1" data-idx="13" data-text="수입 輸入 import 해외에서 부품을 수입합니다. we import parts from overseas. 보낼 수 들 입">
 <div class="wtop"><h3>수입<span class="hj">輸入</span></h3><span class="tag">일 · work</span></div>
 <p class="en">import</p>
 <div class="parts"><span class="p" style="--c:#b18cf0"><b>輸</b>수 · 보낼 수</span><span class="p" style="--c:#5ec8a8"><b>入</b>입 · 들 입</span></div>
 <p class="us">해외에서 부품을 <mark>수입</mark>합니다.</p>
-<p class="usen">We import parts from overseas.</p></article><article class="w" data-roots="4,5" data-text="수출 輸出 export 우리 회사는 차를 수출합니다. our company exports cars. 보낼 수 날 출">
+<p class="usen">We import parts from overseas.</p></article></div></div><div class="sub" data-root="2"><div class="subh"><span class="sbig" style="color:#f0a35e">產</span><h3>낳을 산 <small>산 · san</small></h3><span class="smean">give birth · produce</span><span class="subn">5</span></div><div class="words"><article class="w" data-roots="2" data-idx="5" data-text="생산 生產 production 이 라인은 하루에 천 대를 생산합니다. this line produces a thousand units a day. 날 생 낳을 산">
+<div class="wtop"><h3>생산<span class="hj">生產</span></h3><span class="tag">일 · work</span></div>
+<p class="en">production</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>生</b>생 · 날 생</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
+<p class="us">이 라인은 하루에 천 대를 <mark>생산</mark>합니다.</p>
+<p class="usen">This line produces a thousand units a day.</p></article><article class="w" data-roots="2" data-idx="6" data-text="산업 產業 industry 자동차 산업은 빠르게 바뀝니다. the car industry changes fast. 낳을 산 일 업">
+<div class="wtop"><h3>산업<span class="hj">產業</span></h3><span class="tag">일 · work</span></div>
+<p class="en">industry</p>
+<div class="parts"><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span><span class="p" style="--c:#3a4c5e"><b>業</b>업 · 일 업</span></div>
+<p class="us">자동차 <mark>산업</mark>은 빠르게 바뀝니다.</p>
+<p class="usen">The car industry changes fast.</p></article><article class="w" data-roots="2" data-idx="7" data-text="국산 國產 made in korea 이 부품은 국산입니다. this part is made in korea. 나라 국 낳을 산">
+<div class="wtop"><h3>국산<span class="hj">國產</span></h3><span class="tag">일 · work</span></div>
+<p class="en">made in Korea</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>國</b>국 · 나라 국</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
+<p class="us">이 부품은 <mark>국산</mark>입니다.</p>
+<p class="usen">This part is made in Korea.</p></article><article class="w" data-roots="2" data-idx="8" data-text="재산 財產 property, assets 건강이 제일 큰 재산입니다. health is the greatest asset. 재물 재 낳을 산">
+<div class="wtop"><h3>재산<span class="hj">財產</span></h3><span class="tag">살림 · life</span></div>
+<p class="en">property, assets</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>財</b>재 · 재물 재</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
+<p class="us">건강이 제일 큰 <mark>재산</mark>입니다.</p>
+<p class="usen">Health is the greatest asset.</p></article><article class="w" data-roots="3,2" data-idx="9" data-text="부동산 不動產 real estate 요즘 부동산 가격이 많이 올랐습니다. real estate prices have gone up a lot lately. 아닐 부 움직일 동 낳을 산">
+<div class="wtop"><h3>부동산<span class="hj">不動產</span></h3><span class="tag">살림 · life</span></div>
+<p class="en">real estate</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>不</b>부 · 아닐 부</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
+<p class="us">요즘 <mark>부동산</mark> 가격이 많이 올랐습니다.</p>
+<p class="usen">Real estate prices have gone up a lot lately.</p></article></div></div><div class="sub" data-root="3"><div class="subh"><span class="sbig" style="color:#7aa8f0">動</span><h3>움직일 동 <small>동 · dong</small></h3><span class="smean">move · movement</span><span class="subn">4</span></div><div class="words"><article class="w" data-roots="3,2" data-idx="9" data-text="부동산 不動產 real estate 요즘 부동산 가격이 많이 올랐습니다. real estate prices have gone up a lot lately. 아닐 부 움직일 동 낳을 산">
+<div class="wtop"><h3>부동산<span class="hj">不動產</span></h3><span class="tag">살림 · life</span></div>
+<p class="en">real estate</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>不</b>부 · 아닐 부</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span><span class="p" style="--c:#f0a35e"><b>產</b>산 · 낳을 산</span></div>
+<p class="us">요즘 <mark>부동산</mark> 가격이 많이 올랐습니다.</p>
+<p class="usen">Real estate prices have gone up a lot lately.</p></article><article class="w" data-roots="3" data-idx="10" data-text="운동 運動 exercise 저는 아침마다 운동합니다. i exercise every morning. 옮길 운 움직일 동">
+<div class="wtop"><h3>운동<span class="hj">運動</span></h3><span class="tag">살림 · life</span></div>
+<p class="en">exercise</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>運</b>운 · 옮길 운</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span></div>
+<p class="us">저는 아침마다 <mark>운동</mark>합니다.</p>
+<p class="usen">I exercise every morning.</p></article><article class="w" data-roots="3" data-idx="11" data-text="활동 活動 activity 이번 주 팀 활동을 정리하겠습니다. i&#x27;ll put together this week&#x27;s team activities. 살 활 움직일 동">
+<div class="wtop"><h3>활동<span class="hj">活動</span></h3><span class="tag">일 · work</span></div>
+<p class="en">activity</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>活</b>활 · 살 활</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span></div>
+<p class="us">이번 주 팀 <mark>활동</mark>을 정리하겠습니다.</p>
+<p class="usen">I&#x27;ll put together this week&#x27;s team activities.</p></article><article class="w" data-roots="3" data-idx="12" data-text="자동 自動 automatic 이 문은 자동으로 열립니다. this door opens automatically. 스스로 자 움직일 동">
+<div class="wtop"><h3>자동<span class="hj">自動</span></h3><span class="tag">일 · work</span></div>
+<p class="en">automatic</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>自</b>자 · 스스로 자</span><span class="p" style="--c:#7aa8f0"><b>動</b>동 · 움직일 동</span></div>
+<p class="us">이 문은 <mark>자동</mark>으로 열립니다.</p>
+<p class="usen">This door opens automatically.</p></article></div></div><div class="sub" data-root="4"><div class="subh"><span class="sbig" style="color:#b18cf0">輸</span><h3>보낼 수 <small>수 · su</small></h3><span class="smean">send · haul</span><span class="subn">4</span></div><div class="words"><article class="w" data-roots="4,1" data-idx="13" data-text="수입 輸入 import 해외에서 부품을 수입합니다. we import parts from overseas. 보낼 수 들 입">
+<div class="wtop"><h3>수입<span class="hj">輸入</span></h3><span class="tag">일 · work</span></div>
+<p class="en">import</p>
+<div class="parts"><span class="p" style="--c:#b18cf0"><b>輸</b>수 · 보낼 수</span><span class="p" style="--c:#5ec8a8"><b>入</b>입 · 들 입</span></div>
+<p class="us">해외에서 부품을 <mark>수입</mark>합니다.</p>
+<p class="usen">We import parts from overseas.</p></article><article class="w" data-roots="4,5" data-idx="14" data-text="수출 輸出 export 우리 회사는 차를 수출합니다. our company exports cars. 보낼 수 날 출">
 <div class="wtop"><h3>수출<span class="hj">輸出</span></h3><span class="tag">일 · work</span></div>
 <p class="en">export</p>
 <div class="parts"><span class="p" style="--c:#b18cf0"><b>輸</b>수 · 보낼 수</span><span class="p" style="--c:#f2d06b"><b>出</b>출 · 날 출</span></div>
 <p class="us">우리 회사는 차를 <mark>수출</mark>합니다.</p>
-<p class="usen">Our company exports cars.</p></article><article class="w" data-roots="4" data-text="수송 輸送 transport (goods) 부품을 공장으로 수송합니다. we transport parts to the plant. 보낼 수 보낼 송">
+<p class="usen">Our company exports cars.</p></article><article class="w" data-roots="4" data-idx="15" data-text="수송 輸送 transport (goods) 부품을 공장으로 수송합니다. we transport parts to the plant. 보낼 수 보낼 송">
 <div class="wtop"><h3>수송<span class="hj">輸送</span></h3><span class="tag">일 · work</span></div>
 <p class="en">transport (goods)</p>
 <div class="parts"><span class="p" style="--c:#b18cf0"><b>輸</b>수 · 보낼 수</span><span class="p" style="--c:#3a4c5e"><b>送</b>송 · 보낼 송</span></div>
 <p class="us">부품을 공장으로 <mark>수송</mark>합니다.</p>
-<p class="usen">We transport parts to the plant.</p></article><article class="w" data-roots="4" data-text="운수 運輸 haulage, transport (firm) 운수 회사와 계약했습니다. we signed with a transport company. 옮길 운 보낼 수">
+<p class="usen">We transport parts to the plant.</p></article><article class="w" data-roots="4" data-idx="16" data-text="운수 運輸 haulage, transport (firm) 운수 회사와 계약했습니다. we signed with a transport company. 옮길 운 보낼 수">
 <div class="wtop"><h3>운수<span class="hj">運輸</span></h3><span class="tag">일 · work</span></div>
 <p class="en">haulage, transport (firm)</p>
 <div class="parts"><span class="p" style="--c:#3a4c5e"><b>運</b>운 · 옮길 운</span><span class="p" style="--c:#b18cf0"><b>輸</b>수 · 보낼 수</span></div>
 <p class="us"><mark>운수</mark> 회사와 계약했습니다.</p>
-<p class="usen">We signed with a transport company.</p></article><article class="w" data-roots="5" data-text="출구 出口 exit 3번 출구로 나오시면 됩니다. you can come out at exit 3. 날 출 입 구">
+<p class="usen">We signed with a transport company.</p></article></div></div><div class="sub" data-root="5"><div class="subh"><span class="sbig" style="color:#f2d06b">出</span><h3>날 출 <small>출 · chul</small></h3><span class="smean">go out · exit</span><span class="subn">5</span></div><div class="words"><article class="w" data-roots="5,1" data-idx="4" data-text="출입 出入 going in and out, access 사원증이 있어야 출입할 수 있습니다. you need your staff card to get in and out. 날 출 들 입">
+<div class="wtop"><h3>출입<span class="hj">出入</span></h3><span class="tag">일 · work</span></div>
+<p class="en">going in and out, access</p>
+<div class="parts"><span class="p" style="--c:#f2d06b"><b>出</b>출 · 날 출</span><span class="p" style="--c:#5ec8a8"><b>入</b>입 · 들 입</span></div>
+<p class="us">사원증이 있어야 <mark>출입</mark>할 수 있습니다.</p>
+<p class="usen">You need your staff card to get in and out.</p></article><article class="w" data-roots="4,5" data-idx="14" data-text="수출 輸出 export 우리 회사는 차를 수출합니다. our company exports cars. 보낼 수 날 출">
+<div class="wtop"><h3>수출<span class="hj">輸出</span></h3><span class="tag">일 · work</span></div>
+<p class="en">export</p>
+<div class="parts"><span class="p" style="--c:#b18cf0"><b>輸</b>수 · 보낼 수</span><span class="p" style="--c:#f2d06b"><b>出</b>출 · 날 출</span></div>
+<p class="us">우리 회사는 차를 <mark>수출</mark>합니다.</p>
+<p class="usen">Our company exports cars.</p></article><article class="w" data-roots="5" data-idx="17" data-text="출구 出口 exit 3번 출구로 나오시면 됩니다. you can come out at exit 3. 날 출 입 구">
 <div class="wtop"><h3>출구<span class="hj">出口</span></h3><span class="tag">살림 · life</span></div>
 <p class="en">exit</p>
 <div class="parts"><span class="p" style="--c:#f2d06b"><b>出</b>출 · 날 출</span><span class="p" style="--c:#3a4c5e"><b>口</b>구 · 입 구</span></div>
 <p class="us">3번 <mark>출구</mark>로 나오시면 됩니다.</p>
-<p class="usen">You can come out at exit 3.</p></article><article class="w" data-roots="5" data-text="출장 出張 business trip 다음 주에 부산으로 출장을 갑니다. i&#x27;m going to busan on a business trip next week. 날 출 베풀 장">
+<p class="usen">You can come out at exit 3.</p></article><article class="w" data-roots="5" data-idx="18" data-text="출장 出張 business trip 다음 주에 부산으로 출장을 갑니다. i&#x27;m going to busan on a business trip next week. 날 출 베풀 장">
 <div class="wtop"><h3>출장<span class="hj">出張</span></h3><span class="tag">일 · work</span></div>
 <p class="en">business trip</p>
 <div class="parts"><span class="p" style="--c:#f2d06b"><b>出</b>출 · 날 출</span><span class="p" style="--c:#3a4c5e"><b>張</b>장 · 베풀 장</span></div>
 <p class="us">다음 주에 부산으로 <mark>출장</mark>을 갑니다.</p>
-<p class="usen">I&#x27;m going to Busan on a business trip next week.</p></article><article class="w" data-roots="5" data-text="출발 出發 departure 기차는 여덟 시에 출발합니다. the train leaves at eight. 날 출 필 발">
+<p class="usen">I&#x27;m going to Busan on a business trip next week.</p></article><article class="w" data-roots="5" data-idx="19" data-text="출발 出發 departure 기차는 여덟 시에 출발합니다. the train leaves at eight. 날 출 필 발">
 <div class="wtop"><h3>출발<span class="hj">出發</span></h3><span class="tag">살림 · life</span></div>
 <p class="en">departure</p>
 <div class="parts"><span class="p" style="--c:#f2d06b"><b>出</b>출 · 날 출</span><span class="p" style="--c:#3a4c5e"><b>發</b>발 · 필 발</span></div>
 <p class="us">기차는 여덟 시에 <mark>출발</mark>합니다.</p>
-<p class="usen">The train leaves at eight.</p></article><article class="w" data-roots="7,6" data-text="복사 複寫 photocopy, copy 회의 자료를 열 장 복사했습니다. i copied ten pages of the meeting handout. 겹칠 복 베낄 사">
+<p class="usen">The train leaves at eight.</p></article></div></div><div class="sub" data-root="6"><div class="subh"><span class="sbig" style="color:#e86f8e">寫</span><h3>베낄 사 <small>사 · sa</small></h3><span class="smean">copy out · write down</span><span class="subn">4</span></div><div class="words"><article class="w" data-roots="7,6" data-idx="20" data-text="복사 複寫 photocopy, copy 회의 자료를 열 장 복사했습니다. i copied ten pages of the meeting handout. 겹칠 복 베낄 사">
 <div class="wtop"><h3>복사<span class="hj">複寫</span></h3><span class="tag">일 · work</span></div>
 <p class="en">photocopy, copy</p>
 <div class="parts"><span class="p" style="--c:#c8e06a"><b>複</b>복 · 겹칠 복</span><span class="p" style="--c:#e86f8e"><b>寫</b>사 · 베낄 사</span></div>
 <p class="us">회의 자료를 열 장 <mark>복사</mark>했습니다.</p>
-<p class="usen">I copied ten pages of the meeting handout.</p></article><article class="w" data-roots="6,8" data-text="사진 寫眞 photograph 이 사진을 팀 채널에 올렸습니다. i posted this photo on the team channel. 베낄 사 참 진">
+<p class="usen">I copied ten pages of the meeting handout.</p></article><article class="w" data-roots="6,8" data-idx="21" data-text="사진 寫眞 photograph 이 사진을 팀 채널에 올렸습니다. i posted this photo on the team channel. 베낄 사 참 진">
 <div class="wtop"><h3>사진<span class="hj">寫眞</span></h3><span class="tag">일 · work</span></div>
 <p class="en">photograph</p>
 <div class="parts"><span class="p" style="--c:#e86f8e"><b>寫</b>사 · 베낄 사</span><span class="p" style="--c:#6fd3f0"><b>眞</b>진 · 참 진</span></div>
 <p class="us">이 <mark>사진</mark>을 팀 채널에 올렸습니다.</p>
-<p class="usen">I posted this photo on the team channel.</p></article><article class="w" data-roots="6" data-text="묘사 描寫 description, portrayal 그는 문제를 아주 자세히 묘사했습니다. he described the problem in great detail. 그릴 묘 베낄 사">
+<p class="usen">I posted this photo on the team channel.</p></article><article class="w" data-roots="6" data-idx="22" data-text="묘사 描寫 description, portrayal 그는 문제를 아주 자세히 묘사했습니다. he described the problem in great detail. 그릴 묘 베낄 사">
 <div class="wtop"><h3>묘사<span class="hj">描寫</span></h3><span class="tag">일 · work</span></div>
 <p class="en">description, portrayal</p>
 <div class="parts"><span class="p" style="--c:#3a4c5e"><b>描</b>묘 · 그릴 묘</span><span class="p" style="--c:#e86f8e"><b>寫</b>사 · 베낄 사</span></div>
 <p class="us">그는 문제를 아주 자세히 <mark>묘사</mark>했습니다.</p>
-<p class="usen">He described the problem in great detail.</p></article><article class="w" data-roots="7,6" data-text="복사기 複寫機 copier 복사기가 또 고장 났습니다. the copier broke down again. 겹칠 복 베낄 사 기계 기">
+<p class="usen">He described the problem in great detail.</p></article><article class="w" data-roots="7,6" data-idx="23" data-text="복사기 複寫機 copier 복사기가 또 고장 났습니다. the copier broke down again. 겹칠 복 베낄 사 기계 기">
 <div class="wtop"><h3>복사기<span class="hj">複寫機</span></h3><span class="tag">일 · work</span></div>
 <p class="en">copier</p>
 <div class="parts"><span class="p" style="--c:#c8e06a"><b>複</b>복 · 겹칠 복</span><span class="p" style="--c:#e86f8e"><b>寫</b>사 · 베낄 사</span><span class="p" style="--c:#3a4c5e"><b>機</b>기 · 기계 기</span></div>
 <p class="us"><mark>복사기</mark>가 또 고장 났습니다.</p>
-<p class="usen">The copier broke down again.</p></article><article class="w" data-roots="7" data-text="중복 重複 duplication, overlap 이 두 자료는 내용이 중복됩니다. these two documents overlap in content. 무거울 중 겹칠 복">
+<p class="usen">The copier broke down again.</p></article></div></div><div class="sub" data-root="7"><div class="subh"><span class="sbig" style="color:#c8e06a">複</span><h3>겹칠 복 <small>복 · bok</small></h3><span class="smean">doubled · repeated</span><span class="subn">5</span></div><div class="words"><article class="w" data-roots="7,6" data-idx="20" data-text="복사 複寫 photocopy, copy 회의 자료를 열 장 복사했습니다. i copied ten pages of the meeting handout. 겹칠 복 베낄 사">
+<div class="wtop"><h3>복사<span class="hj">複寫</span></h3><span class="tag">일 · work</span></div>
+<p class="en">photocopy, copy</p>
+<div class="parts"><span class="p" style="--c:#c8e06a"><b>複</b>복 · 겹칠 복</span><span class="p" style="--c:#e86f8e"><b>寫</b>사 · 베낄 사</span></div>
+<p class="us">회의 자료를 열 장 <mark>복사</mark>했습니다.</p>
+<p class="usen">I copied ten pages of the meeting handout.</p></article><article class="w" data-roots="7,6" data-idx="23" data-text="복사기 複寫機 copier 복사기가 또 고장 났습니다. the copier broke down again. 겹칠 복 베낄 사 기계 기">
+<div class="wtop"><h3>복사기<span class="hj">複寫機</span></h3><span class="tag">일 · work</span></div>
+<p class="en">copier</p>
+<div class="parts"><span class="p" style="--c:#c8e06a"><b>複</b>복 · 겹칠 복</span><span class="p" style="--c:#e86f8e"><b>寫</b>사 · 베낄 사</span><span class="p" style="--c:#3a4c5e"><b>機</b>기 · 기계 기</span></div>
+<p class="us"><mark>복사기</mark>가 또 고장 났습니다.</p>
+<p class="usen">The copier broke down again.</p></article><article class="w" data-roots="7" data-idx="24" data-text="중복 重複 duplication, overlap 이 두 자료는 내용이 중복됩니다. these two documents overlap in content. 무거울 중 겹칠 복">
 <div class="wtop"><h3>중복<span class="hj">重複</span></h3><span class="tag">일 · work</span></div>
 <p class="en">duplication, overlap</p>
 <div class="parts"><span class="p" style="--c:#3a4c5e"><b>重</b>중 · 무거울 중</span><span class="p" style="--c:#c8e06a"><b>複</b>복 · 겹칠 복</span></div>
 <p class="us">이 두 자료는 내용이 <mark>중복</mark>됩니다.</p>
-<p class="usen">These two documents overlap in content.</p></article><article class="w" data-roots="7" data-text="복잡 複雜 complex, complicated 오늘 일정이 너무 복잡합니다. today&#x27;s schedule is too complicated. 겹칠 복 섞일 잡">
+<p class="usen">These two documents overlap in content.</p></article><article class="w" data-roots="7" data-idx="25" data-text="복잡 複雜 complex, complicated 오늘 일정이 너무 복잡합니다. today&#x27;s schedule is too complicated. 겹칠 복 섞일 잡">
 <div class="wtop"><h3>복잡<span class="hj">複雜</span></h3><span class="tag">일 · work</span></div>
 <p class="en">complex, complicated</p>
 <div class="parts"><span class="p" style="--c:#c8e06a"><b>複</b>복 · 겹칠 복</span><span class="p" style="--c:#3a4c5e"><b>雜</b>잡 · 섞일 잡</span></div>
 <p class="us">오늘 일정이 너무 <mark>복잡</mark>합니다.</p>
-<p class="usen">Today&#x27;s schedule is too complicated.</p></article><article class="w" data-roots="7" data-text="복제 複製 reproduction, copying 이 파일은 복제할 수 없습니다. this file can&#x27;t be copied. 겹칠 복 지을 제">
+<p class="usen">Today&#x27;s schedule is too complicated.</p></article><article class="w" data-roots="7" data-idx="26" data-text="복제 複製 reproduction, copying 이 파일은 복제할 수 없습니다. this file can&#x27;t be copied. 겹칠 복 지을 제">
 <div class="wtop"><h3>복제<span class="hj">複製</span></h3><span class="tag">일 · work</span></div>
 <p class="en">reproduction, copying</p>
 <div class="parts"><span class="p" style="--c:#c8e06a"><b>複</b>복 · 겹칠 복</span><span class="p" style="--c:#3a4c5e"><b>製</b>제 · 지을 제</span></div>
 <p class="us">이 파일은 <mark>복제</mark>할 수 없습니다.</p>
-<p class="usen">This file can&#x27;t be copied.</p></article><article class="w" data-roots="8" data-text="진실 眞實 truth, reality 진실을 말씀해 주세요. please tell me the truth. 참 진 열매 실">
+<p class="usen">This file can&#x27;t be copied.</p></article></div></div><div class="sub" data-root="8"><div class="subh"><span class="sbig" style="color:#6fd3f0">眞</span><h3>참 진 <small>진 · jin</small></h3><span class="smean">true · real</span><span class="subn">4</span></div><div class="words"><article class="w" data-roots="6,8" data-idx="21" data-text="사진 寫眞 photograph 이 사진을 팀 채널에 올렸습니다. i posted this photo on the team channel. 베낄 사 참 진">
+<div class="wtop"><h3>사진<span class="hj">寫眞</span></h3><span class="tag">일 · work</span></div>
+<p class="en">photograph</p>
+<div class="parts"><span class="p" style="--c:#e86f8e"><b>寫</b>사 · 베낄 사</span><span class="p" style="--c:#6fd3f0"><b>眞</b>진 · 참 진</span></div>
+<p class="us">이 <mark>사진</mark>을 팀 채널에 올렸습니다.</p>
+<p class="usen">I posted this photo on the team channel.</p></article><article class="w" data-roots="8" data-idx="27" data-text="진실 眞實 truth, reality 진실을 말씀해 주세요. please tell me the truth. 참 진 열매 실">
 <div class="wtop"><h3>진실<span class="hj">眞實</span></h3><span class="tag">일 · work</span></div>
 <p class="en">truth, reality</p>
 <div class="parts"><span class="p" style="--c:#6fd3f0"><b>眞</b>진 · 참 진</span><span class="p" style="--c:#3a4c5e"><b>實</b>실 · 열매 실</span></div>
 <p class="us"><mark>진실</mark>을 말씀해 주세요.</p>
-<p class="usen">Please tell me the truth.</p></article><article class="w" data-roots="8" data-text="진심 眞心 sincere feeling 진심으로 감사드립니다. thank you, sincerely. 참 진 마음 심">
+<p class="usen">Please tell me the truth.</p></article><article class="w" data-roots="8" data-idx="28" data-text="진심 眞心 sincere feeling 진심으로 감사드립니다. thank you, sincerely. 참 진 마음 심">
 <div class="wtop"><h3>진심<span class="hj">眞心</span></h3><span class="tag">일 · work</span></div>
 <p class="en">sincere feeling</p>
 <div class="parts"><span class="p" style="--c:#6fd3f0"><b>眞</b>진 · 참 진</span><span class="p" style="--c:#3a4c5e"><b>心</b>심 · 마음 심</span></div>
 <p class="us"><mark>진심</mark>으로 감사드립니다.</p>
-<p class="usen">Thank you, sincerely.</p></article><article class="w" data-roots="8" data-text="진리 眞理 truth, principle 그 말이 꼭 진리는 아닙니다. that isn&#x27;t necessarily the truth. 참 진 다스릴 리">
+<p class="usen">Thank you, sincerely.</p></article><article class="w" data-roots="8" data-idx="29" data-text="진리 眞理 truth, principle 그 말이 꼭 진리는 아닙니다. that isn&#x27;t necessarily the truth. 참 진 다스릴 리">
 <div class="wtop"><h3>진리<span class="hj">眞理</span></h3><span class="tag">살림 · life</span></div>
 <p class="en">truth, principle</p>
 <div class="parts"><span class="p" style="--c:#6fd3f0"><b>眞</b>진 · 참 진</span><span class="p" style="--c:#3a4c5e"><b>理</b>리 · 다스릴 리</span></div>
 <p class="us">그 말이 꼭 <mark>진리</mark>는 아닙니다.</p>
-<p class="usen">That isn&#x27;t necessarily the truth.</p></article><article class="w" data-roots="9" data-text="사전 辭典 dictionary 모르는 단어는 사전에서 찾습니다. i look up words i don&#x27;t know in the dictionary. 말씀 사 법 전">
+<p class="usen">That isn&#x27;t necessarily the truth.</p></article></div></div><div class="sub" data-root="9"><div class="subh"><span class="sbig" style="color:#f07a6a">典</span><h3>법 전 <small>전 · jeon</small></h3><span class="smean">canon · the official book</span><span class="subn">4</span></div><div class="words"><article class="w" data-roots="9" data-idx="30" data-text="사전 辭典 dictionary 모르는 단어는 사전에서 찾습니다. i look up words i don&#x27;t know in the dictionary. 말씀 사 법 전">
 <div class="wtop"><h3>사전<span class="hj">辭典</span></h3><span class="tag">공부 · study</span></div>
 <p class="en">dictionary</p>
 <div class="parts"><span class="p" style="--c:#3a4c5e"><b>辭</b>사 · 말씀 사</span><span class="p" style="--c:#f07a6a"><b>典</b>전 · 법 전</span></div>
 <p class="us">모르는 단어는 <mark>사전</mark>에서 찾습니다.</p>
-<p class="usen">I look up words I don&#x27;t know in the dictionary.</p></article><article class="w" data-roots="9" data-text="백과사전 百科事典 encyclopedia 백과사전에서 먼저 찾아봤습니다. i checked the encyclopedia first. 일백 백 과목 과 일 사 법 전">
+<p class="usen">I look up words I don&#x27;t know in the dictionary.</p></article><article class="w" data-roots="9" data-idx="31" data-text="백과사전 百科事典 encyclopedia 백과사전에서 먼저 찾아봤습니다. i checked the encyclopedia first. 일백 백 과목 과 일 사 법 전">
 <div class="wtop"><h3>백과사전<span class="hj">百科事典</span></h3><span class="tag">공부 · study</span></div>
 <p class="en">encyclopedia</p>
 <div class="parts"><span class="p" style="--c:#3a4c5e"><b>百</b>백 · 일백 백</span><span class="p" style="--c:#3a4c5e"><b>科</b>과 · 과목 과</span><span class="p" style="--c:#3a4c5e"><b>事</b>사 · 일 사</span><span class="p" style="--c:#f07a6a"><b>典</b>전 · 법 전</span></div>
 <p class="us"><mark>백과사전</mark>에서 먼저 찾아봤습니다.</p>
-<p class="usen">I checked the encyclopedia first.</p></article><article class="w" data-roots="9" data-text="고전 古典 the classics 그 영화는 이제 고전이 되었습니다. that film has become a classic now. 옛 고 법 전">
+<p class="usen">I checked the encyclopedia first.</p></article><article class="w" data-roots="9" data-idx="32" data-text="고전 古典 the classics 그 영화는 이제 고전이 되었습니다. that film has become a classic now. 옛 고 법 전">
 <div class="wtop"><h3>고전<span class="hj">古典</span></h3><span class="tag">살림 · life</span></div>
 <p class="en">the classics</p>
 <div class="parts"><span class="p" style="--c:#3a4c5e"><b>古</b>고 · 옛 고</span><span class="p" style="--c:#f07a6a"><b>典</b>전 · 법 전</span></div>
 <p class="us">그 영화는 이제 <mark>고전</mark>이 되었습니다.</p>
-<p class="usen">That film has become a classic now.</p></article><article class="w" data-roots="9" data-text="전례 典禮 ceremony, rite 이 의식은 오래된 전례를 따릅니다. this ceremony follows an old rite. 법 전 예도 례">
+<p class="usen">That film has become a classic now.</p></article><article class="w" data-roots="9" data-idx="33" data-text="전례 典禮 ceremony, rite 이 의식은 오래된 전례를 따릅니다. this ceremony follows an old rite. 법 전 예도 례">
 <div class="wtop"><h3>전례<span class="hj">典禮</span></h3><span class="tag">살림 · life</span></div>
 <p class="en">ceremony, rite</p>
 <div class="parts"><span class="p" style="--c:#f07a6a"><b>典</b>전 · 법 전</span><span class="p" style="--c:#3a4c5e"><b>禮</b>례 · 예도 례</span></div>
 <p class="us">이 의식은 오래된 <mark>전례</mark>를 따릅니다.</p>
-<p class="usen">This ceremony follows an old rite.</p></article></div><p class="empty" id="empty">찾는 단어가 아직 없습니다. 채팅으로 보내면 여기에 추가됩니다.</p></section>
+<p class="usen">This ceremony follows an old rite.</p></article></div></div><div class="sub" data-root="0"><div class="subh"><span class="sbig" style="color:#8ea2b5">·</span><h3>기타 <small>뿌리 미지정</small></h3><span class="smean">한자 뿌리를 아직 안 단 단어 — 채팅으로 알려 주면 붙여 줍니다</span><span class="subn">1</span></div><div class="words"><article class="w" data-roots="" data-idx="0" data-text="전송 傳送 send, transmit 회의 자료를 팀장님께 전송했습니다. i sent the meeting materials to the team lead. 전할 전 보낼 송">
+<div class="wtop"><h3>전송<span class="hj">傳送</span></h3><span class="tag new">new</span><span class="tag">일 · work</span></div>
+<p class="en">send, transmit</p>
+<div class="parts"><span class="p" style="--c:#3a4c5e"><b>傳</b>전 · 전할 전</span><span class="p" style="--c:#3a4c5e"><b>送</b>송 · 보낼 송</span></div>
+<p class="us">회의 자료를 팀장님께 <mark>전송</mark>했습니다.</p>
+<p class="usen">I sent the meeting materials to the team lead.</p></article></div></div></div><p class="empty" id="empty">찾는 단어가 아직 없습니다. 채팅으로 보내면 여기에 추가됩니다.</p></section>
 <footer>채팅에 <b>단어 + 한자</b>(예: <code>전송 傳送</code>)를 보내면, 뿌리·뜻·오늘의 문장과 함께 이 목록에 들어옵니다. · <a href="roots.md">roots.md</a></footer>
 </div>
 <div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
@@ -323,14 +365,21 @@ const ROOTS = [{"no": 1, "char": "入", "name": "들 입", "syl": "입", "rom": 
 const cards=[...document.querySelectorAll('.w')], chips=[...document.querySelectorAll('.chip')];
 let flt='all', q='';
 function apply(){
-  let n=0;
+  const seen=new Set();
   cards.forEach(c=>{
     const okF = flt==='all' || c.dataset.roots.split(',').includes(flt);
     const okQ = !q || c.dataset.text.includes(q);
-    c.classList.toggle('hide', !(okF&&okQ)); if(okF&&okQ) n++;
+    const ok = okF&&okQ;
+    c.classList.toggle('hide', !ok); if(ok) seen.add(c.dataset.idx);
   });
-  document.getElementById('empty').style.display = n? 'none':'block';
-  document.getElementById('cnt').textContent = n;
+  document.querySelectorAll('.sub').forEach(s=>{
+    if(s.classList.contains('submap')){ s.classList.toggle('hide', flt!=='all'); return; }
+    const vis=[...s.querySelectorAll('.w:not(.hide)')].length;
+    s.classList.toggle('hide', vis===0);
+    const n=s.querySelector('.subn'); if(n) n.textContent=vis;
+  });
+  document.getElementById('empty').style.display = seen.size? 'none':'block';
+  document.getElementById('cnt').textContent = seen.size;
 }
 document.getElementById('q').addEventListener('input', e=>{ q=e.target.value.trim().toLowerCase(); apply(); });
 chips.forEach(ch=>ch.addEventListener('click', ()=>{

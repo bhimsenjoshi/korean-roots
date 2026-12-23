@@ -59,6 +59,14 @@ section{padding-top:34px}
 .sh p{color:var(--mut);font-size:14px;margin:0;flex:1 1 220px;min-width:0;overflow-wrap:anywhere}
 /* sound map — compact card, click to zoom */
 .maps{display:flex;flex-wrap:wrap;gap:14px}
+.sub{margin:0 0 30px}
+.sub.hide{display:none}
+.subh{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;margin:0 0 12px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.subh .sbig{font-family:"Noto Serif KR",serif;font-size:26px;line-height:1;font-weight:700}
+.subh h3{margin:0;font-size:17px;font-weight:600;white-space:nowrap}
+.subh h3 small{color:#8ea2b5;font-weight:400;font-size:13px;margin-left:5px}
+.subh .smean{color:#8ea2b5;font-size:13px}
+.subh .subn{margin-left:auto;color:#8ea2b5;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;white-space:nowrap}
 .mapcard{display:block;width:min(300px,100%);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:10px;
  color:var(--txt);font:inherit;text-align:left;cursor:zoom-in;transition:.16s}
 .mapcard:hover{border-color:var(--acc);transform:translateY(-2px)}
@@ -140,41 +148,72 @@ for r in roots:
     chips.append(f'<button class="chip" style="--c:{r["accent"]}" data-f="{r["no"]}"><b>{r["char"]}</b>{r["syl"]} {html.escape(r["mean"].split(" · ")[0])}</button>')
 
 cards = []
-for w in words:
+by_root = {r["no"]: [] for r in roots}
+assigned = set()
+for wi, w in enumerate(words):
     parts = "".join(
         f'<span class="p" style="--c:{ACC.get(p["root"], "#3a4c5e")}"><b>{p["ch"]}</b>{p["syl"]} · {html.escape(p["gloss"])}</span>'
         for p in w["parts"])
     rnos = ",".join(str(p["root"]) for p in w["parts"] if p.get("root"))
     ptxt = " ".join([w["ko"], w["hanja"], w["en"], w["usage"], w["usage_en"], " ".join(p["gloss"] for p in w["parts"])]).lower()
     new = '<span class="tag new">new</span>' if w.get("date") == TODAY else ""
-    cards.append(f'''<article class="w" data-roots="{rnos}" data-text="{html.escape(ptxt)}">
+    card = f'''<article class="w" data-roots="{rnos}" data-idx="{wi}" data-text="{html.escape(ptxt)}">
 <div class="wtop"><h3>{w["ko"]}<span class="hj">{w["hanja"]}</span></h3>{new}<span class="tag">{DATE_TAG.get(w["tag"], w["tag"])}</span></div>
 <p class="en">{html.escape(w["en"])}</p>
 <div class="parts">{parts}</div>
 <p class="us">{highlight(w["usage"], w["ko"])}</p>
-<p class="usen">{html.escape(w["usage_en"])}</p></article>''')
+<p class="usen">{html.escape(w["usage_en"])}</p></article>'''
+    cards.append(card)
+    for p_ in w["parts"]:
+        rno = p_.get("root")
+        if rno in by_root:
+            assigned.add(wi)
+            if card not in by_root[rno]:
+                by_root[rno].append(card)
 
-maps = ""
+mapblock = ""
 if sounds:
     mcards = "".join(
-        f'''<button class="mapcard" onclick="openMap('{s["rom"]}')"><img src="posters/chart-{s["rom"]}.png" alt="{html.escape(s["syl"])} sound map">
-<div class="cap"><b>{html.escape(s["syl"])}</b><span>{html.escape(s["title"])} · 크게 보기</span></div></button>'''
-        for s in sounds)
-    maps = f'''<section id="map"><div class="sh"><h2>소리 지도</h2><p>같은 소리, 다른 글자 — {len(sounds)}개</p></div><div class="maps">{mcards}</div></section>'''
+        f'''<button class="mapcard" onclick="openMap('{s0["rom"]}')"><img src="posters/chart-{s0["rom"]}.png" alt="{html.escape(s0["syl"])} sound map">
+<div class="cap"><b>{html.escape(s0["syl"])}</b><span>{html.escape(s0["title"])} · 크게 보기</span></div></button>'''
+        for s0 in sounds)
+    mapblock = (f'''<div class="sub submap"><div class="subh"><span class="sbig" style="color:#5ec8a8">{html.escape(sounds[0]["syl"])}</span>'''
+        + '<h3>소리 지도 <small>같은 소리, 다른 글자</small></h3><span class="smean">한 소리에 여러 한자 — 누르면 크게</span>'
+        + f'<span class="subn">{len(sounds)}</span></div><div class="maps">{mcards}</div></div>')
+
+subs = []
+if mapblock:
+    subs.append(mapblock)
+for r in roots:
+    cs = by_root.get(r["no"], [])
+    if not cs:
+        continue
+    subs.append(f'''<div class="sub" data-root="{r["no"]}"><div class="subh"><span class="sbig" style="color:{r["accent"]}">{r["char"]}</span><h3>{r["name"]} <small>{r["syl"]} · {r["rom"]}</small></h3><span class="smean">{html.escape(r["mean"])}</span><span class="subn">{len(cs)}</span></div><div class="words">{"".join(cs)}</div></div>''')
+left = [cards[i] for i in range(len(words)) if i not in assigned]
+if left:
+    subs.append(f'''<div class="sub" data-root="0"><div class="subh"><span class="sbig" style="color:#8ea2b5">·</span><h3>기타 <small>뿌리 미지정</small></h3><span class="smean">한자 뿌리를 아직 안 단 단어 — 채팅으로 알려 주면 붙여 줍니다</span><span class="subn">{len(left)}</span></div><div class="words">{"".join(left)}</div></div>''')
+subs_html = "".join(subs)
 
 js = """
 const ROOTS = __ROOTS__, WORDS = __WORDS__, SOUNDS = __SOUNDS__;
 const cards=[...document.querySelectorAll('.w')], chips=[...document.querySelectorAll('.chip')];
 let flt='all', q='';
 function apply(){
-  let n=0;
+  const seen=new Set();
   cards.forEach(c=>{
     const okF = flt==='all' || c.dataset.roots.split(',').includes(flt);
     const okQ = !q || c.dataset.text.includes(q);
-    c.classList.toggle('hide', !(okF&&okQ)); if(okF&&okQ) n++;
+    const ok = okF&&okQ;
+    c.classList.toggle('hide', !ok); if(ok) seen.add(c.dataset.idx);
   });
-  document.getElementById('empty').style.display = n? 'none':'block';
-  document.getElementById('cnt').textContent = n;
+  document.querySelectorAll('.sub').forEach(s=>{
+    if(s.classList.contains('submap')){ s.classList.toggle('hide', flt!=='all'); return; }
+    const vis=[...s.querySelectorAll('.w:not(.hide)')].length;
+    s.classList.toggle('hide', vis===0);
+    const n=s.querySelector('.subn'); if(n) n.textContent=vis;
+  });
+  document.getElementById('empty').style.display = seen.size? 'none':'block';
+  document.getElementById('cnt').textContent = seen.size;
 }
 document.getElementById('q').addEventListener('input', e=>{ q=e.target.value.trim().toLowerCase(); apply(); });
 chips.forEach(ch=>ch.addEventListener('click', ()=>{
@@ -224,7 +263,7 @@ doc = f"""<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
 <style>{css}</style></head><body>
 <div class="bar"><div class="in"><div class="logo">한자 <span>어근</span> 노트</div>
-<nav><a href="#roots">뿌리</a><a href="#map" class="hidem">소리 지도</a><a href="#words">단어</a></nav></div></div>
+<nav><a href="#roots">뿌리</a><a href="#words">단어</a></nav></div></div>
 <div class="wrap">
 <div class="hero"><p class="kick">현대자동차 · 김세인 · 2026</p>
 <h1>글자 하나로<br><em>낯선 단어</em>를 읽습니다</h1>
@@ -233,10 +272,9 @@ doc = f"""<!doctype html>
 <ul class="stats"><li><b>{len(roots)}</b><span>뿌리 글자</span></li><li><b>{len(words)}</b><span>단어</span></li><li><b>{len(sounds)}</b><span>소리 지도</span></li><li><b>{sum(1 for w in words if w.get('date')==TODAY)}</b><span>오늘 추가</span></li></ul>
 </div>
 <section id="roots"><div class="sh"><h2>뿌리</h2><p>누르면 포스터와 단어가 열립니다</p></div><div class="roots">{''.join(root_cards)}</div></section>
-{maps}
 <section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">{len(words)}</span>개</small></h2><p>뿌리로 거르고, 위에서 검색</p></div>
 <div class="chips">{''.join(chips)}</div>
-<div class="words">{''.join(cards)}</div><p class="empty" id="empty">찾는 단어가 아직 없습니다. 채팅으로 보내면 여기에 추가됩니다.</p></section>
+<div class="subs">{subs_html}</div><p class="empty" id="empty">찾는 단어가 아직 없습니다. 채팅으로 보내면 여기에 추가됩니다.</p></section>
 <footer>채팅에 <b>단어 + 한자</b>(예: <code>전송 傳送</code>)를 보내면, 뿌리·뜻·오늘의 문장과 함께 이 목록에 들어옵니다. · <a href="roots.md">roots.md</a></footer>
 </div>
 <div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
