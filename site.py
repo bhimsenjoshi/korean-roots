@@ -216,7 +216,8 @@ js = js.replace("__WORDS__", json.dumps([{"ko": w["ko"], "hanja": w["hanja"], "e
 js = js.replace("__SOUNDS__", json.dumps([{k: s[k] for k in ("syl", "rom", "title", "sub")} for s in sounds], ensure_ascii=False))
 
 doc = f"""<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ko" translate="no" class="notranslate"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
 <title>한자 어근 노트 · Korean roots</title>
 <meta name="description" content="회의실에서 만난 한자어를 뿌리 글자로 쪼개서 기록하는 노트.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
