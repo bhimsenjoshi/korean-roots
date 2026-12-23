@@ -1,0 +1,808 @@
+[
+ {
+  "ko": "투입",
+  "hanja": "投入",
+  "en": "put in, deploy",
+  "parts": [
+   {
+    "ch": "投",
+    "syl": "투",
+    "gloss": "던질 투",
+    "root": null
+   },
+   {
+    "ch": "入",
+    "syl": "입",
+    "gloss": "들 입",
+    "root": 1
+   }
+  ],
+  "usage": "새 인력을 이 프로젝트에 투입했습니다.",
+  "usage_en": "We assigned new staff to this project.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "수입",
+  "hanja": "收入",
+  "en": "income",
+  "parts": [
+   {
+    "ch": "收",
+    "syl": "수",
+    "gloss": "거둘 수",
+    "root": null
+   },
+   {
+    "ch": "入",
+    "syl": "입",
+    "gloss": "들 입",
+    "root": 1
+   }
+  ],
+  "usage": "이번 달 수입이 조금 늘었습니다.",
+  "usage_en": "This month's income went up a little.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "입구",
+  "hanja": "入口",
+  "en": "entrance",
+  "parts": [
+   {
+    "ch": "入",
+    "syl": "입",
+    "gloss": "들 입",
+    "root": 1
+   },
+   {
+    "ch": "口",
+    "syl": "구",
+    "gloss": "입 구",
+    "root": null
+   }
+  ],
+  "usage": "건물 입구에서 기다리겠습니다.",
+  "usage_en": "I'll wait at the building entrance.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "출입",
+  "hanja": "出入",
+  "en": "going in and out, access",
+  "parts": [
+   {
+    "ch": "出",
+    "syl": "출",
+    "gloss": "날 출",
+    "root": 5
+   },
+   {
+    "ch": "入",
+    "syl": "입",
+    "gloss": "들 입",
+    "root": 1
+   }
+  ],
+  "usage": "사원증이 있어야 출입할 수 있습니다.",
+  "usage_en": "You need your staff card to get in and out.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "생산",
+  "hanja": "生產",
+  "en": "production",
+  "parts": [
+   {
+    "ch": "生",
+    "syl": "생",
+    "gloss": "날 생",
+    "root": null
+   },
+   {
+    "ch": "產",
+    "syl": "산",
+    "gloss": "낳을 산",
+    "root": 2
+   }
+  ],
+  "usage": "이 라인은 하루에 천 대를 생산합니다.",
+  "usage_en": "This line produces a thousand units a day.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "산업",
+  "hanja": "產業",
+  "en": "industry",
+  "parts": [
+   {
+    "ch": "產",
+    "syl": "산",
+    "gloss": "낳을 산",
+    "root": 2
+   },
+   {
+    "ch": "業",
+    "syl": "업",
+    "gloss": "일 업",
+    "root": null
+   }
+  ],
+  "usage": "자동차 산업은 빠르게 바뀝니다.",
+  "usage_en": "The car industry changes fast.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "국산",
+  "hanja": "國產",
+  "en": "made in Korea",
+  "parts": [
+   {
+    "ch": "國",
+    "syl": "국",
+    "gloss": "나라 국",
+    "root": null
+   },
+   {
+    "ch": "產",
+    "syl": "산",
+    "gloss": "낳을 산",
+    "root": 2
+   }
+  ],
+  "usage": "이 부품은 국산입니다.",
+  "usage_en": "This part is made in Korea.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "재산",
+  "hanja": "財產",
+  "en": "property, assets",
+  "parts": [
+   {
+    "ch": "財",
+    "syl": "재",
+    "gloss": "재물 재",
+    "root": null
+   },
+   {
+    "ch": "產",
+    "syl": "산",
+    "gloss": "낳을 산",
+    "root": 2
+   }
+  ],
+  "usage": "건강이 제일 큰 재산입니다.",
+  "usage_en": "Health is the greatest asset.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "부동산",
+  "hanja": "不動產",
+  "en": "real estate",
+  "parts": [
+   {
+    "ch": "不",
+    "syl": "부",
+    "gloss": "아닐 부",
+    "root": null
+   },
+   {
+    "ch": "動",
+    "syl": "동",
+    "gloss": "움직일 동",
+    "root": 3
+   },
+   {
+    "ch": "產",
+    "syl": "산",
+    "gloss": "낳을 산",
+    "root": 2
+   }
+  ],
+  "usage": "요즘 부동산 가격이 많이 올랐습니다.",
+  "usage_en": "Real estate prices have gone up a lot lately.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "운동",
+  "hanja": "運動",
+  "en": "exercise",
+  "parts": [
+   {
+    "ch": "運",
+    "syl": "운",
+    "gloss": "옮길 운",
+    "root": null
+   },
+   {
+    "ch": "動",
+    "syl": "동",
+    "gloss": "움직일 동",
+    "root": 3
+   }
+  ],
+  "usage": "저는 아침마다 운동합니다.",
+  "usage_en": "I exercise every morning.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "활동",
+  "hanja": "活動",
+  "en": "activity",
+  "parts": [
+   {
+    "ch": "活",
+    "syl": "활",
+    "gloss": "살 활",
+    "root": null
+   },
+   {
+    "ch": "動",
+    "syl": "동",
+    "gloss": "움직일 동",
+    "root": 3
+   }
+  ],
+  "usage": "이번 주 팀 활동을 정리하겠습니다.",
+  "usage_en": "I'll put together this week's team activities.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "자동",
+  "hanja": "自動",
+  "en": "automatic",
+  "parts": [
+   {
+    "ch": "自",
+    "syl": "자",
+    "gloss": "스스로 자",
+    "root": null
+   },
+   {
+    "ch": "動",
+    "syl": "동",
+    "gloss": "움직일 동",
+    "root": 3
+   }
+  ],
+  "usage": "이 문은 자동으로 열립니다.",
+  "usage_en": "This door opens automatically.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "수입",
+  "hanja": "輸入",
+  "en": "import",
+  "parts": [
+   {
+    "ch": "輸",
+    "syl": "수",
+    "gloss": "보낼 수",
+    "root": 4
+   },
+   {
+    "ch": "入",
+    "syl": "입",
+    "gloss": "들 입",
+    "root": 1
+   }
+  ],
+  "usage": "해외에서 부품을 수입합니다.",
+  "usage_en": "We import parts from overseas.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "수출",
+  "hanja": "輸出",
+  "en": "export",
+  "parts": [
+   {
+    "ch": "輸",
+    "syl": "수",
+    "gloss": "보낼 수",
+    "root": 4
+   },
+   {
+    "ch": "出",
+    "syl": "출",
+    "gloss": "날 출",
+    "root": 5
+   }
+  ],
+  "usage": "우리 회사는 차를 수출합니다.",
+  "usage_en": "Our company exports cars.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "수송",
+  "hanja": "輸送",
+  "en": "transport (goods)",
+  "parts": [
+   {
+    "ch": "輸",
+    "syl": "수",
+    "gloss": "보낼 수",
+    "root": 4
+   },
+   {
+    "ch": "送",
+    "syl": "송",
+    "gloss": "보낼 송",
+    "root": null
+   }
+  ],
+  "usage": "부품을 공장으로 수송합니다.",
+  "usage_en": "We transport parts to the plant.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "운수",
+  "hanja": "運輸",
+  "en": "haulage, transport (firm)",
+  "parts": [
+   {
+    "ch": "運",
+    "syl": "운",
+    "gloss": "옮길 운",
+    "root": null
+   },
+   {
+    "ch": "輸",
+    "syl": "수",
+    "gloss": "보낼 수",
+    "root": 4
+   }
+  ],
+  "usage": "운수 회사와 계약했습니다.",
+  "usage_en": "We signed with a transport company.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "출구",
+  "hanja": "出口",
+  "en": "exit",
+  "parts": [
+   {
+    "ch": "出",
+    "syl": "출",
+    "gloss": "날 출",
+    "root": 5
+   },
+   {
+    "ch": "口",
+    "syl": "구",
+    "gloss": "입 구",
+    "root": null
+   }
+  ],
+  "usage": "3번 출구로 나오시면 됩니다.",
+  "usage_en": "You can come out at exit 3.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "출장",
+  "hanja": "出張",
+  "en": "business trip",
+  "parts": [
+   {
+    "ch": "出",
+    "syl": "출",
+    "gloss": "날 출",
+    "root": 5
+   },
+   {
+    "ch": "張",
+    "syl": "장",
+    "gloss": "베풀 장",
+    "root": null
+   }
+  ],
+  "usage": "다음 주에 부산으로 출장을 갑니다.",
+  "usage_en": "I'm going to Busan on a business trip next week.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "출발",
+  "hanja": "出發",
+  "en": "departure",
+  "parts": [
+   {
+    "ch": "出",
+    "syl": "출",
+    "gloss": "날 출",
+    "root": 5
+   },
+   {
+    "ch": "發",
+    "syl": "발",
+    "gloss": "필 발",
+    "root": null
+   }
+  ],
+  "usage": "기차는 여덟 시에 출발합니다.",
+  "usage_en": "The train leaves at eight.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "복사",
+  "hanja": "複寫",
+  "en": "photocopy, copy",
+  "parts": [
+   {
+    "ch": "複",
+    "syl": "복",
+    "gloss": "겹칠 복",
+    "root": 7
+   },
+   {
+    "ch": "寫",
+    "syl": "사",
+    "gloss": "베낄 사",
+    "root": 6
+   }
+  ],
+  "usage": "회의 자료를 열 장 복사했습니다.",
+  "usage_en": "I copied ten pages of the meeting handout.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "사진",
+  "hanja": "寫眞",
+  "en": "photograph",
+  "parts": [
+   {
+    "ch": "寫",
+    "syl": "사",
+    "gloss": "베낄 사",
+    "root": 6
+   },
+   {
+    "ch": "眞",
+    "syl": "진",
+    "gloss": "참 진",
+    "root": 8
+   }
+  ],
+  "usage": "이 사진을 팀 채널에 올렸습니다.",
+  "usage_en": "I posted this photo on the team channel.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "묘사",
+  "hanja": "描寫",
+  "en": "description, portrayal",
+  "parts": [
+   {
+    "ch": "描",
+    "syl": "묘",
+    "gloss": "그릴 묘",
+    "root": null
+   },
+   {
+    "ch": "寫",
+    "syl": "사",
+    "gloss": "베낄 사",
+    "root": 6
+   }
+  ],
+  "usage": "그는 문제를 아주 자세히 묘사했습니다.",
+  "usage_en": "He described the problem in great detail.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "복사기",
+  "hanja": "複寫機",
+  "en": "copier",
+  "parts": [
+   {
+    "ch": "複",
+    "syl": "복",
+    "gloss": "겹칠 복",
+    "root": 7
+   },
+   {
+    "ch": "寫",
+    "syl": "사",
+    "gloss": "베낄 사",
+    "root": 6
+   },
+   {
+    "ch": "機",
+    "syl": "기",
+    "gloss": "기계 기",
+    "root": null
+   }
+  ],
+  "usage": "복사기가 또 고장 났습니다.",
+  "usage_en": "The copier broke down again.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "중복",
+  "hanja": "重複",
+  "en": "duplication, overlap",
+  "parts": [
+   {
+    "ch": "重",
+    "syl": "중",
+    "gloss": "무거울 중",
+    "root": null
+   },
+   {
+    "ch": "複",
+    "syl": "복",
+    "gloss": "겹칠 복",
+    "root": 7
+   }
+  ],
+  "usage": "이 두 자료는 내용이 중복됩니다.",
+  "usage_en": "These two documents overlap in content.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "복잡",
+  "hanja": "複雜",
+  "en": "complex, complicated",
+  "parts": [
+   {
+    "ch": "複",
+    "syl": "복",
+    "gloss": "겹칠 복",
+    "root": 7
+   },
+   {
+    "ch": "雜",
+    "syl": "잡",
+    "gloss": "섞일 잡",
+    "root": null
+   }
+  ],
+  "usage": "오늘 일정이 너무 복잡합니다.",
+  "usage_en": "Today's schedule is too complicated.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "복제",
+  "hanja": "複製",
+  "en": "reproduction, copying",
+  "parts": [
+   {
+    "ch": "複",
+    "syl": "복",
+    "gloss": "겹칠 복",
+    "root": 7
+   },
+   {
+    "ch": "製",
+    "syl": "제",
+    "gloss": "지을 제",
+    "root": null
+   }
+  ],
+  "usage": "이 파일은 복제할 수 없습니다.",
+  "usage_en": "This file can't be copied.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "진실",
+  "hanja": "眞實",
+  "en": "truth, reality",
+  "parts": [
+   {
+    "ch": "眞",
+    "syl": "진",
+    "gloss": "참 진",
+    "root": 8
+   },
+   {
+    "ch": "實",
+    "syl": "실",
+    "gloss": "열매 실",
+    "root": null
+   }
+  ],
+  "usage": "진실을 말씀해 주세요.",
+  "usage_en": "Please tell me the truth.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "진심",
+  "hanja": "眞心",
+  "en": "sincere feeling",
+  "parts": [
+   {
+    "ch": "眞",
+    "syl": "진",
+    "gloss": "참 진",
+    "root": 8
+   },
+   {
+    "ch": "心",
+    "syl": "심",
+    "gloss": "마음 심",
+    "root": null
+   }
+  ],
+  "usage": "진심으로 감사드립니다.",
+  "usage_en": "Thank you, sincerely.",
+  "tag": "work",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "진리",
+  "hanja": "眞理",
+  "en": "truth, principle",
+  "parts": [
+   {
+    "ch": "眞",
+    "syl": "진",
+    "gloss": "참 진",
+    "root": 8
+   },
+   {
+    "ch": "理",
+    "syl": "리",
+    "gloss": "다스릴 리",
+    "root": null
+   }
+  ],
+  "usage": "그 말이 꼭 진리는 아닙니다.",
+  "usage_en": "That isn't necessarily the truth.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "사전",
+  "hanja": "辭典",
+  "en": "dictionary",
+  "parts": [
+   {
+    "ch": "辭",
+    "syl": "사",
+    "gloss": "말씀 사",
+    "root": null
+   },
+   {
+    "ch": "典",
+    "syl": "전",
+    "gloss": "법 전",
+    "root": 9
+   }
+  ],
+  "usage": "모르는 단어는 사전에서 찾습니다.",
+  "usage_en": "I look up words I don't know in the dictionary.",
+  "tag": "study",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "백과사전",
+  "hanja": "百科事典",
+  "en": "encyclopedia",
+  "parts": [
+   {
+    "ch": "百",
+    "syl": "백",
+    "gloss": "일백 백",
+    "root": null
+   },
+   {
+    "ch": "科",
+    "syl": "과",
+    "gloss": "과목 과",
+    "root": null
+   },
+   {
+    "ch": "事",
+    "syl": "사",
+    "gloss": "일 사",
+    "root": null
+   },
+   {
+    "ch": "典",
+    "syl": "전",
+    "gloss": "법 전",
+    "root": 9
+   }
+  ],
+  "usage": "백과사전에서 먼저 찾아봤습니다.",
+  "usage_en": "I checked the encyclopedia first.",
+  "tag": "study",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "고전",
+  "hanja": "古典",
+  "en": "the classics",
+  "parts": [
+   {
+    "ch": "古",
+    "syl": "고",
+    "gloss": "옛 고",
+    "root": null
+   },
+   {
+    "ch": "典",
+    "syl": "전",
+    "gloss": "법 전",
+    "root": 9
+   }
+  ],
+  "usage": "그 영화는 이제 고전이 되었습니다.",
+  "usage_en": "That film has become a classic now.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "전례",
+  "hanja": "典禮",
+  "en": "ceremony, rite",
+  "parts": [
+   {
+    "ch": "典",
+    "syl": "전",
+    "gloss": "법 전",
+    "root": 9
+   },
+   {
+    "ch": "禮",
+    "syl": "례",
+    "gloss": "예도 례",
+    "root": null
+   }
+  ],
+  "usage": "이 의식은 오래된 전례를 따릅니다.",
+  "usage_en": "This ceremony follows an old rite.",
+  "tag": "life",
+  "date": "2026-12-22"
+ },
+ {
+  "ko": "전송",
+  "hanja": "傳送",
+  "en": "send, transmit",
+  "parts": [
+   {
+    "ch": "傳",
+    "syl": "전",
+    "gloss": "전할 전",
+    "root": null
+   },
+   {
+    "ch": "送",
+    "syl": "송",
+    "gloss": "보낼 송",
+    "root": null
+   }
+  ],
+  "usage": "회의 자료를 팀장님께 전송했습니다.",
+  "usage_en": "I sent the meeting materials to the team lead.",
+  "tag": "work",
+  "date": "2026-12-23"
+ }
+]

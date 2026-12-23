@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""Build index.html — the hanja notebook site (roots + words + sound map).
+
+Usage: python3 site.py
+Reads: roots.json, words.json, sounds.json   Writes: index.html (repo root)
+"""
+import json, os, html, datetime
+TODAY = datetime.date.today().isoformat()
+
+H = os.path.dirname(os.path.abspath(__file__))
+load = lambda f: json.load(open(os.path.join(H, f), encoding="utf-8"))
+roots = load("roots.json")
+words = load("words.json")
+sounds = load("sounds.json") if os.path.exists(os.path.join(H, "sounds.json")) else []
+if isinstance(sounds, dict):
+    sounds = [sounds]
+
+ACC = {r["no"]: r["accent"] for r in roots}
+BY_CHAR = {r["char"]: r for r in roots}
+DATE_TAG = {"work": "일 · work", "life": "살림 · life", "study": "공부 · study"}
+
+# newest first
+words = sorted(words, key=lambda w: w.get("date", ""), reverse=True)
+
+css = """
+:root{--bg:#0b1116;--panel:#121a23;--panel2:#16212c;--line:#22303f;--txt:#e9eff6;--mut:#8ea2b5;--acc:#5ec8a8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 85% -10%,#14303a 0%,transparent 60%),var(--bg);color:var(--txt);
+ font:16px/1.55 "Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px 80px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:30;background:rgba(11,17,22,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1060px;margin:0 auto;padding:11px 20px;display:flex;align-items:center;gap:16px}
+.logo{font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--acc)}
+.bar nav{margin-left:auto;display:flex;gap:14px;font-size:14px}
+.bar nav a{color:var(--mut)}
+.bar nav a:hover{color:var(--txt)}
+/* hero */
+.hero{padding:46px 0 26px}
+.kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin:0 0 12px}
+h1{font-family:"Noto Serif KR",serif;font-weight:600;font-size:clamp(30px,6vw,50px);line-height:1.18;margin:0 0 14px}
+h1 em{font-style:normal;color:var(--acc)}
+.lede{color:var(--mut);max-width:60ch;margin:0 0 22px}
+.search{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:13px 16px;max-width:620px}
+.search:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px rgba(94,200,168,.12)}
+.search input{flex:1;background:none;border:0;outline:0;color:var(--txt);font-size:16px}
+.search input::placeholder{color:#5d7085}
+.stats{display:flex;gap:26px;margin:22px 0 0;padding:0;list-style:none;flex-wrap:wrap}
+.stats b{display:block;font-size:26px;font-weight:700}
+.stats span{color:var(--mut);font-size:13px}
+/* sections */
+section{padding-top:34px}
+.sh{display:flex;align-items:baseline;gap:12px;margin:0 0 14px}
+.sh h2{font-family:"Noto Serif KR",serif;font-weight:600;font-size:22px;margin:0}
+.sh p{color:var(--mut);font-size:14px;margin:0}
+/* sound map */
+.mapbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:10px;cursor:zoom-in;overflow:hidden}
+.mapbox img{display:block;width:100%;border-radius:12px}
+/* roots */
+.roots{display:flex;flex-wrap:wrap;gap:12px}
+.rc{flex:1 1 118px;min-width:118px}
+.rc{position:relative;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 12px 12px;
+ color:var(--txt);cursor:pointer;transition:.16s;font:inherit}
+.rc:hover{transform:translateY(-3px);border-color:var(--c)}
+.rc .big{display:block;font-family:"Noto Serif KR",serif;font-size:44px;line-height:1;color:var(--c)}
+.rc .syl{display:block;margin-top:8px;font-weight:700;font-size:15px}
+.rc .syl small{color:var(--mut);font-weight:400;margin-left:4px}
+.rc .mean{display:block;color:var(--mut);font-size:12px;line-height:1.35;margin-top:2px}
+.rc .n{position:absolute;top:10px;right:10px;font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:1px 7px}
+/* word chips */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.chip b{color:var(--txt);font-weight:600;margin-right:6px;font-family:"Noto Serif KR",serif}
+.chip.on{color:#0b1116;background:var(--c,var(--acc));border-color:transparent}
+.chip.on b{color:#0b1116}
+/* word cards */
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.w{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px}
+.w.hide{display:none}
+.wtop{display:flex;align-items:flex-start;gap:8px}
+.w h3{margin:0;font-size:24px;font-weight:700;letter-spacing:.01em}
+.w .hj{font-family:"Noto Serif KR",serif;font-weight:500;font-size:20px;color:var(--mut);margin-left:6px;letter-spacing:.06em}
+.tag{margin-left:auto;font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:2px 9px;white-space:nowrap}
+.tag.new{color:var(--acc);border-color:rgba(94,200,168,.45)}
+.en{color:var(--mut);font-size:14px;margin:0}
+.parts{display:flex;flex-wrap:wrap;gap:6px}
+.p{display:inline-flex;align-items:baseline;gap:6px;background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--c,var(--line));
+ border-radius:8px;padding:3px 9px;font-size:13px;color:var(--mut)}
+.p b{font-family:"Noto Serif KR",serif;font-weight:600;font-size:16px;color:var(--c,var(--txt))}
+.us{margin:4px 0 0;font-size:15px;line-height:1.5}
+.us mark{background:none;color:var(--txt);font-weight:700;border-bottom:2px solid var(--acc);padding-bottom:1px}
+.usen{margin:0;color:var(--mut);font-size:13px}
+.empty{color:var(--mut);padding:18px 0;display:none}
+/* modal */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(4,8,12,.86);display:none;overflow:auto;padding:24px 16px}
+.modal.on{display:block}
+.mbox{max-width:880px;margin:0 auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px}
+.mhead{display:flex;align-items:flex-start;gap:14px;margin-bottom:10px}
+.mhead .big{font-family:"Noto Serif KR",serif;font-size:56px;line-height:1;color:var(--c)}
+.mhead h3{margin:0;font-size:22px}
+.mhead p{margin:2px 0 0;color:var(--mut);font-size:14px}
+.x{margin-left:auto;background:none;border:1px solid var(--line);color:var(--mut);border-radius:10px;width:36px;height:36px;font-size:18px;cursor:pointer}
+.mbox img{width:100%;max-height:62vh;object-fit:contain;background:#0b1116;border-radius:12px;margin:8px auto 12px;display:block}
+.hook{margin:0 0 6px;font-size:15px}
+.cav{margin:0 0 10px;color:#f0c67a;font-size:14px;background:rgba(240,198,122,.08);border:1px solid rgba(240,198,122,.25);border-radius:10px;padding:8px 12px}
+.mwords{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mwords li{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px}
+.mwords b{font-size:16px}
+.mwords span{color:var(--mut);font-size:12px;display:block}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+@media(max-width:560px){.mwords{grid-template-columns:1fr}.bar nav a:nth-child(1){display:none}}
+"""
+
+def highlight(sentence, word):
+    i = sentence.find(word)
+    if i < 0:
+        return html.escape(sentence)
+    return html.escape(sentence[:i]) + "<mark>" + html.escape(word) + "</mark>" + html.escape(sentence[i + len(word):])
+
+root_cards = []
+for r in roots:
+    n = sum(1 for w in words if r["char"] in w["hanja"])
+    root_cards.append(f'''<button class="rc" style="--c:{r["accent"]}" data-root="{r["no"]}">
+<span class="big">{r["char"]}</span><span class="n">{n}</span>
+<span class="syl">{r["syl"]}<small>{r["rom"]}</small></span>
+<span class="mean">{html.escape(r["mean"])}</span></button>''')
+
+chips = ['<button class="chip on" data-f="all">전체 <b>all</b></button>']
+for r in roots:
+    chips.append(f'<button class="chip" style="--c:{r["accent"]}" data-f="{r["no"]}"><b>{r["char"]}</b>{r["syl"]} {html.escape(r["mean"].split(" · ")[0])}</button>')
+
+cards = []
+for w in words:
+    parts = "".join(
+        f'<span class="p" style="--c:{ACC.get(p["root"], "#3a4c5e")}"><b>{p["ch"]}</b>{p["syl"]} · {html.escape(p["gloss"])}</span>'
+        for p in w["parts"])
+    rnos = ",".join(str(p["root"]) for p in w["parts"] if p.get("root"))
+    ptxt = " ".join([w["ko"], w["hanja"], w["en"], w["usage"], w["usage_en"], " ".join(p["gloss"] for p in w["parts"])]).lower()
+    new = '<span class="tag new">new</span>' if w.get("date") == TODAY else ""
+    cards.append(f'''<article class="w" data-roots="{rnos}" data-text="{html.escape(ptxt)}">
+<div class="wtop"><h3>{w["ko"]}<span class="hj">{w["hanja"]}</span></h3>{new}<span class="tag">{DATE_TAG.get(w["tag"], w["tag"])}</span></div>
+<p class="en">{html.escape(w["en"])}</p>
+<div class="parts">{parts}</div>
+<p class="us">{highlight(w["usage"], w["ko"])}</p>
+<p class="usen">{html.escape(w["usage_en"])}</p></article>''')
+
+maps = ""
+if sounds:
+    s = sounds[0]
+    maps = f'''<section id="map"><div class="sh"><h2>소리 지도</h2><p>{html.escape(s["title"])} — {html.escape(s["sub"])}</p></div>
+<div class="mapbox" onclick="openMap()"><img src="posters/chart-{s["rom"]}.png" alt="{html.escape(s["syl"])} sound map"></div></section>'''
+
+js = """
+const ROOTS = __ROOTS__, WORDS = __WORDS__;
+const cards=[...document.querySelectorAll('.w')], chips=[...document.querySelectorAll('.chip')];
+let flt='all', q='';
+function apply(){
+  let n=0;
+  cards.forEach(c=>{
+    const okF = flt==='all' || c.dataset.roots.split(',').includes(flt);
+    const okQ = !q || c.dataset.text.includes(q);
+    c.classList.toggle('hide', !(okF&&okQ)); if(okF&&okQ) n++;
+  });
+  document.getElementById('empty').style.display = n? 'none':'block';
+  document.getElementById('cnt').textContent = n;
+}
+document.getElementById('q').addEventListener('input', e=>{ q=e.target.value.trim().toLowerCase(); apply(); });
+chips.forEach(ch=>ch.addEventListener('click', ()=>{
+  chips.forEach(x=>x.classList.remove('on')); ch.classList.add('on');
+  flt = ch.dataset.f; apply();
+  if(flt!=='all') document.getElementById('words').scrollIntoView({behavior:'smooth', block:'start'});
+}));
+function setFilter(no){
+  flt=String(no); chips.forEach(x=>x.classList.toggle('on', x.dataset.f===String(no))); apply();
+}
+function openRoot(no){
+  const r=ROOTS.find(x=>x.no===no); if(!r) return;
+  const ws=WORDS.filter(w=>w.hanja.includes(r.char));
+  document.getElementById('mbox').innerHTML =
+   `<div class="mhead" style="--c:${r.accent}"><span class="big">${r.char}</span>
+    <div><h3>${r.name} <span style="color:#8ea2b5;font-size:15px">${r.syl} · ${r.rom}</span></h3><p>${r.mean}</p></div>
+    <button class="x" onclick="closeM()">✕</button></div>
+    <img src="posters/${String(r.no).padStart(2,'0')}-${r.rom}.png" alt="${r.char}">
+    <p class="hook">${r.hook}</p>${r.caveat?`<p class="cav">${r.caveat}</p>`:''}
+    <ul class="mwords">${ws.map(w=>`<li><b>${w.ko}</b> ${w.hanja}<span>${w.en}<br>${w.usage}</span></li>`).join('')}</ul>`;
+  document.getElementById('modal').classList.add('on'); document.body.style.overflow='hidden';
+  history.replaceState(null,'','#r'+no);
+  document.getElementById('modal').dataset.focus=true;
+}
+function closeM(){ document.getElementById('modal').classList.remove('on'); document.body.style.overflow=''; history.replaceState(null,'','#'); }
+function openMap(){
+  document.getElementById('mbox').innerHTML = `<div class="mhead"><div><h3>소리 지도 · 전</h3><p>하나의 소리, 아홉 가지 뜻</p></div><button class="x" onclick="closeM()">✕</button></div>
+   <img src="posters/chart-jeon.png" alt="전 sound map">`;
+  document.getElementById('modal').classList.add('on'); document.body.style.overflow='hidden';
+}
+document.getElementById('modal').addEventListener('click', e=>{ if(e.target.id==='modal') closeM(); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeM(); });
+document.querySelectorAll('.rc').forEach(b=>b.addEventListener('click', ()=>openRoot(+b.dataset.root)));
+apply();
+"""
+js = js.replace("__ROOTS__", json.dumps([{k: r[k] for k in ("no","char","name","syl","rom","mean","accent","hook","caveat")} for r in roots], ensure_ascii=False))
+js = js.replace("__WORDS__", json.dumps([{"ko": w["ko"], "hanja": w["hanja"], "en": w["en"], "usage": w["usage"]} for w in words], ensure_ascii=False))
+
+doc = f"""<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한자 어근 노트 · Korean roots</title>
+<meta name="description" content="회의실에서 만난 한자어를 뿌리 글자로 쪼개서 기록하는 노트.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<style>{css}</style></head><body>
+<div class="bar"><div class="in"><div class="logo">한자 <span>어근</span> 노트</div>
+<nav><a href="#map">소리 지도</a><a href="#roots">뿌리</a><a href="#words">단어</a></nav></div></div>
+<div class="wrap">
+<div class="hero"><p class="kick">현대자동차 · 김세인 · 2026</p>
+<h1>글자 하나로<br><em>낯선 단어</em>를 읽습니다</h1>
+<p class="lede">회의실과 이메일에서 만난 단어를 뿌리 글자(hanja root)로 쪼개어 기록합니다. 같은 소리라도 글자가 다르면 뜻이 다르다 — 그 차이를 여기에 모읍니다.</p>
+<div class="search">🔎<input id="q" placeholder="복사, 寫, entrance, 팀장님…" autocomplete="off"></div>
+<ul class="stats"><li><b>{len(roots)}</b><span>뿌리 글자</span></li><li><b>{len(words)}</b><span>단어</span></li><li><b>{len(sounds)}</b><span>소리 지도</span></li><li><b>{sum(1 for w in words if w.get('date')==TODAY)}</b><span>오늘 추가</span></li></ul>
+</div>
+{maps}
+<section id="roots"><div class="sh"><h2>뿌리</h2><p>누르면 포스터와 단어가 열립니다</p></div><div class="roots">{''.join(root_cards)}</div></section>
+<section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">{len(words)}</span>개</small></h2><p>뿌리로 거르고, 위에서 검색</p></div>
+<div class="chips">{''.join(chips)}</div>
+<div class="words">{''.join(cards)}</div><p class="empty" id="empty">찾는 단어가 아직 없습니다. 채팅으로 보내면 여기에 추가됩니다.</p></section>
+<footer>채팅에 <b>단어 + 한자</b>(예: <code>전송 傳送</code>)를 보내면, 뿌리·뜻·오늘의 문장과 함께 이 목록에 들어옵니다. · <a href="roots.md">roots.md</a></footer>
+</div>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<script>{js}</script></body></html>"""
+
+open(os.path.join(H, "index.html"), "w", encoding="utf-8").write(doc)
+print("index.html", len(doc), "chars;", len(roots), "roots,", len(words), "words")

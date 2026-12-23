@@ -160,12 +160,29 @@ Rule: a root is only logged after the hanja is checked in 표준국어대사전 
 ### Sound maps (one sound, every common hanja)
 
 - `posters/chart-jeon.png` — 전: 前 電 傳 全 典 戰 展 轉 專 (from `sounds.json` → `python3 soundmap.py 전`)
-- Shown at the top of the gallery, above the root posters. Use when one syllable keeps showing up with different meanings.
+- Shown at the top of the notebook page (`site.py`), above the root posters. Use when one syllable keeps showing up with different meanings.
 
 ---
 
-### Log format (for new entries)
-One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, poster path, a 4-word table (word · hanja · English · the other half), a one-line hook, a work-use sentence. Then add the same object to `roots.json`, run `python3 poster.py`, then `python3 gallery.py` to rebuild the gallery page.
+### Words notebook — `words.json` (every word he meets, with root + real-life sentence)
+The page (`site.py` → `index.html`) is driven by THREE files:
+- `roots.json` — one hanja per poster (`python3 poster.py` → `posters/NN-rom.png`)
+- `words.json` — one entry per word: `ko`, `hanja`, `en`, `parts` [{ch, syl, gloss, root}], `usage` (his own everyday sentence), `usage_en`, `tag` work|life|study, `date`
+- `sounds.json` — one syllable → many hanja (`python3 soundmap.py <syl>` → `posters/chart-<rom>.png`)
+
+Add a word (then rebuilds the page):
+```
+python3 addword.py 전송 傳送 "send, transmit" \
+  --usage "회의 자료를 팀장님께 전송했습니다." --usage-en "I sent the materials to the team lead." \
+  --tag work --gloss "傳=전할 전;送=보낼 송"
+```
+Glosses are looked up from earlier words/roots; pass `--gloss` only for characters never seen. Hanja count must equal syllable count. `usage` should be a sentence from *his* day, polite formal (-습니다 / -했어요).
+After adding: `git add -A && git commit && git push` → Pages rebuilds in ~1 min.
+
+Page features: live search (Korean / hanja / English / gloss), root chips to filter, root cards open a modal with the poster + every word using that root, sound map opens full size.
+
+### Log format (for a new root)
+One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, poster path, a 4-word table (word · hanja · English · the other half), a one-line hook, a work-use sentence. Then add the same object to `roots.json`, run `python3 poster.py`, and add its words to `words.json` (or via `addword.py`), then `python3 site.py` to rebuild the page.
 
 ---
 
