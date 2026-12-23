@@ -60,8 +60,7 @@ section{padding-top:34px}
 .mapbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:10px;cursor:zoom-in;overflow:hidden}
 .mapbox img{display:block;width:100%;border-radius:12px}
 /* roots */
-.roots{display:flex;flex-wrap:wrap;gap:12px}
-.rc{flex:1 1 118px;min-width:118px}
+.roots{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px}
 .rc{position:relative;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 12px 12px;
  color:var(--txt);cursor:pointer;transition:.16s;font:inherit}
 .rc:hover{transform:translateY(-3px);border-color:var(--c)}
