@@ -70,6 +70,8 @@ def render(s):
     for (x, y), nd in zip(spots, s["nodes"]):
         x0, y0 = x - BW / 2, y - BH / 2
         d.rounded_rectangle([x0, y0, x0 + BW, y0 + BH], radius=22, fill=CARD)
+        if nd.get("own"):
+            d.rounded_rectangle([x0, y0, x0 + BW, y0 + BH], radius=22, outline=nd["accent"], width=4)
         d.rectangle([x0 + 14, y0 + 16, x0 + 18, y0 + BH - 16], fill=nd["accent"])
         ch = serif(74)
         d.text((x0 + 30, y0 + 16), nd["char"], font=ch, fill=nd["accent"])

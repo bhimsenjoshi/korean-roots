@@ -1,82 +1,168 @@
-{
- "syl": "전",
- "rom": "jeon",
- "date": "2026-12-22",
- "title": "소리 하나, 뜻 아홉",
- "sub": "One sound 전 — nine different hanja. The written character decides the meaning.",
- "nodes": [
-  {
-   "char": "前",
-   "name": "앞 전",
-   "en": "front · before",
-   "word": "전날",
-   "hanja": "前날",
-   "accent": "#5ec8a8"
-  },
-  {
-   "char": "電",
-   "name": "번개 전",
-   "en": "electricity",
-   "word": "전화",
-   "hanja": "電話",
-   "accent": "#f2d06b"
-  },
-  {
-   "char": "傳",
-   "name": "전할 전",
-   "en": "pass on",
-   "word": "전송",
-   "hanja": "傳送",
-   "accent": "#f0a35e"
-  },
-  {
-   "char": "全",
-   "name": "온전할 전",
-   "en": "whole, all",
-   "word": "전체",
-   "hanja": "全體",
-   "accent": "#7aa8f0"
-  },
-  {
-   "char": "典",
-   "name": "법 전",
-   "en": "canon, book",
-   "word": "사전",
-   "hanja": "辭典",
-   "accent": "#f07a6a"
-  },
-  {
-   "char": "戰",
-   "name": "싸울 전",
-   "en": "war, fight",
-   "word": "전쟁",
-   "hanja": "戰爭",
-   "accent": "#e86f8e"
-  },
-  {
-   "char": "展",
-   "name": "펼 전",
-   "en": "unfold, display",
-   "word": "전시",
-   "hanja": "展示",
-   "accent": "#b18cf0"
-  },
-  {
-   "char": "轉",
-   "name": "구를 전",
-   "en": "turn, shift",
-   "word": "전환",
-   "hanja": "轉換",
-   "accent": "#6fd3f0"
-  },
-  {
-   "char": "專",
-   "name": "오로지 전",
-   "en": "only, dedicated",
-   "word": "전문",
-   "hanja": "專門",
-   "accent": "#c8e06a"
-  }
- ],
- "foot": "also 田 (밭 전) field · 錢 (돈 전) money — rarer, mostly in old words like 엽전 葉錢"
-}
+[
+ {
+  "syl": "전",
+  "rom": "jeon",
+  "date": "2026-12-22",
+  "title": "소리 하나, 뜻 아홉",
+  "sub": "One sound 전 — nine different hanja. The written character decides the meaning.",
+  "nodes": [
+   {
+    "char": "前",
+    "name": "앞 전",
+    "en": "front · before",
+    "word": "전날",
+    "hanja": "前날",
+    "accent": "#5ec8a8"
+   },
+   {
+    "char": "電",
+    "name": "번개 전",
+    "en": "electricity",
+    "word": "전화",
+    "hanja": "電話",
+    "accent": "#f2d06b"
+   },
+   {
+    "char": "傳",
+    "name": "전할 전",
+    "en": "pass on",
+    "word": "전송",
+    "hanja": "傳送",
+    "accent": "#f0a35e"
+   },
+   {
+    "char": "全",
+    "name": "온전할 전",
+    "en": "whole, all",
+    "word": "전체",
+    "hanja": "全體",
+    "accent": "#7aa8f0"
+   },
+   {
+    "char": "典",
+    "name": "법 전",
+    "en": "canon, book",
+    "word": "사전",
+    "hanja": "辭典",
+    "accent": "#f07a6a"
+   },
+   {
+    "char": "戰",
+    "name": "싸울 전",
+    "en": "war, fight",
+    "word": "전쟁",
+    "hanja": "戰爭",
+    "accent": "#e86f8e"
+   },
+   {
+    "char": "展",
+    "name": "펼 전",
+    "en": "unfold, display",
+    "word": "전시",
+    "hanja": "展示",
+    "accent": "#b18cf0"
+   },
+   {
+    "char": "轉",
+    "name": "구를 전",
+    "en": "turn, shift",
+    "word": "전환",
+    "hanja": "轉換",
+    "accent": "#6fd3f0"
+   },
+   {
+    "char": "專",
+    "name": "오로지 전",
+    "en": "only, dedicated",
+    "word": "전문",
+    "hanja": "專門",
+    "accent": "#c8e06a"
+   }
+  ],
+  "foot": "also 田 (밭 전) field · 錢 (돈 전) money — rarer, mostly in old words like 엽전 葉錢"
+ },
+ {
+  "syl": "수",
+  "rom": "su",
+  "date": "2026-12-24",
+  "title": "소리 하나, 뜻 아홉",
+  "sub": "One sound 수 — nine different hanja. The written character decides the meaning.",
+  "nodes": [
+   {
+    "char": "手",
+    "name": "손 수",
+    "en": "hand",
+    "word": "수첩",
+    "hanja": "手帖",
+    "accent": "#5ec8a8",
+    "own": true
+   },
+   {
+    "char": "輸",
+    "name": "보낼 수",
+    "en": "send · haul",
+    "word": "수출",
+    "hanja": "輸出",
+    "accent": "#f2d06b",
+    "own": true
+   },
+   {
+    "char": "受",
+    "name": "받을 수",
+    "en": "receive",
+    "word": "수신",
+    "hanja": "受信",
+    "accent": "#f0a35e"
+   },
+   {
+    "char": "數",
+    "name": "셈 수",
+    "en": "number",
+    "word": "숫자",
+    "hanja": "數字",
+    "accent": "#b18cf0"
+   },
+   {
+    "char": "水",
+    "name": "물 수",
+    "en": "water",
+    "word": "수도",
+    "hanja": "水道",
+    "accent": "#e86f8e"
+   },
+   {
+    "char": "首",
+    "name": "머리 수",
+    "en": "head · chief",
+    "word": "수도",
+    "hanja": "首都",
+    "accent": "#7aa8f0"
+   },
+   {
+    "char": "秀",
+    "name": "빼어날 수",
+    "en": "outstanding",
+    "word": "우수",
+    "hanja": "優秀",
+    "accent": "#c8e06a"
+   },
+   {
+    "char": "修",
+    "name": "닦을 수",
+    "en": "repair · study",
+    "word": "수리",
+    "hanja": "修理",
+    "accent": "#e8a3c8"
+   },
+   {
+    "char": "需",
+    "name": "쓰일 수",
+    "en": "need",
+    "word": "수요",
+    "hanja": "需要",
+    "accent": "#6fd3f0"
+   }
+  ],
+  "foot": "Outlined = already in your notebook. Also 收 (거둘 수) collect · 隨 (따를 수) follow."
+ }
+]

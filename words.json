@@ -1010,5 +1010,143 @@
   "usage_en": "I reported the test results to the team lead.",
   "tag": "work",
   "date": "2026-12-24"
+ },
+ {
+  "ko": "수첩",
+  "hanja": "手帖",
+  "en": "pocket notebook",
+  "parts": [
+   {
+    "ch": "手",
+    "syl": "수",
+    "gloss": "손 수",
+    "root": 30
+   },
+   {
+    "ch": "帖",
+    "syl": "첩",
+    "gloss": "문서 첩",
+    "root": null
+   }
+  ],
+  "usage": "회의 내용을 수첩에 적었습니다.",
+  "usage_en": "I wrote the meeting notes in my pocket notebook.",
+  "tag": "work",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "수표",
+  "hanja": "手票",
+  "en": "cheque",
+  "parts": [
+   {
+    "ch": "手",
+    "syl": "수",
+    "gloss": "손 수",
+    "root": 30
+   },
+   {
+    "ch": "票",
+    "syl": "표",
+    "gloss": "표 표",
+    "root": null
+   }
+  ],
+  "usage": "수표로 결제했습니다.",
+  "usage_en": "I paid by cheque.",
+  "tag": "life",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "수건",
+  "hanja": "手巾",
+  "en": "towel",
+  "parts": [
+   {
+    "ch": "手",
+    "syl": "수",
+    "gloss": "손 수",
+    "root": 30
+   },
+   {
+    "ch": "巾",
+    "syl": "건",
+    "gloss": "수건 건",
+    "root": null
+   }
+  ],
+  "usage": "수건으로 손을 닦았습니다.",
+  "usage_en": "I dried my hands with a towel.",
+  "tag": "life",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "선수",
+  "hanja": "選手",
+  "en": "player, athlete",
+  "parts": [
+   {
+    "ch": "選",
+    "syl": "선",
+    "gloss": "가릴 선",
+    "root": null
+   },
+   {
+    "ch": "手",
+    "syl": "수",
+    "gloss": "손 수",
+    "root": 30
+   }
+  ],
+  "usage": "그는 축구 선수입니다.",
+  "usage_en": "He is a football player.",
+  "tag": "life",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "수술",
+  "hanja": "手術",
+  "en": "surgery",
+  "parts": [
+   {
+    "ch": "手",
+    "syl": "수",
+    "gloss": "손 수",
+    "root": 30
+   },
+   {
+    "ch": "術",
+    "syl": "술",
+    "gloss": "재주 술",
+    "root": null
+   }
+  ],
+  "usage": "수술 후에 휴가를 냈습니다.",
+  "usage_en": "I took leave after the surgery.",
+  "tag": "life",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "박수",
+  "hanja": "拍手",
+  "en": "clap, applause",
+  "parts": [
+   {
+    "ch": "拍",
+    "syl": "박",
+    "gloss": "칠 박",
+    "root": null
+   },
+   {
+    "ch": "手",
+    "syl": "수",
+    "gloss": "손 수",
+    "root": 30
+   }
+  ],
+  "usage": "발표 후에 다들 박수를 쳤습니다.",
+  "usage_en": "After the presentation everyone clapped.",
+  "tag": "work",
+  "date": "2026-12-24"
  }
 ]

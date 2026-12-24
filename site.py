@@ -60,6 +60,15 @@ html{scroll-behavior:smooth}
 .sh p{color:var(--mut);font-size:14px;margin:0;flex:1 1 220px;min-width:0;overflow-wrap:anywhere}
 /* sound map — compact card, click to zoom */
 .maps{display:flex;flex-wrap:wrap;gap:14px}
+/* same-sound groups: hanja that share one syllable */
+.sg{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.sgrp{display:flex;align-items:center;flex-wrap:wrap;gap:6px;border:1px solid var(--line);border-radius:14px;padding:6px 10px}
+.sgrp.on{border-color:#5ec8a8;background:#14202b}
+.sgrp .sy{font-family:"Noto Serif KR",serif;font-size:20px;font-weight:700;line-height:1;background:none;border:0;padding:0;cursor:pointer}
+.gchip{display:inline-flex;align-items:baseline;gap:5px;background:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer;font-size:12px;color:var(--mut)}
+.gchip b{font-size:16px;color:var(--c);font-family:"Noto Serif KR",serif}
+.sgc{color:var(--mut);font-size:11px}
+.sgt{color:var(--mut);font-size:12px;flex:1 0 100%}
 .sub{margin:0 0 30px}
 .sub.hide{display:none}
 .subh{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;margin:0 0 12px;padding:0 0 8px;border-bottom:1px solid var(--line)}
@@ -181,15 +190,26 @@ for wi, w in enumerate(words):
             if card not in by_root[rno]:
                 by_root[rno].append(card)
 
+sgrp = {}
+for r in roots:
+    sgrp.setdefault(r["syl"], []).append(r)
+srows = []
+for syl, rs in sgrp.items():
+    if len(rs) < 2:
+        continue
+    bx = "".join(f'<button class="gchip" style="--c:{r["accent"]}" data-s="{syl}" onclick="soundFilter(\'{syl}\')"><b>{r["char"]}</b><span>{r["name"]}</span></button>' for r in rs)
+    srows.append(f'<div class="sgrp" data-s="{syl}"><button class="sy" style="color:{rs[0]["accent"]}" data-s="{syl}" onclick="soundFilter(\'{syl}\')">{syl}</button>{bx}<span class="sgc">{len(rs)} 글자</span></div>')
+sgh = ('<div class="sg"><div class="sgt">같은 소리 한자 — 하나를 누르면 그 소리의 단어만</div>' + "".join(srows) + '</div>') if srows else ""
+
 mapblock = ""
 if sounds:
     mcards = "".join(
         f'''<button class="mapcard" onclick="openMap('{s0["rom"]}')"><img src="posters/chart-{s0["rom"]}.png" alt="{html.escape(s0["syl"])} sound map">
 <div class="cap"><b>{html.escape(s0["syl"])}</b><span>{html.escape(s0["title"])} · 크게 보기</span></div></button>'''
         for s0 in sounds)
-    mapblock = (f'''<div class="sub submap"><div class="subh"><span class="sbig" style="color:#5ec8a8">{html.escape(sounds[0]["syl"])}</span>'''
+    mapblock = (f'''<div class="sub submap"><div class="subh"><span class="sbig" style="color:#5ec8a8">音</span>'''
         + '<h3>소리 지도 <small>같은 소리, 다른 글자</small></h3><span class="smean">한 소리에 여러 한자 — 누르면 크게</span>'
-        + f'<span class="subn">{len(sounds)}</span></div><div class="maps">{mcards}</div></div>')
+        + f'<span class="subn">{len(sounds)}</span></div><div class="maps">{mcards}</div>{sgh}</div>')
 
 subs = []
 for r in roots:
@@ -209,19 +229,20 @@ ordered = [h for _, h in sorted(subs, key=lambda x: (-x[0], x[1]))]
 subs_html = (mapblock if mapblock else "") + "".join(ordered)
 
 js = """
-const ROOTS = __ROOTS__, WORDS = __WORDS__, SOUNDS = __SOUNDS__;
+const ROOTS = __ROOTS__, WORDS = __WORDS__, SOUNDS = __SOUNDS__, SGRP = __SGRP__;
 const cards=[...document.querySelectorAll('.w')], chips=[...document.querySelectorAll('.chip')];
 let flt='all', q='';
 function apply(){
   const seen=new Set();
   cards.forEach(c=>{
-    const okF = flt==='all' || c.dataset.roots.split(',').includes(flt);
+    const cr = c.dataset.roots.split(','), isS = flt.indexOf('s:')===0;
+    const okF = flt==='all' || (isS ? (SGRP[flt.slice(2)]||[]).some(n=>cr.includes(String(n))) : cr.includes(flt));
     const okQ = !q || c.dataset.text.includes(q);
     const ok = okF&&okQ;
     c.classList.toggle('hide', !ok); if(ok) seen.add(c.dataset.idx);
   });
   document.querySelectorAll('.sub').forEach(s=>{
-    if(s.classList.contains('submap')){ s.classList.toggle('hide', flt!=='all'); return; }
+    if(s.classList.contains('submap')){ s.classList.toggle('hide', flt!=='all' && flt.indexOf('s:')!==0); return; }
     const vis=[...s.querySelectorAll('.w:not(.hide)')].length;
     s.classList.toggle('hide', vis===0);
     const n=s.querySelector('.subn'); if(n) n.textContent=vis;
@@ -235,6 +256,15 @@ chips.forEach(ch=>ch.addEventListener('click', ()=>{
   flt = ch.dataset.f; document.getElementById('rsel').value=flt; apply();
   if(flt!=='all') document.getElementById('words').scrollIntoView({behavior:'smooth', block:'start'});
 }));
+function soundFilter(syl){
+  const key='s:'+syl, on = flt!==key;
+  flt = on ? key : 'all';
+  chips.forEach(x=>x.classList.remove('on'));
+  document.querySelectorAll('.sgrp').forEach(g=>g.classList.toggle('on', on && g.dataset.s===syl));
+  document.getElementById('rsel').value = on ? '' : 'all';
+  apply();
+  if(on) document.getElementById('words').scrollIntoView({behavior:'smooth', block:'start'});
+}
 function setFilter(no){
   flt=String(no); chips.forEach(x=>x.classList.toggle('on', x.dataset.f===String(no))); document.getElementById('rsel').value=flt; apply();
 }
@@ -270,6 +300,7 @@ apply();
 js = js.replace("__ROOTS__", json.dumps([{k: r[k] for k in ("no","char","name","syl","rom","mean","accent","hook","caveat")} for r in roots], ensure_ascii=False))
 js = js.replace("__WORDS__", json.dumps([{"ko": w["ko"], "hanja": w["hanja"], "en": w["en"], "usage": w["usage"]} for w in words], ensure_ascii=False))
 js = js.replace("__SOUNDS__", json.dumps([{k: s[k] for k in ("syl", "rom", "title", "sub")} for s in sounds], ensure_ascii=False))
+js = js.replace("__SGRP__", json.dumps({syl: [r["no"] for r in rs] for syl, rs in sgrp.items()}, ensure_ascii=False))
 
 doc = f"""<!doctype html>
 <html lang="ko" translate="no" class="notranslate"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

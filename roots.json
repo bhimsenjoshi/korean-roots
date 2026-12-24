@@ -1403,5 +1403,55 @@
   ],
   "hook": "送 = send. 수송 pairs it with 輸 (root 4 haul) — the transport word you already dissected.",
   "caveat": ""
+ },
+ {
+  "no": 30,
+  "char": "手",
+  "name": "손 수",
+  "syl": "수",
+  "rom": "su",
+  "mean": "hand",
+  "accent": "#e8a3c8",
+  "date": "2026-12-24",
+  "words": [
+   {
+    "ko": "수첩",
+    "before": "",
+    "root": "수",
+    "after": "첩",
+    "hanja": "手帖",
+    "en": "pocket notebook",
+    "note": "帖 = booklet"
+   },
+   {
+    "ko": "수표",
+    "before": "",
+    "root": "수",
+    "after": "표",
+    "hanja": "手票",
+    "en": "cheque",
+    "note": "票 = ticket"
+   },
+   {
+    "ko": "수건",
+    "before": "",
+    "root": "수",
+    "after": "건",
+    "hanja": "手巾",
+    "en": "towel",
+    "note": "巾 = cloth"
+   },
+   {
+    "ko": "선수",
+    "before": "선",
+    "root": "수",
+    "after": "",
+    "hanja": "選手",
+    "en": "player, athlete",
+    "note": "選 = choose"
+   }
+  ],
+  "hook": "If you hold it or do it with your hand, the 수 is 手 — hand. 수첩, 수표, 수건.",
+  "caveat": "Not 輸 (수출 輸出, 수입 輸入) — that 수 means send."
  }
 ]

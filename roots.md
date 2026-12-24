@@ -219,3 +219,20 @@ Added on Bhim's call to clear 기타 — every character in the 기타 words got
 - **29 送 송 (song) · "send"** — 전송 傳送 (transmit) · 발송 發送 (dispatch · send out) · 송금 送金 (remittance)
 
 Posters: `posters/%02d-%s.png` … `posters/29-song.png`. `기타` now holds only **가게** (고유어, no hanja).
+
+---
+
+## 30 · 2026-12-24 · 手 손 수 (hand)
+
+Trigger: 수첩 — is 수 "send"? No. 수첩 is **手帖** (hand + booklet), not 輸.
+
+- **30 手 수 (su) · "hand"** — 수첩 手帖 (pocket notebook) · 수표 手票 (cheque) · 수건 手巾 (towel) · 선수 選手 (athlete) · 수술 手術 (surgery) · 박수 拍手 (clap)
+- Trap: **수 輸** means *haul/send* — 수출 輸出, 수입 輸入, 수송 輸送. If you hold it or do it with your hand, the 수 is 手.
+- Poster: `posters/30-su.png`
+
+## Sound map 수 (수 소리 하나, 뜻 아홉)
+
+`posters/chart-su.png` — one syllable, nine characters: 手 손 수 · 水 물 수 · 首 머리 수 · 數 셈 수 · 秀 빼어날 수 · 修 닦을 수 · 受 받을 수 · 輸 보낼 수 · 需 쓰일 수.
+Homograph pair worth remembering: **수도** = 首都 (capital, 首) vs 水道 (tap water, 水).
+
+Sound maps and same-sound groups are built from `sounds.json` (one entry per syllable); the site renders every syllable in that file, so adding a new 소리 = add an entry, run `soundmap.py` then `site.py`.
