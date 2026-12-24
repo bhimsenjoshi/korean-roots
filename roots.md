@@ -190,4 +190,32 @@ One section per root: `## NN · 字 — syllable (rom) · "meaning" — date`, p
 - 長 (장) head/chief — 부장 部長 · 사장 社長 · 회장 會長 · 팀장 組長 (still queued)
 - 收 (수) take in — 수입 收入 · 수익 收益 · 수집 收集 — the other 수입
 - 機 (기) machine — 복사기 複寫機 · 기계 機械 · 비행기 飛行機 · 기회 機會
-- 送 (송) send — 수송 輸送 · 운송 運送 · 발송 發送
+
+---
+
+## 10–29 · 2026-12-24 batch (all 기타 characters promoted)
+
+Added on Bhim's call to clear 기타 — every character in the 기타 words got its own poster. Where a character is thin in modern Korean it is noted (套: only 봉투).
+
+- **10 封 봉 (bong) · "seal · close up"** — 봉투 封套 (envelope) · 밀봉 密封 (airtight seal) · 봉인 封印 (seal · stamp)
+- **11 套 투 (tu) · "wrap · cover"** — 봉투 封套 (envelope)
+- **12 新 신 (sin) · "new"** — 신선 新鮮 (fresh) · 신입 新入 (new hire · joining) · 신제품 新製品 (new product)
+- **13 鮮 선 (seon) · "fresh · bright"** — 신선 新鮮 (fresh) · 생선 生鮮 (fish (to eat)) · 선명 鮮明 (vivid · clear)
+- **14 豫 예 (ye) · "in advance"** — 예비 豫備 (preliminary · reserve) · 예약 豫約 (reservation) · 예측 豫測 (prediction)
+- **15 備 비 (bi) · "prepare · equip"** — 준비 準備 (preparation) · 예비 豫備 (reserve) · 설비 設備 (facility · equipment)
+- **16 會 회 (hoe) · "gather · meeting"** — 회의 會議 (meeting) · 회사 會社 (company) · 회장 會長 (chairman)
+- **17 議 의 (ui) · "discuss · debate"** — 회의 會議 (meeting) · 논의 論議 (discussion) · 이의 異議 (objection)
+- **18 點 점 (jeom) · "point · dot"** — 점검 點檢 (check · inspection) · 시점 時點 (point in time) · 장점 長點 (merit · strength)
+- **19 檢 검 (geom) · "inspect · check"** — 점검 點檢 (check) · 검사 檢査 (inspection · test) · 검토 檢討 (review)
+- **20 結 결 (gyeol) · "tie · conclude"** — 결과 結果 (result) · 결론 結論 (conclusion) · 연결 連結 (connection)
+- **21 果 과 (gwa) · "fruit · outcome"** — 결과 結果 (result) · 성과 成果 (outcome · achievement) · 과일 果實 (fruit)
+- **22 自 자 (ja) · "self · by itself"** — 자전거 自轉車 (bicycle) · 자동 自動 (automatic) · 자기 自己 (oneself)
+- **23 轉 전 (jeon) · "turn · roll"** — 자전거 自轉車 (bicycle) · 전환 轉換 (switchover) · 전근 轉勤 (work transfer)
+- **24 車 거 (geo) · "cart · vehicle"** — 자전거 自轉車 (bicycle) · 자동차 自動車 (car) · 기차 汽車 (train)
+- **25 停 정 (jeong) · "stop · halt"** — 정류장 停留場 (bus stop) · 정지 停止 (stop) · 정차 停車 (stopping (of a car))
+- **26 留 류 (ryu) · "stay · keep"** — 정류장 停留場 (bus stop) · 체류 滯留 (stay (esp. abroad)) · 유학 留學 (study abroad)
+- **27 場 장 (jang) · "place · ground"** — 정류장 停留場 (bus stop) · 장소 場所 (place) · 공장 工場 (factory)
+- **28 傳 전 (jeon) · "pass on · transmit"** — 전송 傳送 (send · transmit) · 전달 傳達 (delivery · conveying) · 전파 傳播 (broadcast · spread)
+- **29 送 송 (song) · "send"** — 전송 傳送 (transmit) · 발송 發送 (dispatch · send out) · 송금 送金 (remittance)
+
+Posters: `posters/%02d-%s.png` … `posters/29-song.png`. `기타` now holds only **가게** (고유어, no hanja).

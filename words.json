@@ -267,7 +267,7 @@
     "ch": "自",
     "syl": "자",
     "gloss": "스스로 자",
-    "root": null
+    "root": 22
    },
    {
     "ch": "動",
@@ -342,7 +342,7 @@
     "ch": "送",
     "syl": "송",
     "gloss": "보낼 송",
-    "root": null
+    "root": 29
    }
   ],
   "usage": "부품을 공장으로 수송합니다.",
@@ -791,13 +791,13 @@
     "ch": "傳",
     "syl": "전",
     "gloss": "전할 전",
-    "root": null
+    "root": 28
    },
    {
     "ch": "送",
     "syl": "송",
     "gloss": "보낼 송",
-    "root": null
+    "root": 29
    }
   ],
   "usage": "회의 자료를 팀장님께 전송했습니다.",
@@ -814,13 +814,13 @@
     "ch": "封",
     "syl": "봉",
     "gloss": "봉할 봉",
-    "root": null
+    "root": 10
    },
    {
     "ch": "套",
     "syl": "투",
     "gloss": "씌울 투",
-    "root": null
+    "root": 11
    }
   ],
   "usage": "서류를 봉투에 넣었습니다.",
@@ -837,19 +837,19 @@
     "ch": "自",
     "syl": "자",
     "gloss": "스스로 자",
-    "root": null
+    "root": 22
    },
    {
     "ch": "轉",
     "syl": "전",
     "gloss": "구를 전",
-    "root": null
+    "root": 23
    },
    {
     "ch": "車",
     "syl": "거",
     "gloss": "수레 거",
-    "root": null
+    "root": 24
    }
   ],
   "usage": "주말에 자전거를 탔습니다.",
@@ -866,19 +866,19 @@
     "ch": "停",
     "syl": "정",
     "gloss": "머무를 정",
-    "root": null
+    "root": 25
    },
    {
     "ch": "留",
     "syl": "류",
     "gloss": "머무를 류",
-    "root": null
+    "root": 26
    },
    {
     "ch": "場",
     "syl": "장",
     "gloss": "마당 장",
-    "root": null
+    "root": 27
    }
   ],
   "usage": "버스 정류장에서 친구를 기다렸습니다.",
@@ -905,13 +905,13 @@
     "ch": "新",
     "syl": "신",
     "gloss": "새 신",
-    "root": null
+    "root": 12
    },
    {
     "ch": "鮮",
     "syl": "선",
     "gloss": "고울 선",
-    "root": null
+    "root": 13
    }
   ],
   "usage": "시장에서 신선한 채소를 샀습니다.",
@@ -928,13 +928,13 @@
     "ch": "豫",
     "syl": "예",
     "gloss": "미리 예",
-    "root": null
+    "root": 14
    },
    {
     "ch": "備",
     "syl": "비",
     "gloss": "갖출 비",
-    "root": null
+    "root": 15
    }
   ],
   "usage": "예비 회의는 내일 오전에 있습니다.",
@@ -951,13 +951,13 @@
     "ch": "會",
     "syl": "회",
     "gloss": "모일 회",
-    "root": null
+    "root": 16
    },
    {
     "ch": "議",
     "syl": "의",
     "gloss": "의논할 의",
-    "root": null
+    "root": 17
    }
   ],
   "usage": "회의는 3시에 시작합니다.",
@@ -974,13 +974,13 @@
     "ch": "點",
     "syl": "점",
     "gloss": "점 점",
-    "root": null
+    "root": 18
    },
    {
     "ch": "檢",
     "syl": "검",
     "gloss": "검사할 검",
-    "root": null
+    "root": 19
    }
   ],
   "usage": "장비를 점검했습니다.",
@@ -997,13 +997,13 @@
     "ch": "結",
     "syl": "결",
     "gloss": "맺을 결",
-    "root": null
+    "root": 20
    },
    {
     "ch": "果",
     "syl": "과",
     "gloss": "열매 과",
-    "root": null
+    "root": 21
    }
   ],
   "usage": "테스트 결과를 팀장님께 보고했습니다.",

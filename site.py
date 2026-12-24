@@ -84,7 +84,8 @@ section{padding-top:34px}
 .rc .mean{display:block;color:var(--mut);font-size:12px;line-height:1.35;margin-top:2px}
 .rc .n{position:absolute;top:10px;right:10px;font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:1px 7px}
 /* word chips */
-.chips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 12px}
+.chips{display:flex;flex-wrap:nowrap;gap:8px;padding:2px 0 12px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
 .chip b{color:var(--txt);font-weight:600;margin-right:6px;font-family:"Noto Serif KR",serif}
 .chip.on{color:#0b1116;background:var(--c,var(--acc));border-color:transparent}
@@ -184,17 +185,21 @@ if sounds:
         + f'<span class="subn">{len(sounds)}</span></div><div class="maps">{mcards}</div></div>')
 
 subs = []
-if mapblock:
-    subs.append(mapblock)
 for r in roots:
     cs = by_root.get(r["no"], [])
     if not cs:
         continue
-    subs.append(f'''<div class="sub" data-root="{r["no"]}"><div class="subh"><span class="sbig" style="color:{r["accent"]}">{r["char"]}</span><h3>{r["name"]} <small>{r["syl"]} · {r["rom"]}</small></h3><span class="smean">{html.escape(r["mean"])}</span><span class="subn">{len(cs)}</span></div><div class="words">{"".join(cs)}</div></div>''')
+    subs.append((len(cs), f'''<div class="sub" data-root="{r["no"]}"><div class="subh"><span class="sbig" style="color:{r["accent"]}">{r["char"]}</span><h3>{r["name"]} <small>{r["syl"]} · {r["rom"]}</small></h3><span class="smean">{html.escape(r["mean"])}</span><span class="subn">{len(cs)}</span></div><div class="words">{"".join(cs)}</div></div>'''))
 left = [cards[i] for i in range(len(words)) if i not in assigned]
 if left:
-    subs.append(f'''<div class="sub" data-root="0"><div class="subh"><span class="sbig" style="color:#8ea2b5">·</span><h3>기타 <small>뿌리 미지정</small></h3><span class="smean">한자 뿌리를 아직 안 단 단어 — 채팅으로 알려 주면 붙여 줍니다</span><span class="subn">{len(left)}</span></div><div class="words">{"".join(left)}</div></div>''')
-subs_html = "".join(subs)
+    nat_only = all(not w["hanja"] for w in words if w in [words[i] for i in range(len(words)) if i not in assigned])
+    if nat_only:
+        ttl, sm = "고유어", "한자가 없는 토박이말"
+    else:
+        ttl, sm = "기타", "한자 뿌리를 아직 안 단 단어 — 채팅으로 알려 주면 붙여 줍니다"
+    subs.append((len(left), f'''<div class="sub" data-root="0"><div class="subh"><span class="sbig" style="color:#8ea2b5">·</span><h3>{ttl} <small>뿌리 미지정</small></h3><span class="smean">{sm}</span><span class="subn">{len(left)}</span></div><div class="words">{"".join(left)}</div></div>'''))
+ordered = [h for _, h in sorted(subs, key=lambda x: (-x[0], x[1]))]
+subs_html = (mapblock if mapblock else "") + "".join(ordered)
 
 js = """
 const ROOTS = __ROOTS__, WORDS = __WORDS__, SOUNDS = __SOUNDS__;
