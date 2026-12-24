@@ -24,6 +24,7 @@ ap.add_argument("--usage-en", required=True)
 ap.add_argument("--tag", default="work", choices=["work", "life", "study"])
 ap.add_argument("--gloss", default="", help='"字=뜻;字=뜻" for characters not seen before')
 ap.add_argument("--date", default=datetime.date.today().isoformat())
+ap.add_argument("--native", action="store_true", help="pure Korean word, no hanja")
 a = ap.parse_args()
 
 roots = load("roots.json")
@@ -31,9 +32,12 @@ words = load("words.json")
 by_char = {r["char"]: r for r in roots}
 
 syl = re.sub(r"\s", "", a.ko)
-hj = re.sub(r"[\s()]", "", a.hanja)
-if len(syl) != len(hj):
-    sys.exit(f"✗ syllable/hanja count differs: {syl} ({len(syl)}) vs {hj} ({len(hj)})")
+if a.native or a.hanja == "-":
+    hj = ""
+else:
+    hj = re.sub(r"[\s()]", "", a.hanja)
+    if len(syl) != len(hj):
+        sys.exit(f"✗ syllable/hanja count differs: {syl} ({len(syl)}) vs {hj} ({len(hj)})")
 
 gloss = {}
 for w in words:
@@ -51,7 +55,7 @@ if missing:
     sys.exit("✗ no gloss for " + " ".join(missing) + " — add them with --gloss '字=뜻'")
 
 if any(w["ko"] == a.ko and w["hanja"] == hj for w in words):
-    sys.exit(f"✗ {a.ko} {hj} is already in the notebook")
+    sys.exit(f"✗ {a.ko} {hj or '(고유어)'} is already in the notebook")
 
 parts = [{"ch": c, "syl": s, "gloss": gloss[c], "root": by_char[c]["no"] if c in by_char else None}
          for c, s in zip(hj, syl)]
@@ -60,4 +64,4 @@ entry = {"ko": a.ko, "hanja": hj, "en": a.en, "parts": parts,
 words.append(entry)
 json.dump(words, open(os.path.join(H, "words.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 subprocess.run([sys.executable, os.path.join(H, "site.py")], check=True)
-print(f"✓ added {a.ko} {hj} — {len(words)} words")
+print(f"✓ added {a.ko} {hj or '(고유어)'} — {len(words)} words")

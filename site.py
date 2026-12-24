@@ -100,6 +100,8 @@ section{padding-top:34px}
 .tag.new{color:var(--acc);border-color:rgba(94,200,168,.45)}
 .en{color:var(--mut);font-size:14px;margin:0}
 .parts{display:flex;flex-wrap:wrap;gap:6px}
+.parts:empty{display:none}
+.hj.nat{font-family:inherit;font-size:11px;letter-spacing:.02em;border:1px solid #2a3744;border-radius:6px;padding:1px 6px;vertical-align:2px}
 .p{display:inline-flex;align-items:baseline;gap:6px;background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--c,var(--line));
  border-radius:8px;padding:3px 9px;font-size:13px;color:var(--mut)}
 .p b{font-family:"Noto Serif KR",serif;font-weight:600;font-size:16px;color:var(--c,var(--txt))}
@@ -158,7 +160,7 @@ for wi, w in enumerate(words):
     ptxt = " ".join([w["ko"], w["hanja"], w["en"], w["usage"], w["usage_en"], " ".join(p["gloss"] for p in w["parts"])]).lower()
     new = '<span class="tag new">new</span>' if w.get("date") == TODAY else ""
     card = f'''<article class="w" data-roots="{rnos}" data-idx="{wi}" data-text="{html.escape(ptxt)}">
-<div class="wtop"><h3>{w["ko"]}<span class="hj">{w["hanja"]}</span></h3>{new}<span class="tag">{DATE_TAG.get(w["tag"], w["tag"])}</span></div>
+<div class="wtop"><h3>{w["ko"]}<span class="hj{"" if w["hanja"] else " nat"}">{w["hanja"] or "고유어"}</span></h3>{new}<span class="tag">{DATE_TAG.get(w["tag"], w["tag"])}</span></div>
 <p class="en">{html.escape(w["en"])}</p>
 <div class="parts">{parts}</div>
 <p class="us">{highlight(w["usage"], w["ko"])}</p>

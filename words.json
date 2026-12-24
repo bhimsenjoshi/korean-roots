@@ -804,5 +804,96 @@
   "usage_en": "I sent the meeting materials to the team lead.",
   "tag": "work",
   "date": "2026-12-23"
+ },
+ {
+  "ko": "봉투",
+  "hanja": "封套",
+  "en": "envelope",
+  "parts": [
+   {
+    "ch": "封",
+    "syl": "봉",
+    "gloss": "봉할 봉",
+    "root": null
+   },
+   {
+    "ch": "套",
+    "syl": "투",
+    "gloss": "씌울 투",
+    "root": null
+   }
+  ],
+  "usage": "서류를 봉투에 넣었습니다.",
+  "usage_en": "I put the documents in the envelope.",
+  "tag": "work",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "자전거",
+  "hanja": "自轉車",
+  "en": "bicycle",
+  "parts": [
+   {
+    "ch": "自",
+    "syl": "자",
+    "gloss": "스스로 자",
+    "root": null
+   },
+   {
+    "ch": "轉",
+    "syl": "전",
+    "gloss": "구를 전",
+    "root": null
+   },
+   {
+    "ch": "車",
+    "syl": "거",
+    "gloss": "수레 거",
+    "root": null
+   }
+  ],
+  "usage": "주말에 자전거를 탔습니다.",
+  "usage_en": "I rode a bicycle on the weekend.",
+  "tag": "life",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "정류장",
+  "hanja": "停留場",
+  "en": "bus stop",
+  "parts": [
+   {
+    "ch": "停",
+    "syl": "정",
+    "gloss": "머무를 정",
+    "root": null
+   },
+   {
+    "ch": "留",
+    "syl": "류",
+    "gloss": "머무를 류",
+    "root": null
+   },
+   {
+    "ch": "場",
+    "syl": "장",
+    "gloss": "마당 장",
+    "root": null
+   }
+  ],
+  "usage": "버스 정류장에서 친구를 기다렸습니다.",
+  "usage_en": "I waited for a friend at the bus stop.",
+  "tag": "life",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "가게",
+  "hanja": "",
+  "en": "shop, store",
+  "parts": [],
+  "usage": "저녁에 가게에서 우유를 샀습니다.",
+  "usage_en": "In the evening I bought milk at the shop.",
+  "tag": "life",
+  "date": "2026-12-24"
  }
 ]
