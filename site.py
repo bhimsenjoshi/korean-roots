@@ -52,7 +52,8 @@ h1 em{font-style:normal;color:var(--acc)}
 .stats b{display:block;font-size:26px;font-weight:700}
 .stats span{color:var(--mut);font-size:13px}
 /* sections */
-section{padding-top:34px}
+section{padding-top:34px;scroll-margin-top:66px}
+html{scroll-behavior:smooth}
 .sh{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:0 0 14px}
 .sh h2{font-family:"Noto Serif KR",serif;font-weight:600;font-size:22px;margin:0;white-space:nowrap;flex:0 0 auto}
 .sh h2 small{color:var(--mut);font-weight:400;font-size:14px}
