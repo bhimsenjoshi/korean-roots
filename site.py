@@ -85,8 +85,8 @@ html{scroll-behavior:smooth}
 .rc .mean{display:block;color:var(--mut);font-size:12px;line-height:1.35;margin-top:2px}
 .rc .n{position:absolute;top:10px;right:10px;font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:1px 7px}
 /* word chips */
-.chips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 12px}
-.chip{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 12px}
+.chip{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
 .chip b{color:var(--txt);font-weight:600;margin-right:6px;font-family:"Noto Serif KR",serif}
 .chip.on{color:#0b1116;background:var(--c,var(--acc));border-color:transparent}
 .chip.on b{color:#0b1116}
