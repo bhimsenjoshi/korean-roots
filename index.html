@@ -68,8 +68,7 @@ html{scroll-behavior:smooth}
 .rc .mean{display:block;color:var(--mut);font-size:12px;line-height:1.35;margin-top:2px}
 .rc .n{position:absolute;top:10px;right:10px;font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:1px 7px}
 /* word chips */
-.chips{display:flex;flex-wrap:nowrap;gap:8px;padding:2px 0 12px;overflow-x:auto;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 12px}
 .chip{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
 .chip b{color:var(--txt);font-weight:600;margin-right:6px;font-family:"Noto Serif KR",serif}
 .chip.on{color:#0b1116;background:var(--c,var(--acc));border-color:transparent}
@@ -112,9 +111,9 @@ html{scroll-behavior:smooth}
 .mwords span{color:var(--mut);font-size:12px;display:block}
 footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
 .rsel{display:none}
+@media(max-width:760px){.chips{display:none}
+.rsel{display:block;width:100%;margin:2px 0 14px;padding:10px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);color:var(--txt);font:inherit;font-size:15px;appearance:none}}
 @media(max-width:560px){.mwords{grid-template-columns:1fr}.bar nav a.hidem{display:none}
-.chips{display:none}
-.rsel{display:block;width:100%;margin:2px 0 14px;padding:10px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);color:var(--txt);font:inherit;font-size:15px;appearance:none}
 .sh p{flex-basis:100%}}
 </style></head><body>
 <div class="bar"><div class="in"><div class="logo">한자 <span>어근</span> 노트</div>
