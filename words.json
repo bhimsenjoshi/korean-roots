@@ -918,5 +918,97 @@
   "usage_en": "I bought fresh vegetables at the market.",
   "tag": "life",
   "date": "2026-12-24"
+ },
+ {
+  "ko": "예비",
+  "hanja": "豫備",
+  "en": "preliminary, reserve",
+  "parts": [
+   {
+    "ch": "豫",
+    "syl": "예",
+    "gloss": "미리 예",
+    "root": null
+   },
+   {
+    "ch": "備",
+    "syl": "비",
+    "gloss": "갖출 비",
+    "root": null
+   }
+  ],
+  "usage": "예비 회의는 내일 오전에 있습니다.",
+  "usage_en": "The preliminary meeting is tomorrow morning.",
+  "tag": "work",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "회의",
+  "hanja": "會議",
+  "en": "meeting",
+  "parts": [
+   {
+    "ch": "會",
+    "syl": "회",
+    "gloss": "모일 회",
+    "root": null
+   },
+   {
+    "ch": "議",
+    "syl": "의",
+    "gloss": "의논할 의",
+    "root": null
+   }
+  ],
+  "usage": "회의는 3시에 시작합니다.",
+  "usage_en": "The meeting starts at 3.",
+  "tag": "work",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "점검",
+  "hanja": "點檢",
+  "en": "check, inspection",
+  "parts": [
+   {
+    "ch": "點",
+    "syl": "점",
+    "gloss": "점 점",
+    "root": null
+   },
+   {
+    "ch": "檢",
+    "syl": "검",
+    "gloss": "검사할 검",
+    "root": null
+   }
+  ],
+  "usage": "장비를 점검했습니다.",
+  "usage_en": "I checked the equipment.",
+  "tag": "work",
+  "date": "2026-12-24"
+ },
+ {
+  "ko": "결과",
+  "hanja": "結果",
+  "en": "result",
+  "parts": [
+   {
+    "ch": "結",
+    "syl": "결",
+    "gloss": "맺을 결",
+    "root": null
+   },
+   {
+    "ch": "果",
+    "syl": "과",
+    "gloss": "열매 과",
+    "root": null
+   }
+  ],
+  "usage": "테스트 결과를 팀장님께 보고했습니다.",
+  "usage_en": "I reported the test results to the team lead.",
+  "tag": "work",
+  "date": "2026-12-24"
  }
 ]
