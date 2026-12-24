@@ -128,9 +128,11 @@ html{scroll-behavior:smooth}
 .mwords b{font-size:16px}
 .mwords span{color:var(--mut);font-size:12px;display:block}
 footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+.rsel{display:none}
 @media(max-width:560px){.mwords{grid-template-columns:1fr}.bar nav a.hidem{display:none}
- .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
- .sh p{flex-basis:100%}}
+.chips{display:none}
+.rsel{display:block;width:100%;margin:2px 0 14px;padding:10px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);color:var(--txt);font:inherit;font-size:15px;appearance:none}
+.sh p{flex-basis:100%}}
 """
 
 def highlight(sentence, word):
@@ -150,6 +152,11 @@ for r in roots:
 chips = ['<button class="chip on" data-f="all">전체 <b>all</b></button>']
 for r in roots:
     chips.append(f'<button class="chip" style="--c:{r["accent"]}" data-f="{r["no"]}"><b>{r["char"]}</b>{r["syl"]} {html.escape(r["mean"].split(" · ")[0])}</button>')
+rsel = ['<select class="rsel" id="rsel" aria-label="뿌리 고르기"><option value="all">전체 — 모든 단어</option>']
+for r in roots:
+    rsel.append(f'<option value="{r["no"]}">{r["char"]} {r["syl"]} · {html.escape(r["mean"].split(" · ")[0])}</option>')
+rsel.append('</select>')
+rsel = "".join(rsel)
 
 cards = []
 by_root = {r["no"]: [] for r in roots}
@@ -226,12 +233,15 @@ function apply(){
 document.getElementById('q').addEventListener('input', e=>{ q=e.target.value.trim().toLowerCase(); apply(); });
 chips.forEach(ch=>ch.addEventListener('click', ()=>{
   chips.forEach(x=>x.classList.remove('on')); ch.classList.add('on');
-  flt = ch.dataset.f; apply();
+  flt = ch.dataset.f; document.getElementById('rsel').value=flt; apply();
   if(flt!=='all') document.getElementById('words').scrollIntoView({behavior:'smooth', block:'start'});
 }));
 function setFilter(no){
-  flt=String(no); chips.forEach(x=>x.classList.toggle('on', x.dataset.f===String(no))); apply();
+  flt=String(no); chips.forEach(x=>x.classList.toggle('on', x.dataset.f===String(no))); document.getElementById('rsel').value=flt; apply();
 }
+document.getElementById('rsel').addEventListener('change', e=>{
+  flt=e.target.value; chips.forEach(x=>x.classList.toggle('on', x.dataset.f===flt)); apply();
+});
 function openRoot(no){
   const r=ROOTS.find(x=>x.no===no); if(!r) return;
   const ws=WORDS.filter(w=>w.hanja.includes(r.char));
@@ -281,7 +291,7 @@ doc = f"""<!doctype html>
 </div>
 <section id="roots"><div class="sh"><h2>뿌리</h2><p>누르면 포스터와 단어가 열립니다</p></div><div class="roots">{''.join(root_cards)}</div></section>
 <section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">{len(words)}</span>개</small></h2><p>뿌리로 거르고, 위에서 검색</p></div>
-<div class="chips">{''.join(chips)}</div>
+<div class="chips">{''.join(chips)}</div>{rsel}
 <div class="subs">{subs_html}</div><p class="empty" id="empty">찾는 단어가 아직 없습니다. 채팅으로 보내면 여기에 추가됩니다.</p></section>
 <footer>채팅에 <b>단어 + 한자</b>(예: <code>전송 傳送</code>)를 보내면, 뿌리·뜻·오늘의 문장과 함께 이 목록에 들어옵니다. · <a href="roots.md">roots.md</a></footer>
 </div>
