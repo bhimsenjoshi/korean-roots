@@ -895,5 +895,28 @@
   "usage_en": "In the evening I bought milk at the shop.",
   "tag": "life",
   "date": "2026-12-24"
+ },
+ {
+  "ko": "신선하다",
+  "hanja": "新鮮",
+  "en": "fresh",
+  "parts": [
+   {
+    "ch": "新",
+    "syl": "신",
+    "gloss": "새 신",
+    "root": null
+   },
+   {
+    "ch": "鮮",
+    "syl": "선",
+    "gloss": "고울 선",
+    "root": null
+   }
+  ],
+  "usage": "시장에서 신선한 채소를 샀습니다.",
+  "usage_en": "I bought fresh vegetables at the market.",
+  "tag": "life",
+  "date": "2026-12-24"
  }
 ]

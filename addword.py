@@ -25,6 +25,7 @@ ap.add_argument("--tag", default="work", choices=["work", "life", "study"])
 ap.add_argument("--gloss", default="", help='"字=뜻;字=뜻" for characters not seen before')
 ap.add_argument("--date", default=datetime.date.today().isoformat())
 ap.add_argument("--native", action="store_true", help="pure Korean word, no hanja")
+ap.add_argument("--mixed", action="store_true", help="hanja covers only the leading syllables (신선하다 新鮮하다)")
 a = ap.parse_args()
 
 roots = load("roots.json")
@@ -36,8 +37,10 @@ if a.native or a.hanja == "-":
     hj = ""
 else:
     hj = re.sub(r"[\s()]", "", a.hanja)
-    if len(syl) != len(hj):
-        sys.exit(f"✗ syllable/hanja count differs: {syl} ({len(syl)}) vs {hj} ({len(hj)})")
+    if len(hj) > len(syl):
+        sys.exit(f"✗ more hanja than syllables: {syl} ({len(syl)}) vs {hj} ({len(hj)})")
+    if len(hj) < len(syl) and not a.mixed:
+        sys.exit(f"✗ syllable/hanja count differs: {syl} ({len(syl)}) vs {hj} ({len(hj)}) — pass --mixed if the last syllable(s) are pure Korean (하다, 히다)")
 
 gloss = {}
 for w in words:
