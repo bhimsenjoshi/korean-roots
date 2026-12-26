@@ -118,6 +118,18 @@ html{scroll-behavior:smooth}
 .mwords li{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px}
 .mwords b{font-size:16px}
 .mwords span{color:var(--mut);font-size:12px;display:block}
+.hsw{margin:0 0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}
+.hsw.on{background:#5ec8a8;color:#0b1116;border-color:transparent;font-weight:600}
+html.hjx .w h3{font-size:30px}
+html.hjx .w h3 .hj{font-size:12px;font-weight:400;color:#6f8496;letter-spacing:0;opacity:.7;vertical-align:5px}
+html.hjx .w h3 .hj.nat{font-size:10px;vertical-align:3px}
+html.hjx .p b{font-size:11px;font-weight:400;color:#6f8496}
+html.hjx .rc .big{font-size:20px;opacity:.6}
+html.hjx .rc .syl{font-size:17px}
+html.hjx .subh .sbig{font-size:15px;opacity:.55;font-weight:500}
+html.hjx .chip b{font-size:11px;font-family:inherit;font-weight:500;color:var(--mut)}
+html.hjx .chip.on b{color:#0b1116;opacity:.7}
+html.hjx .gchip b{font-size:11px;font-family:inherit;font-weight:500;color:var(--mut)}
 footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
 .rsel{display:none}
 @media(max-width:760px){.chips{display:none}
@@ -237,7 +249,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
 <span class="big">癒</span><span class="n">1</span>
 <span class="syl">유<small>yu</small></span>
 <span class="mean">heal</span></button></div></section>
-<section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">55</span>개</small></h2><p>뿌리로 거르고, 위에서 검색</p></div>
+<section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">55</span>개</small></h2><button class="hsw" id="hsw" aria-pressed="false" type="button">한자 작게</button><p>뿌리로 거르고, 위에서 검색</p></div>
 <div class="chips"><button class="chip on" data-f="all">전체 <b>all</b></button><button class="chip" style="--c:#5ec8a8" data-f="1"><b>入</b>입 enter</button><button class="chip" style="--c:#f0a35e" data-f="2"><b>產</b>산 give birth</button><button class="chip" style="--c:#7aa8f0" data-f="3"><b>動</b>동 move</button><button class="chip" style="--c:#b18cf0" data-f="4"><b>輸</b>수 send</button><button class="chip" style="--c:#f2d06b" data-f="5"><b>出</b>출 go out</button><button class="chip" style="--c:#e86f8e" data-f="6"><b>寫</b>사 copy out</button><button class="chip" style="--c:#c8e06a" data-f="7"><b>複</b>복 doubled</button><button class="chip" style="--c:#6fd3f0" data-f="8"><b>眞</b>진 true</button><button class="chip" style="--c:#f07a6a" data-f="9"><b>典</b>전 canon</button><button class="chip" style="--c:#5ec8a8" data-f="10"><b>封</b>봉 seal</button><button class="chip" style="--c:#e0a458" data-f="11"><b>套</b>투 wrap</button><button class="chip" style="--c:#7aa6e0" data-f="12"><b>新</b>신 new</button><button class="chip" style="--c:#d97b9a" data-f="13"><b>鮮</b>선 fresh</button><button class="chip" style="--c:#9dd26a" data-f="14"><b>豫</b>예 in advance</button><button class="chip" style="--c:#c9a0e0" data-f="15"><b>備</b>비 prepare</button><button class="chip" style="--c:#5ec8a8" data-f="16"><b>會</b>회 gather</button><button class="chip" style="--c:#e0a458" data-f="17"><b>議</b>의 discuss</button><button class="chip" style="--c:#7aa6e0" data-f="18"><b>點</b>점 point</button><button class="chip" style="--c:#d97b9a" data-f="19"><b>檢</b>검 inspect</button><button class="chip" style="--c:#9dd26a" data-f="20"><b>結</b>결 tie</button><button class="chip" style="--c:#c9a0e0" data-f="21"><b>果</b>과 fruit</button><button class="chip" style="--c:#5ec8a8" data-f="22"><b>自</b>자 self</button><button class="chip" style="--c:#e0a458" data-f="23"><b>轉</b>전 turn</button><button class="chip" style="--c:#7aa6e0" data-f="24"><b>車</b>거 cart</button><button class="chip" style="--c:#d97b9a" data-f="25"><b>停</b>정 stop</button><button class="chip" style="--c:#9dd26a" data-f="26"><b>留</b>류 stay</button><button class="chip" style="--c:#c9a0e0" data-f="27"><b>場</b>장 place</button><button class="chip" style="--c:#5ec8a8" data-f="28"><b>傳</b>전 pass on</button><button class="chip" style="--c:#e0a458" data-f="29"><b>送</b>송 send</button><button class="chip" style="--c:#e8a3c8" data-f="30"><b>手</b>수 hand</button><button class="chip" style="--c:#e8806a" data-f="31"><b>傷</b>상 wound</button><button class="chip" style="--c:#8fb8f0" data-f="32"><b>處</b>처 place</button><button class="chip" style="--c:#5ec8a8" data-f="33"><b>治</b>치 govern</button><button class="chip" style="--c:#f0c060" data-f="34"><b>癒</b>유 heal</button></div><select class="rsel" id="rsel" aria-label="뿌리 고르기"><option value="all">전체 — 모든 단어</option><option value="1">入 입 · enter</option><option value="2">產 산 · give birth</option><option value="3">動 동 · move</option><option value="4">輸 수 · send</option><option value="5">出 출 · go out</option><option value="6">寫 사 · copy out</option><option value="7">複 복 · doubled</option><option value="8">眞 진 · true</option><option value="9">典 전 · canon</option><option value="10">封 봉 · seal</option><option value="11">套 투 · wrap</option><option value="12">新 신 · new</option><option value="13">鮮 선 · fresh</option><option value="14">豫 예 · in advance</option><option value="15">備 비 · prepare</option><option value="16">會 회 · gather</option><option value="17">議 의 · discuss</option><option value="18">點 점 · point</option><option value="19">檢 검 · inspect</option><option value="20">結 결 · tie</option><option value="21">果 과 · fruit</option><option value="22">自 자 · self</option><option value="23">轉 전 · turn</option><option value="24">車 거 · cart</option><option value="25">停 정 · stop</option><option value="26">留 류 · stay</option><option value="27">場 장 · place</option><option value="28">傳 전 · pass on</option><option value="29">送 송 · send</option><option value="30">手 수 · hand</option><option value="31">傷 상 · wound</option><option value="32">處 처 · place</option><option value="33">治 치 · govern</option><option value="34">癒 유 · heal</option></select>
 <div class="subs"><div class="sub submap"><div class="subh"><span class="sbig" style="color:#5ec8a8">音</span><h3>소리 지도 <small>같은 소리, 다른 글자</small></h3><span class="smean">한 소리에 여러 한자 — 누르면 크게</span><span class="subn">4</span></div><div class="maps"><button class="mapcard" onclick="openMap('jeon')"><img src="posters/chart-jeon.png" alt="전 sound map">
 <div class="cap"><b>전</b><span>소리 하나, 뜻 아홉 · 크게 보기</span></div></button><button class="mapcard" onclick="openMap('su')"><img src="posters/chart-su.png" alt="수 sound map">
@@ -700,4 +712,14 @@ document.getElementById('modal').addEventListener('click', e=>{ if(e.target.id==
 document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeM(); });
 document.querySelectorAll('.rc').forEach(b=>b.addEventListener('click', ()=>openRoot(+b.dataset.root)));
 apply();
+const hsw=document.getElementById('hsw');
+function setHjx(on){
+  document.documentElement.classList.toggle('hjx',on);
+  hsw.classList.toggle('on',on);
+  hsw.textContent = on? '한자 크게':'한자 작게';
+  hsw.setAttribute('aria-pressed', on? 'true':'false');
+  try{ localStorage.setItem('hjx', on? '1':'0'); }catch(e){}
+}
+hsw.addEventListener('click', ()=>setHjx(!document.documentElement.classList.contains('hjx')));
+try{ setHjx(localStorage.getItem('hjx')!=='0'); }catch(e){ setHjx(true); }
 </script></body></html>

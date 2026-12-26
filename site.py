@@ -135,6 +135,18 @@ html{scroll-behavior:smooth}
 .mwords li{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px}
 .mwords b{font-size:16px}
 .mwords span{color:var(--mut);font-size:12px;display:block}
+.hsw{margin:0 0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}
+.hsw.on{background:#5ec8a8;color:#0b1116;border-color:transparent;font-weight:600}
+html.hjx .w h3{font-size:30px}
+html.hjx .w h3 .hj{font-size:12px;font-weight:400;color:#6f8496;letter-spacing:0;opacity:.7;vertical-align:5px}
+html.hjx .w h3 .hj.nat{font-size:10px;vertical-align:3px}
+html.hjx .p b{font-size:11px;font-weight:400;color:#6f8496}
+html.hjx .rc .big{font-size:20px;opacity:.6}
+html.hjx .rc .syl{font-size:17px}
+html.hjx .subh .sbig{font-size:15px;opacity:.55;font-weight:500}
+html.hjx .chip b{font-size:11px;font-family:inherit;font-weight:500;color:var(--mut)}
+html.hjx .chip.on b{color:#0b1116;opacity:.7}
+html.hjx .gchip b{font-size:11px;font-family:inherit;font-weight:500;color:var(--mut)}
 footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
 .rsel{display:none}
 @media(max-width:760px){.chips{display:none}
@@ -297,6 +309,16 @@ document.getElementById('modal').addEventListener('click', e=>{ if(e.target.id==
 document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeM(); });
 document.querySelectorAll('.rc').forEach(b=>b.addEventListener('click', ()=>openRoot(+b.dataset.root)));
 apply();
+const hsw=document.getElementById('hsw');
+function setHjx(on){
+  document.documentElement.classList.toggle('hjx',on);
+  hsw.classList.toggle('on',on);
+  hsw.textContent = on? '한자 크게':'한자 작게';
+  hsw.setAttribute('aria-pressed', on? 'true':'false');
+  try{ localStorage.setItem('hjx', on? '1':'0'); }catch(e){}
+}
+hsw.addEventListener('click', ()=>setHjx(!document.documentElement.classList.contains('hjx')));
+try{ setHjx(localStorage.getItem('hjx')!=='0'); }catch(e){ setHjx(true); }
 """
 js = js.replace("__ROOTS__", json.dumps([{k: r[k] for k in ("no","char","name","syl","rom","mean","accent","hook","caveat")} for r in roots], ensure_ascii=False))
 js = js.replace("__WORDS__", json.dumps([{"ko": w["ko"], "hanja": w["hanja"], "en": w["en"], "usage": w["usage"]} for w in words], ensure_ascii=False))
@@ -321,7 +343,7 @@ doc = f"""<!doctype html>
 <ul class="stats"><li><b>{len(roots)}</b><span>뿌리 글자</span></li><li><b>{len(words)}</b><span>단어</span></li><li><b>{len(sounds)}</b><span>소리 지도</span></li><li><b>{sum(1 for w in words if w.get('date')==TODAY)}</b><span>오늘 추가</span></li></ul>
 </div>
 <section id="roots"><div class="sh"><h2>뿌리</h2><p>누르면 포스터와 단어가 열립니다</p></div><div class="roots">{''.join(root_cards)}</div></section>
-<section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">{len(words)}</span>개</small></h2><p>뿌리로 거르고, 위에서 검색</p></div>
+<section id="words"><div class="sh"><h2>단어 <small style="color:#8ea2b5;font-weight:400;font-size:14px"><span id="cnt">{len(words)}</span>개</small></h2><button class="hsw" id="hsw" aria-pressed="false" type="button">한자 작게</button><p>뿌리로 거르고, 위에서 검색</p></div>
 <div class="chips">{''.join(chips)}</div>{rsel}
 <div class="subs">{subs_html}</div><p class="empty" id="empty">찾는 단어가 아직 없습니다. 채팅으로 보내면 여기에 추가됩니다.</p></section>
 <footer>채팅에 <b>단어 + 한자</b>(예: <code>전송 傳送</code>)를 보내면, 뿌리·뜻·오늘의 문장과 함께 이 목록에 들어옵니다. · <a href="roots.md">roots.md</a></footer>
