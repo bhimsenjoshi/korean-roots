@@ -1453,5 +1453,187 @@
   ],
   "hook": "If you hold it or do it with your hand, the 수 is 手 — hand. 수첩, 수표, 수건.",
   "caveat": "Not 輸 (수출 輸出, 수입 輸入) — that 수 means send."
+ },
+ {
+  "no": 31,
+  "char": "傷",
+  "name": "다칠 상",
+  "syl": "상",
+  "rom": "sang",
+  "mean": "wound · hurt",
+  "accent": "#e8806a",
+  "date": "2026-12-24",
+  "words": [
+   {
+    "ko": "상처",
+    "before": "",
+    "root": "상",
+    "after": "처",
+    "hanja": "傷處",
+    "en": "wound",
+    "note": "處 = place"
+   },
+   {
+    "ko": "부상",
+    "before": "부",
+    "root": "상",
+    "after": "",
+    "hanja": "負傷",
+    "en": "injury",
+    "note": "負 = bear"
+   },
+   {
+    "ko": "상해",
+    "before": "",
+    "root": "상",
+    "after": "해",
+    "hanja": "傷害",
+    "en": "injury, harm",
+    "note": "害 = harm"
+   },
+   {
+    "ko": "중상",
+    "before": "중",
+    "root": "상",
+    "after": "",
+    "hanja": "重傷",
+    "en": "serious injury",
+    "note": "重 = heavy"
+   }
+  ],
+  "hook": "A 상처 is a wound: 傷 is the getting hurt. 상처, 부상, 상해.",
+  "caveat": "Not 常 (항상 상) — as in 일상 日常."
+ },
+ {
+  "no": 32,
+  "char": "處",
+  "name": "곳 처",
+  "syl": "처",
+  "rom": "cheo",
+  "mean": "place · handle",
+  "accent": "#8fb8f0",
+  "date": "2026-12-24",
+  "words": [
+   {
+    "ko": "상처",
+    "before": "상",
+    "root": "처",
+    "after": "",
+    "hanja": "傷處",
+    "en": "wound",
+    "note": "傷 = hurt"
+   },
+   {
+    "ko": "처방",
+    "before": "처",
+    "root": "처",
+    "after": "방",
+    "hanja": "處方",
+    "en": "prescription",
+    "note": "方 = method"
+   },
+   {
+    "ko": "처리",
+    "before": "처",
+    "root": "처",
+    "after": "리",
+    "hanja": "處理",
+    "en": "handling, processing",
+    "note": "理 = order"
+   },
+   {
+    "ko": "대처",
+    "before": "대",
+    "root": "처",
+    "after": "",
+    "hanja": "對處",
+    "en": "coping, response",
+    "note": "對 = face"
+   }
+  ],
+  "hook": "處 is the spot where something sits — a wound's spot, a doctor's plan. 상처, 처방, 처리.",
+  "caveat": "Same 처 sound: 妻 (아내 처) in 처가 妻家 — different character."
+ },
+ {
+  "no": 33,
+  "char": "治",
+  "name": "다스릴 치",
+  "syl": "치",
+  "rom": "chi",
+  "mean": "govern · cure",
+  "accent": "#5ec8a8",
+  "date": "2026-12-24",
+  "words": [
+   {
+    "ko": "치유",
+    "before": "치",
+    "root": "치",
+    "after": "유",
+    "hanja": "治癒",
+    "en": "healing",
+    "note": "癒 = heal"
+   },
+   {
+    "ko": "치료",
+    "before": "치",
+    "root": "치",
+    "after": "료",
+    "hanja": "治療",
+    "en": "treatment",
+    "note": "療 = cure"
+   },
+   {
+    "ko": "정치",
+    "before": "정",
+    "root": "치",
+    "after": "",
+    "hanja": "政治",
+    "en": "politics",
+    "note": "政 = rule"
+   },
+   {
+    "ko": "통치",
+    "before": "통",
+    "root": "치",
+    "after": "",
+    "hanja": "統治",
+    "en": "governing, rule",
+    "note": "統 = unite"
+   }
+  ],
+  "hook": "治 does two jobs: cure (치료) and govern (정치). Same chi, 治 in both.",
+  "caveat": "치 治 is cure/govern; 치 齒 is tooth (치과 齒科)."
+ },
+ {
+  "no": 34,
+  "char": "癒",
+  "name": "병 나을 유",
+  "syl": "유",
+  "rom": "yu",
+  "mean": "heal",
+  "accent": "#f0c060",
+  "date": "2026-12-24",
+  "words": [
+   {
+    "ko": "치유",
+    "before": "치",
+    "root": "유",
+    "after": "",
+    "hanja": "治癒",
+    "en": "healing",
+    "note": "治 = cure"
+   },
+   {
+    "ko": "쾌유",
+    "before": "쾌",
+    "root": "유",
+    "after": "",
+    "hanja": "快癒",
+    "en": "speedy recovery",
+    "note": "快 = quick"
+   }
+  ],
+  "hook": "癒 is the healing itself — 치유, and 쾌유를 빕니다 (get well soon).",
+  "caveat": "Not 幼 (어릴 유) as in 유치원 幼稚園."
  }
 ]

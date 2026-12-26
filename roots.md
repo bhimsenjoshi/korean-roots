@@ -236,3 +236,14 @@ Trigger: 수첩 — is 수 "send"? No. 수첩 is **手帖** (hand + booklet), no
 Homograph pair worth remembering: **수도** = 首都 (capital, 首) vs 水道 (tap water, 水).
 
 Sound maps and same-sound groups are built from `sounds.json` (one entry per syllable); the site renders every syllable in that file, so adding a new 소리 = add an entry, run `soundmap.py` then `site.py`.
+
+---
+
+## 31–34 · 2026-12-24 · injury / healing (傷 處 治 癒)
+
+- **傷 다칠 상** — 상처 傷處, 부상 負傷, 상해 傷害, 중상 重傷. Not 常 (항상 상, 일상 日常).
+- **處 곳 처** — 상처, 처방 處方, 처리 處理, 대처 對處. Not 妻 (아내 처, 처가 妻家).
+- **治 다스릴 치** — 치유 治癒, 치료 治療, 정치 政治, 통치 統治; 치 齒 = tooth (치과).
+- **癒 병 나을 유** — 치유, 쾌유 快癒. Not 幼 (어릴 유, 유치원).
+- Wordbook: 상처, 치유, 부상 負傷 (負 질 부), 치료 治療 (療 고칠 료).
+- Distinction: 치료 = medical treatment; 치유 = healing (wound/emotional). 상처 = wound; 부상 = injury.

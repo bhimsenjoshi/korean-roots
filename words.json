@@ -1168,5 +1168,97 @@
   "usage_en": "The meeting materials were late, so I called the team lead.",
   "tag": "work",
   "date": "2026-12-26"
+ },
+ {
+  "ko": "상처",
+  "hanja": "傷處",
+  "en": "wound",
+  "parts": [
+   {
+    "ch": "傷",
+    "syl": "상",
+    "gloss": "다칠 상",
+    "root": 31
+   },
+   {
+    "ch": "處",
+    "syl": "처",
+    "gloss": "곳 처",
+    "root": 32
+   }
+  ],
+  "usage": "작업 중에 손에 상처가 났습니다.",
+  "usage_en": "I got a cut on my hand during work.",
+  "tag": "work",
+  "date": "2026-12-26"
+ },
+ {
+  "ko": "치유",
+  "hanja": "治癒",
+  "en": "healing",
+  "parts": [
+   {
+    "ch": "治",
+    "syl": "치",
+    "gloss": "다스릴 치",
+    "root": 33
+   },
+   {
+    "ch": "癒",
+    "syl": "유",
+    "gloss": "병 나을 유",
+    "root": 34
+   }
+  ],
+  "usage": "시간이 지나면 상처가 치유됩니다.",
+  "usage_en": "With time, the wound heals.",
+  "tag": "life",
+  "date": "2026-12-26"
+ },
+ {
+  "ko": "부상",
+  "hanja": "負傷",
+  "en": "injury",
+  "parts": [
+   {
+    "ch": "負",
+    "syl": "부",
+    "gloss": "질 부",
+    "root": null
+   },
+   {
+    "ch": "傷",
+    "syl": "상",
+    "gloss": "다칠 상",
+    "root": 31
+   }
+  ],
+  "usage": "작업 중 부상을 입어서 병원에 갔습니다.",
+  "usage_en": "I was injured at work, so I went to the hospital.",
+  "tag": "work",
+  "date": "2026-12-26"
+ },
+ {
+  "ko": "치료",
+  "hanja": "治療",
+  "en": "treatment",
+  "parts": [
+   {
+    "ch": "治",
+    "syl": "치",
+    "gloss": "다스릴 치",
+    "root": 33
+   },
+   {
+    "ch": "療",
+    "syl": "료",
+    "gloss": "고칠 료",
+    "root": null
+   }
+  ],
+  "usage": "치료를 받고 많이 좋아졌습니다.",
+  "usage_en": "I got treatment and I am much better now.",
+  "tag": "life",
+  "date": "2026-12-26"
  }
 ]
