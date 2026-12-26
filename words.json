@@ -1148,5 +1148,25 @@
   "usage_en": "After the presentation everyone clapped.",
   "tag": "work",
   "date": "2026-12-24"
+ },
+ {
+  "ko": "바르다",
+  "hanja": "",
+  "en": "to apply (cream); to be upright, correct",
+  "parts": [],
+  "usage": "회의 전에 손에 크림을 발라요.",
+  "usage_en": "Before the meeting I put cream on my hand.",
+  "tag": "life",
+  "date": "2026-12-26"
+ },
+ {
+  "ko": "부르다",
+  "hanja": "",
+  "en": "to call (someone); to sing",
+  "parts": [],
+  "usage": "회의 자료가 늦어서 팀장님을 불렀습니다.",
+  "usage_en": "The meeting materials were late, so I called the team lead.",
+  "tag": "work",
+  "date": "2026-12-26"
  }
 ]
