@@ -194,8 +194,9 @@ sgrp = {}
 for r in roots:
     sgrp.setdefault(r["syl"], []).append(r)
 srows = []
+chart_syls = {s0["syl"] for s0 in sounds}
 for syl, rs in sgrp.items():
-    if len(rs) < 2:
+    if len(rs) < 2 and syl not in chart_syls:
         continue
     bx = "".join(f'<button class="gchip" style="--c:{r["accent"]}" data-s="{syl}" onclick="soundFilter(\'{syl}\')"><b>{r["char"]}</b><span>{r["name"]}</span></button>' for r in rs)
     srows.append(f'<div class="sgrp" data-s="{syl}"><button class="sy" style="color:{rs[0]["accent"]}" data-s="{syl}" onclick="soundFilter(\'{syl}\')">{syl}</button>{bx}<span class="sgc">{len(rs)} 글자</span></div>')

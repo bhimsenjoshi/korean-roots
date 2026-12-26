@@ -164,5 +164,171 @@
    }
   ],
   "foot": "Outlined = already in your notebook. Also 收 (거둘 수) collect · 隨 (따를 수) follow."
+ },
+ {
+  "syl": "치",
+  "rom": "chi",
+  "date": "2026-12-24",
+  "title": "소리 하나, 뜻 아홉",
+  "sub": "One sound 치 — nine different hanja. The written character decides the meaning.",
+  "nodes": [
+   {
+    "char": "治",
+    "name": "다스릴 치",
+    "en": "cure · govern",
+    "word": "치료",
+    "hanja": "治療",
+    "accent": "#5ec8a8",
+    "own": true
+   },
+   {
+    "char": "齒",
+    "name": "이 치",
+    "en": "tooth",
+    "word": "치과",
+    "hanja": "齒科",
+    "accent": "#f2d06b"
+   },
+   {
+    "char": "稚",
+    "name": "어릴 치",
+    "en": "childish",
+    "word": "유치",
+    "hanja": "幼稚",
+    "accent": "#f0a35e"
+   },
+   {
+    "char": "置",
+    "name": "둘 치",
+    "en": "place, put",
+    "word": "설치",
+    "hanja": "設置",
+    "accent": "#7aa8f0"
+   },
+   {
+    "char": "値",
+    "name": "값 치",
+    "en": "value",
+    "word": "가치",
+    "hanja": "價値",
+    "accent": "#b18cf0"
+   },
+   {
+    "char": "致",
+    "name": "이를 치",
+    "en": "reach, cause",
+    "word": "극치",
+    "hanja": "極致",
+    "accent": "#e86f8e"
+   },
+   {
+    "char": "恥",
+    "name": "부끄러울 치",
+    "en": "shame",
+    "word": "수치",
+    "hanja": "羞恥",
+    "accent": "#c8e06a"
+   },
+   {
+    "char": "峙",
+    "name": "우뚝 설 치",
+    "en": "stand tall",
+    "word": "대치",
+    "hanja": "對峙",
+    "accent": "#6fd3f0"
+   },
+   {
+    "char": "癡",
+    "name": "어리석을 치",
+    "en": "foolish",
+    "word": "백치",
+    "hanja": "白痴",
+    "accent": "#e8a3c8"
+   }
+  ],
+  "foot": "Also 馳 (달릴 치) 질주 · 雉 (꿩 치) rare. 치유 治癒 is outlined = in your notebook."
+ },
+ {
+  "syl": "유",
+  "rom": "yu",
+  "date": "2026-12-24",
+  "title": "소리 하나, 뜻 아홉",
+  "sub": "One sound 유 — nine different hanja. The written character decides the meaning.",
+  "nodes": [
+   {
+    "char": "癒",
+    "name": "병 나을 유",
+    "en": "heal",
+    "word": "치유",
+    "hanja": "治癒",
+    "accent": "#5ec8a8",
+    "own": true
+   },
+   {
+    "char": "幼",
+    "name": "어릴 유",
+    "en": "young",
+    "word": "유치원",
+    "hanja": "幼稚園",
+    "accent": "#f2d06b"
+   },
+   {
+    "char": "有",
+    "name": "있을 유",
+    "en": "have, exist",
+    "word": "유명",
+    "hanja": "有名",
+    "accent": "#f0a35e"
+   },
+   {
+    "char": "油",
+    "name": "기름 유",
+    "en": "oil",
+    "word": "석유",
+    "hanja": "石油",
+    "accent": "#7aa8f0"
+   },
+   {
+    "char": "由",
+    "name": "말미암을 유",
+    "en": "from, cause",
+    "word": "자유",
+    "hanja": "自由",
+    "accent": "#b18cf0"
+   },
+   {
+    "char": "乳",
+    "name": "젖 유",
+    "en": "milk",
+    "word": "우유",
+    "hanja": "牛乳",
+    "accent": "#e86f8e"
+   },
+   {
+    "char": "遺",
+    "name": "남길 유",
+    "en": "leave behind",
+    "word": "유산",
+    "hanja": "遺産",
+    "accent": "#c8e06a"
+   },
+   {
+    "char": "柔",
+    "name": "부드러울 유",
+    "en": "soft",
+    "word": "유연",
+    "hanja": "柔軟",
+    "accent": "#6fd3f0"
+   },
+   {
+    "char": "維",
+    "name": "얽을 유",
+    "en": "tie, maintain",
+    "word": "유지",
+    "hanja": "維持",
+    "accent": "#e8a3c8"
+   }
+  ],
+  "foot": "Outlined = in your notebook. Also 流 (흐를 류) 유행 · 留 (머무를 류) 유학 — 류 becomes 유 at the front."
  }
 ]
